@@ -1,0 +1,43 @@
+---
+permalink: sg6200/turning-sg6200-identify-led-on-and-off.html 
+sidebar: sidebar 
+keywords: sgf6212, locate, find, locating, finding, identify, blue led, blue light 
+summary: 데이터 센터에서 어플라이언스를 쉽게 찾을 수 있도록 어플라이언스 전면 및 후면에 있는 파란색 식별 LED를 켤 수 있습니다. 
+---
+= SGF6212 어플라이언스 또는 SG6200-CN 컨트롤러 식별 LED 켜기 및 끄기
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+데이터 센터에서 어플라이언스를 쉽게 찾을 수 있도록 어플라이언스 전면 및 후면에 있는 파란색 식별 LED를 켤 수 있습니다.
+
+.시작하기 전에
+식별하려는 어플라이언스의 BMC IP 주소가 있습니다.
+
+.단계
+. link:../installconfig/accessing-bmc-interface.html["어플라이언스 BMC 인터페이스에 액세스합니다"].
+. 서버 식별 * 을 선택합니다.
++
+식별 LED의 현재 상태가 선택됩니다.
+
+. *켜기*, *끄기* 또는 *깜빡임*을 선택한 다음 *작업 수행*을 선택합니다.
++
+*ON*을 선택하면 제품 앞면과 뒷면에 있는 파란색 식별 LED가 켜집니다.
+
++
+image::../media/s25_front_identify_led.png[전면 식별 LED - 켜짐]
+
++
+
+NOTE: 베젤이 컨트롤러에 설치되어 있는 경우 전면 식별 LED를 확인하기 어려울 수 있습니다.
+
++
+후면 식별 LED는 Micro-SD 슬롯 옆, 어플라이언스 중앙에 있습니다.
+
+. 필요에 따라 식별 LED를 켜고 끕니다.
+
+
+.관련 정보
+link:locating-sg6200-in-data-center.html["데이터 센터에서 어플라이언스를 찾습니다"]

@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg6000, storage node, storage appliance, power off, turn off, shut off, shutdown, shut down, sg6000-cn, controller, power on, turn on, start 
 summary: SG6000-CN 컨트롤러를 종료한 다음 전원을 다시 켜서 유지 관리를 수행할 수 있습니다. 
 ---
-= SG6000-CN 컨트롤러의 전원을 껐다가 켭니다
+= SG6000-CN 컨트롤러의 전원을 껐다가 켜십시오
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

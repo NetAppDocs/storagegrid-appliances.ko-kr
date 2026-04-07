@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg6000, storage node, storage appliance, maintenance mode 
 summary: 특정 유지보수 절차를 수행하기 전에 제품을 유지보수 모드로 전환해야 합니다. 
 ---
-= 제품을 유지보수 모드로 전환합니다
+= StorageGRID 어플라이언스를 유지 관리 모드로 전환합니다
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -25,7 +25,7 @@ StorageGRID 어플라이언스를 유지보수 모드로 전환하면 원격 액
 NOTE: 유지보수 모드에서 StorageGRID 어플라이언스에 대한 admin 계정 암호 및 SSH 호스트 키는 어플라이언스가 서비스 중일 때와 동일하게 유지됩니다.
 
 .단계
-. Grid Manager에서 * nodes * 를 선택합니다.
+. Grid Manager에서 * Nodes * 를 선택합니다.
 . 노드 페이지의 트리 뷰에서 어플라이언스 스토리지 노드를 선택합니다.
 . 작업 * 을 선택합니다.
 . 유지보수 모드 * 를 선택합니다. 확인 대화 상자가 나타납니다.
@@ -54,7 +54,7 @@ NOTE: 어플라이언스의 관리 포트에 직접 연결되어 있는 경우 �
 기기가 재부팅되고 그리드에 다시 합류하는 데 최대 20분이 걸릴 수 있습니다.  재부팅이 완료되었고 노드가 그리드에 다시 합류했는지 확인하려면:
 
 +
-.. 그리드 관리자에서 *노드*를 선택합니다.
+.. Grid Manager에서 *노드*를 선택합니다.
 .. 어플라이언스 노드가 정상 상태(녹색 확인 표시 아이콘)인지 확인하십시오.image:../media/icon_alert_green_checkmark.png["녹색 확인 표시"] (노드 이름 왼쪽에 있음)은 활성화된 알림이 없고 노드가 그리드에 연결되었음을 나타냅니다.
 
 

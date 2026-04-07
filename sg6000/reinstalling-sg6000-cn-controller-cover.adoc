@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg6000, storage node, storage appliance, sg6000-cn, controller, cover, install, installing, installation, reinstall, reinstalling, reinstallation, remove, removing, removal 
 summary: 유지관리 시 제품 덮개를 분리하여 내부 부품에 액세스하고, 작업이 끝나면 덮개를 다시 끼우십시오. 
 ---
-= SG6000 컨트롤러 덮개를 교체합니다
+= SG6000-CN 컨트롤러 커버를 교체합니다
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -36,7 +36,7 @@ CAUTION: SG6000-CN 컨트롤러 내부에서 작업할 때 정전기 방전을 �
 
 
 
-부품을 교체한 후 키트와 함께 제공된 RMA 지침에 따라 오류가 발생한 부품을 NetApp에 반환합니다. 를 참조하십시오 https://mysupport.netapp.com/site/info/rma["부품 반납 및 교체"^] 페이지를 참조하십시오.
+부품을 교체한 후에는 키트에 동봉된 RMA 지침에 따라 고장난 부품을 NetApp으로 반송하십시오.  https://mysupport.netapp.com/site/info/rma["부품 반품 및 교체"^] 페이지에서 자세한 내용을 참조하십시오.
 
 
 

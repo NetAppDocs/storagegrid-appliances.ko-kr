@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sgf6112, storage node, install, installing, installation, cabinet, rack, rail, rails 
 summary: 캐비닛이나 랙에 제품의 레일 세트를 설치한 다음 제품을 레일에 밀어 넣습니다. 
 ---
-= 캐비닛 또는 랙에 설치(SGF6112)
+= 캐비닛 또는 랙에 SGF6112 설치
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

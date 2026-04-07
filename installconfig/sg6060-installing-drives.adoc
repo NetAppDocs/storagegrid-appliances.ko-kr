@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg6000, storage node, storage appliance, drives, drive, disk, disks, install, installing, installation 
 summary: 60-드라이브 쉘프를 캐비닛 또는 랙에 설치한 후, 쉘프 내에 60개 드라이브를 모두 설치합니다. E2860 컨트롤러 쉘프에 장착되는 2개의 SSD 드라이브가 포함되어 있으므로 컨트롤러 쉘프의 상단 서랍에 설치해야 합니다. 각 옵션 확장 쉘프에는 HDD 드라이브 60개 및 SSD 드라이브가 없습니다. 
 ---
-= 드라이브 설치(SG6060)
+= SG6060 드라이브 셸프에 드라이브를 설치합니다
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

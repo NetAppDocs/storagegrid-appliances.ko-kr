@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: E4000 replace canister, replacing E4000 canister, E4000 replace fan, replacing E4000 fan, E4000, E-Series, eseries 
 summary: E4000 캐니스터 유형 및 요구 사항을 검토합니다. 
 ---
-= SG5860의 팬 캐니스터를 교체합니다
+= SG5860의 팬 캐니스터 교체
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

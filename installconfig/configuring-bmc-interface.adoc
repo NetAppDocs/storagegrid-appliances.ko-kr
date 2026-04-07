@@ -2,18 +2,42 @@
 permalink: installconfig/configuring-bmc-interface.html 
 sidebar: sidebar 
 keywords: BMC, baseboard management controller, configure, setup, set up 
-summary: 'SG6100, SG6000 또는 서비스 어플라이언스의 베이스보드 관리 컨트롤러\(BMC\)의 사용자 인터페이스는 하드웨어에 대한 상태 정보를 제공하고 어플라이언스에 대한 SNMP 설정 및 기타 옵션을 구성할 수 있도록 합니다.' 
+summary: 'SG6200, SG6100, SG6000 또는 서비스 어플라이언스의 베이스보드 관리 컨트롤러(BMC) 사용자 인터페이스는 하드웨어에 대한 상태 정보를 제공하고 어플라이언스에 대한 SNMP 설정 및 기타 옵션을 구성할 수 있도록 합니다.' 
 ---
-= BMC 인터페이스:개요(SG100, SG110, SG1000, SG1100, SG6000, 및 SG6100)
+= SG6000, SG6100 및 SG6200 StorageGRID 어플라이언스 및 서비스 어플라이언스용 BMC 인터페이스
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
 
 
 [role="lead"]
-SG6100, SG6000 또는 서비스 어플라이언스의 베이스보드 관리 컨트롤러(BMC)의 사용자 인터페이스는 하드웨어에 대한 상태 정보를 제공하고 어플라이언스에 대한 SNMP 설정 및 기타 옵션을 구성할 수 있도록 합니다.
+베이스보드 관리 컨트롤러(BMC)의 사용자 인터페이스는 하드웨어에 대한 상태 정보를 제공하고 어플라이언스 구성, 모니터링 및 진단을 위한 하위 수준 하드웨어 액세스를 허용합니다.
 
-어플라이언스를 설치할 때 BMC를 구성하려면 이 섹션의 다음 절차를 따르십시오.
+BMC를 사용하여 다음을 수행할 수 있습니다.
+
+* 하드웨어 설치 문제 해결
+* SNMP 설정을 구성합니다
+* 어플라이언스의 전원 상태 확인
+* 어플라이언스의 식별 LED 제어
+
+
+다음 StorageGRID 어플라이언스는 BMC 인터페이스를 지원합니다.
+
+* SG100을 참조하십시오
+* SG110입니다
+* SG120
+* SG1000입니다
+* SG1100으로 문의하십시오
+* SG1200
+* SGF6024를 참조하십시오
+* SGF6112를 참조하십시오
+* SGF6212
+* SG6060입니다
+* SG6160
+* SG6260
+
+
+어플라이언스를 설치하는 경우 다음 절차에 따라 BMC를 구성하십시오.
 
 * link:../installconfig/changing-root-password-for-bmc-interface.html["BMC 인터페이스의 관리자 또는 루트 암호를 변경합니다"]
 * link:../installconfig/setting-ip-address-for-bmc-management-port.html["BMC 관리 포트의 IP 주소를 설정합니다"]
@@ -22,12 +46,10 @@ SG6100, SG6000 또는 서비스 어플라이언스의 베이스보드 관리 컨
 * link:../installconfig/setting-up-email-notifications-for-alerts.html["BMC 알림에 대한 이메일 알림을 설정합니다"]
 
 
-[NOTE]
-====
-어플라이언스가 이미 그리드에 설치되어 있고 StorageGRID 소프트웨어를 실행 중인 경우 다음 절차를 따르십시오.
+이미 어플라이언스를 그리드에 설치하고 StorageGRID 소프트웨어를 실행 중인 경우 다음 절차를 따르십시오.
 
 * link:../commonhardware/placing-appliance-into-maintenance-mode.html["유지 관리 모드로 제품을 두십시오"] StorageGRID 어플라이언스 설치 프로그램에 액세스합니다.
-* 을 참조하십시오 link:../installconfig/setting-ip-address-for-bmc-management-port.html["BMC 관리 포트의 IP 주소를 설정합니다"] StorageGRID 어플라이언스 설치 프로그램을 사용하여 BMC 인터페이스에 액세스하는 방법에 대한 자세한 내용은 을 참조하십시오.
+* StorageGRID Appliance Installer를 사용하여 BMC 인터페이스에 액세스하는 방법에 대한 자세한 내용은 link:../installconfig/setting-ip-address-for-bmc-management-port.html["BMC 관리 포트의 IP 주소를 설정합니다"]를 참조하십시오.
 
 
-====
+BMC를 구성한 후 사용할 수 있는 기능에 대한 자세한 내용은 link:../commonhardware/use-bmc.html["BMC 인터페이스를 사용합니다"] 및  https://kb.netapp.com/hybrid/StorageGRID/Platforms/How_to_use_StorageGRID_Appliance_BMC_with_vendor_supplied_user_guide["BMC 사용 설명서 를 참조하십시오"^]을 참조하십시오.

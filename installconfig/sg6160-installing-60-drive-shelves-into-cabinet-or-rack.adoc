@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg6100, storage node, storage appliance, install, installing, installation, 60-drive shelves, 60-drive shelf, 60 drive shelves, 60 drive shelf, 60 drive, 60-drive, shelf, shelves, drive, disk, 60 
 summary: E4000 컨트롤러 셸프용 레일 세트를 캐비닛이나 랙에 설치한 다음 컨트롤러 쉘프를 레일에 밀어 넣습니다. 60-드라이브 확장 쉘프를 설치하는 경우, 같은 절차가 적용됩니다. 
 ---
-= 60개 드라이브 쉘프 설치(SG6160)
+= SG6160용 60드라이브 쉘프를 설치합니다
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

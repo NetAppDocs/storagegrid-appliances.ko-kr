@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: BMC, baseboard management controller, configure, setup, set up, IP, IP address. management port 
 summary: BMC 인터페이스에 액세스하려면 SG6000-CN 컨트롤러 또는 서비스 어플라이언스에서 BMC 관리 포트의 IP 주소를 구성해야 합니다. 
 ---
-= BMC 관리 포트의 IP 주소를 설정합니다
+= StorageGRID 어플라이언스에서 BMC 관리 포트 IP 주소를 설정하십시오
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -14,6 +14,12 @@ summary: BMC 인터페이스에 액세스하려면 SG6000-CN 컨트롤러 또는
 BMC 인터페이스에 액세스하려면 먼저 SGF6112, SG6000-CN 컨트롤러, SG6100-CN 컨트롤러 또는 서비스 어플라이언스에서 BMC 관리 포트의 IP 주소를 구성하십시오.
 
 ConfigBuilder를 사용하여 JSON 파일을 생성하는 경우 IP 주소를 자동으로 구성할 수 있습니다. 을 참조하십시오 link:automating-appliance-installation-and-configuration.html["어플라이언스 설치 및 구성 자동화"].
+
+.이 작업에 대해
+지원을 위해 BMC 관리 포트를 사용하면 낮은 수준의 하드웨어 액세스가 가능합니다.
+
+
+NOTE: 이 포트는 안전하고 신뢰할 수 있는 내부 관리 네트워크에만 연결해야 합니다. 이러한 네트워크를 사용할 수 없는 경우 기술 지원 부서에서 BMC 연결을 요청하지 않는 한 BMC 포트는 연결되지 않거나 차단된 상태로 둡니다.
 
 .시작하기 전에
 * 관리 클라이언트가 를 사용하고 https://docs.netapp.com/us-en/storagegrid/admin/web-browser-requirements.html["지원되는 웹 브라우저"^] 있습니다.
@@ -32,6 +38,11 @@ image::../media/sg100_bmc_management_port.png[SG100 BMC 관리 포트]
 image::../media/sgf6112_cn_bmc_management_port.png[BMC 관리 포트 SG110]
 
 --
+.SG120
+--
+image::../media/sg120_bmc_management_port.png[BMC 관리 포트 SG120]
+
+--
 .SG1000입니다
 --
 image::../media/sg1000_bmc_management_port.png[SG1000 BMC 관리 포트]
@@ -40,6 +51,11 @@ image::../media/sg1000_bmc_management_port.png[SG1000 BMC 관리 포트]
 .SG1100으로 문의하십시오
 --
 image::../media/sg1100_bmc_management_port.png[BMC 관리 포트 SG1100]
+
+--
+.SG1200
+--
+image::../media/sg1200_bmc_management_port.png[BMC 관리 포트 SG1200]
 
 --
 .SG6000 을 참조하십시오
@@ -58,14 +74,19 @@ _SG6100-CN_:
 image::../media/sg6100_cn_bmc_management_port.png[BMC 관리 포트 SG610-CN]
 
 --
+.SG6200
+--
+_SGF6212_:
+
+image::../media/sgf6212_bmc_management_port.png[BMC 관리 포트 SGF6212]
+
+_SG6200-CN_:
+
+image::../media/sg6200_cn_bmc_management_port.png[BMC 관리 포트 SG6200-CN]
+
+--
 ====
 
-
-.이 작업에 대해
-지원을 위해 BMC 관리 포트를 사용하면 낮은 수준의 하드웨어 액세스가 가능합니다.
-
-
-NOTE: 이 포트는 안전하고 신뢰할 수 있는 내부 관리 네트워크에만 연결해야 합니다. 이러한 네트워크를 사용할 수 없는 경우 기술 지원 부서에서 BMC 연결을 요청하지 않는 한 BMC 포트는 연결되지 않거나 차단된 상태로 둡니다.
 
 .단계
 . 클라이언트에서 StorageGRID 어플라이언스 설치 프로그램의 URL을 입력합니다

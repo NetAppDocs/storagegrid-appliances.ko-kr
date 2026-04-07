@@ -13,6 +13,9 @@ summary: '설치 프로그램 버전을 확인하고 그리드 네트워크, 관
 [role="lead"]
 설치 프로그램 버전을 확인하고 그리드 네트워크, 관리자 네트워크(옵션) 및 클라이언트 네트워크(옵션)의 세 StorageGRID 네트워크와 어플라이언스 및 네트워크 사이의 연결을 구성하려면 StorageGRID 어플라이언스 설치 프로그램에 액세스해야 합니다.
 
+.이 작업에 대해
+StorageGRID 어플라이언스 설치 프로그램에 처음 액세스하려면 서비스 어플라이언스 또는 스토리지 어플라이언스 컨트롤러의 관리 네트워크 포트에 DHCP 할당 IP 주소를 사용할 수 있습니다(관리 네트워크에 연결되어 있다고 가정). 또는 서비스 랩톱을 서비스 어플라이언스 또는 스토리지 어플라이언스 컨트롤러에 직접 연결할 수 있습니다.
+
 .시작하기 전에
 * StorageGRID 관리 네트워크에 연결할 수 있는 관리 클라이언트를 사용 중이거나 서비스 랩톱을 사용 중입니다.
 * 클라이언트 또는 서비스 랩톱에 가 https://docs.netapp.com/us-en/storagegrid/admin/web-browser-requirements.html["지원되는 웹 브라우저"^]있습니다.
@@ -20,9 +23,6 @@ summary: '설치 프로그램 버전을 확인하고 그리드 네트워크, 관
 * 이러한 네트워크에서 서비스 어플라이언스 또는 스토리지 어플라이언스 컨트롤러의 IP 주소, 게이트웨이 및 서브넷을 알고 있습니다.
 * 사용할 네트워크 스위치를 구성했습니다.
 
-
-.이 작업에 대해
-StorageGRID 어플라이언스 설치 프로그램에 처음 액세스하려면 서비스 어플라이언스 또는 스토리지 어플라이언스 컨트롤러의 관리 네트워크 포트에 DHCP 할당 IP 주소를 사용할 수 있습니다(관리 네트워크에 연결되어 있다고 가정). 또는 서비스 랩톱을 서비스 어플라이언스 또는 스토리지 어플라이언스 컨트롤러에 직접 연결할 수 있습니다.
 
 .단계
 . 가능하면 서비스 어플라이언스 또는 스토리지 어플라이언스 컨트롤러의 관리 네트워크 포트에 대한 DHCP 주소를 사용하십시오. 다음 그림에서 관리 네트워크 포트가 강조 표시되어 있습니다. (관리자 네트워크가 연결되지 않은 경우 그리드 네트워크의 IP 주소를 사용합니다.)
@@ -39,6 +39,11 @@ image::../media/sg100_admin_network_port.png[SG100의 관리 네트워크 포트
 image::../media/sg6100_admin_network_port.png[SG110의 관리 네트워크 포트입니다]
 
 --
+.SG120
+--
+image::../media/sg120_admin_network_port.png[SG120의 Admin Network 포트]
+
+--
 .SG1000입니다
 --
 image::../media/sg1000_admin_network_port.png[SG1000의 관리 네트워크 포트]
@@ -47,6 +52,11 @@ image::../media/sg1000_admin_network_port.png[SG1000의 관리 네트워크 포�
 .SG1100으로 문의하십시오
 --
 image::../media/sg1100_admin_network_port.png[SG1100의 관리 네트워크 포트입니다]
+
+--
+.SG1200
+--
+image::../media/sg1200_admin_network_port.png[SG1200의 Admin Network 포트]
 
 --
 .E5500SG
@@ -89,9 +99,19 @@ image::../media/sg6000_cn_admin_network_port.png[SG6000-CN 컨트롤러의 관�
 image::../media/sg6100_cn_admin_network_port.png[SG6000-CN 컨트롤러의 관리 네트워크 포트]
 
 --
+.SG6200-CN
+--
+image::../media/sg6200_cn_admin_network_port.png[SG6200-CN 컨트롤러의 Admin Network 포트]
+
+--
 .SGF6112를 참조하십시오
 --
 image::../media/sg6100_admin_network_port.png[SGF6112의 관리 네트워크 포트입니다]
+
+--
+.SGF6212
+--
+image::../media/sgf6212_admin_network_port.png[SGF6212의 Admin Network 포트]
 
 --
 ====
@@ -129,6 +149,13 @@ image::../media/sg100_link_local_port.png[SG100 링크 - 로컬 연결]
 image::../media/sg6100_link_local_port.png[SG110 링크 - 로컬 연결]
 
 --
+.SG120
+--
+서비스 랩톱을 이더넷 케이블을 사용하여 어플라이언스의 맨 오른쪽 RJ-45 포트에 직접 연결합니다.
+
+image::../media/sg120_link_local_port.png[SG120 링크 로컬 연결]
+
+--
 .SG1000입니다
 --
 서비스 랩톱을 이더넷 케이블을 사용하여 서비스 어플라이언스의 맨 오른쪽 RJ-45 포트에 직접 연결합니다.
@@ -141,6 +168,13 @@ image::../media/sg1000_link_local_port.png[SG1000 링크 - 로컬 연결]
 서비스 랩톱을 이더넷 케이블을 사용하여 어플라이언스의 맨 오른쪽 RJ-45 포트에 직접 연결합니다.
 
 image::../media/sg1100_link_local_port.png[SG1100 링크 - 로컬 연결]
+
+--
+.SG1200
+--
+서비스 랩톱을 이더넷 케이블을 사용하여 어플라이언스의 맨 오른쪽 RJ-45 포트에 직접 연결합니다.
+
+image::../media/sg1200_link_local_port.png[SG1200 링크 로컬 연결]
 
 --
 .E5500SG
@@ -171,11 +205,25 @@ image::../media/sg6000_cn_link_local_port.png[SG6000-CN용 관리 포트 위치]
 image::../media/sg6100_cn_link_local_port.png[SG6100-CN 관리 포트의 위치입니다]
 
 --
+.SG6200-CN
+--
+이더넷 케이블을 사용하여 서비스 랩톱을 SG6200-CN 컨트롤러의 맨 오른쪽 RJ-45 포트에 직접 연결합니다.
+
+image::../media/sg6200_cn_link_local_port.png[SG6200-CN의 관리 포트 위치]
+
+--
 .SGF6112를 참조하십시오
 --
 서비스 랩톱을 이더넷 케이블을 사용하여 어플라이언스의 맨 오른쪽 RJ-45 포트에 직접 연결합니다.
 
 image::../media/sg6100_link_local_port.png[SGF6112 링크 - 로컬 연결]
+
+--
+.SGF6212
+--
+서비스 랩톱을 이더넷 케이블을 사용하여 어플라이언스의 맨 오른쪽 RJ-45 포트에 직접 연결합니다.
+
+image::../media/sgf6212_link_local_port.png[SGF6212 링크 로컬 연결]
 
 --
 ====

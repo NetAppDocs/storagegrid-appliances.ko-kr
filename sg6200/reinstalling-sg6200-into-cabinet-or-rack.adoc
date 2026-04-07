@@ -1,0 +1,84 @@
+---
+permalink: sg6200/reinstalling-sg6200-into-cabinet-or-rack.html 
+sidebar: sidebar 
+keywords: storagegrid, sgf6212, sg6200, sg6200cn, storage node, storage appliance, install, installing, installation, cabinet, rack 
+summary: 상단 덮개에 접근하거나 어플라이언스를 다른 위치로 이동하려면 캐비닛 또는 랙에서 SGF6212를 제거한 다음 하드웨어 유지보수가 완료되면 어플라이언스를 캐비닛 또는 랙에 다시 설치하십시오. 
+---
+= 캐비닛 또는 랙에서 SGF6212 또는 SG6200-CN의 위치를 변경하십시오.
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+상단 덮개에 접근하거나 어플라이언스를 다른 위치로 이동하려면 캐비닛 또는 랙에서 SGF6212 또는 SG6200-CN을 제거한 다음 하드웨어 유지 보수가 완료되면 어플라이언스를 캐비닛 또는 랙에 다시 설치하십시오.
+
+
+
+== 캐비닛이나 랙에서 SGF6212 또는 SG6200-CN을 꺼내십시오.
+
+.시작하기 전에
+* SGF6212 또는 SG6200-CN에 연결된 각 케이블을 식별하기 위한 라벨이 있습니다.
+* 데이터 센터에서 유지보수를 수행하는 link:locating-sg6200-in-data-center.html["SGF6212 또는 SG6200-CN의 물리적 위치를 파악했습니다"]가 있습니다.
+* link:power-sg6200-off-on.html#shut-down-the-sgf6212-appliance-or-sg6200-cn-controller["SGF6212 또는 SG6200-CN을 종료하십시오"]이(가) 있습니다.
++
+
+CAUTION: 전원 스위치를 사용하여 제품을 끄지 마십시오.
+
+
+
+.단계
+. 제품 전원 케이블에 레이블을 부착한 다음 전원 케이블을 분리합니다.
+. ESD 밴드의 스트랩 끝을 손목 둘레에 감고 클립 끝을 금속 바닥에 단단히 고정하여 정전기 방전을 방지하십시오.
+. 어플라이언스 데이터 케이블과 SFP+ 또는 SFP28 트랜시버에 레이블을 지정한 다음 연결을 해제합니다.
++
+
+NOTE: 성능 저하를 방지하려면 케이블을 비틀거나 접거나 끼거나 밟지 마십시오.
+
+. 제품 전면 패널에서 2개의 조임 나사를 풉니다.
++
+image::../media/s25_rack_retaining_screws.png[SGF6212 또는 SG6200-CN 랙 고정 나사]
+
+. SGF6212 또는 SG6200-CN을 랙에서 앞으로 밀어내어 장착 레일이 완전히 펼쳐지고 양쪽의 래치에서 딸깍 소리가 날 때까지 이동합니다.
++
+제품 상단 덮개를 사용할 수 있습니다.
+
+. 선택 사항: 캐비닛이나 랙에서 제품을 완전히 분리하는 경우 레일 키트의 지침에 따라 레일에서 제품을 분리하십시오.
+
+
+부품을 교체한 후에는 키트에 동봉된 RMA 지침에 따라 고장난 부품을 NetApp으로 반송하십시오.  https://mysupport.netapp.com/site/info/rma["부품 반품 및 교체"^] 페이지에서 자세한 내용을 참조하십시오.
+
+
+
+== SGF6212 또는 SG6200-CN을 캐비닛 또는 랙에 다시 설치하십시오
+
+.시작하기 전에
+link:reinstalling-sg6200-cover.html["제품 덮개를 다시 설치했습니다"]이(가) 있습니다.
+
+.단계
+. 파란색 레일 릴리스를 눌러 두 랙 레일을 동시에 분리하고 SGF6212 또는 SG6200-CN을 랙에 완전히 장착될 때까지 밀어 넣으십시오.
++
+컨트롤러를 더 이상 이동할 수 없는 경우 섀시 양쪽에 있는 파란색 래치를 당겨 컨트롤러를 완전히 밀어 넣습니다.
+
++
+image::../media/sg6000_cn_rails_blue_button.gif[SG6000 레일 위의 슬라이딩]
+
++
+
+NOTE: 컨트롤러의 전원을 켜기 전에는 전면 베젤을 연결하지 마십시오.
+
+. 컨트롤러 전면 패널의 조임 나사를 조여 컨트롤러를 랙에 고정합니다.
++
+image::../media/s25_rack_retaining_screws.png[SG6060 랙 고정 나사]
+
+. ESD 밴드의 스트랩 끝을 손목 둘레에 감고 클립 끝을 금속 바닥에 단단히 고정하여 정전기 방전을 방지하십시오.
+. link:../installconfig/cabling-appliance.html["컨트롤러 데이터 케이블과 SFP+, SFP28, QSFP+, QSFP28 또는 QSFP56 트랜시버를 다시 연결하십시오"].
++
+
+NOTE: 성능 저하를 방지하려면 케이블을 비틀거나 접거나 끼거나 밟지 마십시오.
+
+. link:../installconfig/connecting-power-cords-and-applying-power.html["컨트롤러 전원 케이블을 다시 연결합니다"].
+
+
+.작업을 마친 후
+link:power-sg6200-off-on.html#power-on-sgf6212-or-sg6200-cn-and-verify-operation["어플라이언스를 다시 시작하십시오"].

@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg6000-cn, storage node, storage appliance, Replacing, replace, CMOS, battery 
 summary: 이 절차를 사용하여 시스템 보드에 CMOS 코인 셀 전지를 장착합니다. 
 ---
-= SG6000-CN CMOS 배터리를 교체합니다
+= SG6000-CN CMOS 배터리 교체
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

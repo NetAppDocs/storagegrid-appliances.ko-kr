@@ -1,0 +1,66 @@
+---
+permalink: sg120-1200/replacing-one-or-more-power-supplies-in-sg120-and-sg1200-appliance.html 
+sidebar: sidebar 
+keywords: storagegrid, sg120, sg1200, Replacing, replace, power supply, remove, removing, removal, install, installing, installation 
+summary: SG120 및 SG1200 어플라이언스에는 이중화를 위한 2개의 전원 공급 장치가 있습니다. 전원 공급 장치 중 하나에 장애가 발생하면 어플라이언스에 이중 전원이 공급되도록 가능한 한 빨리 교체해야 합니다. 어플라이언스에서 작동하는 두 전원 공급 장치는 모두 동일한 모델 및 와트 수여야 합니다. 
+---
+= SG120 또는 SG1200의 전원 공급 장치 하나 또는 둘 다를 교체하십시오
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+SG120 및 SG1200 어플라이언스에는 이중화를 위한 두 개의 전원 공급 장치가 있습니다. 전원 공급 장치 중 하나에 장애가 발생하면 어플라이언스에 이중 전원이 공급되도록 가능한 한 빨리 교체해야 합니다. 어플라이언스에서 작동하는 두 전원 공급 장치는 모두 동일한 모델 및 와트수여야 합니다.
+
+.이 작업에 대해
+이 그림은 SG120 및 SG1200용 전원 공급 장치 두 개를 보여줍니다. 전원 공급 장치는 어플라이언스 뒷면에서 접근할 수 있습니다.
+
+image::../media/sg120_sg1200_power_supplies.png[전원 공급 장치 2개가 있는 SG120/SG1200 후면]
+
+.시작하기 전에
+* link:locating-sg120-and-sg1200-in-data-center.html["제품을 물리적으로 위치했습니다"]을(를) 교체할 전원 공급 장치와 함께 가지고 있습니다.
+* 있습니다 link:verify-component-to-replace.html["교체할 전원 공급 장치의 위치를 확인했습니다"].
+* 하나의 전원 공급 장치만 교체하는 경우:
++
+** 교체 전원 공급 장치의 포장을 풀고 교체할 전원 공급 장치와 동일한 모델 및 와트인지 확인했습니다.
+** 다른 전원 공급 장치가 설치되어 실행 중인지 확인했습니다.
+
+
+* 두 전원 공급 장치를 동시에 교체하는 경우 동일한 모델과 와트 수인지 확인하십시오.
+
+
+.단계
+. 전원 공급 장치 하나만 교체하는 경우 어플라이언스의 전원을 끌 필요가 없습니다. <<Unplug_the_power_cord,전원 코드를 뽑습니다>> 단계로 이동하십시오. 두 전원 공급 장치를 동시에 교체하는 경우 전원 코드를 뽑기 전에 link:power-sg120-and-sg1200-off-on.html#shut-down-the-sg120-or-sg1200-appliance["제품을 종료하십시오"]하십시오.
+. [[UNPLICATE_The_POWER_CODED, START=2]] 교체할 각 전원 공급 장치에서 전원 코드를 뽑습니다.
++
+제품 뒷면에서 본 경우 전원 공급 장치 A(PSU0)는 오른쪽에, 전원 공급 장치 B(PSU1)는 왼쪽에 있습니다.
+
+. 교체할 첫 번째 공급 장치의 핸들을 들어 올립니다.
++
+image::../media/sg6000_cn_lift_cam_handle_psu.gif[손잡이를 들어 올려 PSU를 분리합니다]
+
+. 파란색 래치를 누르고 전원 공급 장치를 당겨 빼냅니다.
++
+image::../media/sg6000_cn_remove_power_supply.gif[전원 공급 장치 분리]
+
+. 오른쪽에 있는 파란색 걸쇠를 사용하여 교체 전원 공급 장치를 섀시에 밀어 넣습니다.
++
+
+IMPORTANT: 설치된 두 전원 공급 장치의 모델 및 와트는 동일해야 합니다.
+
++
+교체 장치를 밀어 넣을 때 파란색 걸쇠가 오른쪽에 있는지 확인합니다.
+
++
+전원 공급 장치가 제자리에 고정되면 딸깍 소리가 발생합니다.
+
++
+image::../media/sg6000_cn_insert_power_supply.gif[전원 공급 장치를 밀어 넣습니다]
+
+. 손잡이를 PSU 본체에 대고 뒤로 밉니다.
+. 두 전원 공급 장치를 모두 교체하는 경우 2-6단계를 반복하여 두 번째 전원 공급 장치를 교체합니다.
+. link:../installconfig/connecting-power-cords-and-applying-power.html["전원 코드를 교체한 장치에 연결하고 전원을 공급합니다"].
+
+
+부품을 교체한 후에는 키트에 동봉된 RMA 지침에 따라 고장난 부품을 NetApp으로 반송하십시오.  https://mysupport.netapp.com/site/info/rma["부품 반품 및 교체"^] 페이지에서 자세한 내용을 참조하십시오.

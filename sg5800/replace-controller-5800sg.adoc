@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords:  
 summary:  
 ---
-= StorageGRID SG5800 컨트롤러 교체
+= SG5800 컨트롤러를 교체합니다
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

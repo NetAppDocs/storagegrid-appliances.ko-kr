@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg110, sg1100, appliance, locate, find, locating, finding, identify, blue led, blue light 
 summary: 하드웨어 유지 관리 또는 업그레이드를 수행할 수 있도록 어플라이언스를 찾습니다. 
 ---
-= 데이터 센터에서 SG110 또는 SG1100을 찾습니다
+= 데이터 센터에서 SG110 또는 SG1100 찾기
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: configure, setup, set up, IP, IP address 
 summary: StorageGRID 어플라이언스 설치 프로그램을 사용하여 StorageGRID 그리드, 관리자 및 클라이언트 네트워크의 서비스 어플라이언스 또는 어플라이언스 스토리지 노드에 사용되는 IP 주소 및 라우팅 정보를 구성합니다. 
 ---
-= StorageGRID IP 주소를 구성합니다
+= StorageGRID 어플라이언스 IP 주소 구성
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -22,10 +22,12 @@ ConfigBuilder를 사용하여 JSON 파일을 생성하는 경우 IP 주소를 �
 
 * link:../sg100-1000/changing-link-configuration-of-services-appliance.html["SG100 또는 SG1000 서비스 어플라이언스의 링크 구성을 변경합니다"]
 * link:../sg110-1100/changing-link-configuration-of-sg110-and-sg1100-appliance.html["SG110 또는 SG1100 서비스 어플라이언스의 링크 구성을 변경합니다"]
+* link:../sg120-1200/changing-link-configuration-of-sg120-and-sg1200-appliance.html["SG120 또는 SG1200 서비스 어플라이언스의 링크 구성을 변경합니다"]
 * link:../sg5700/changing-link-configuration-of-e5700sg-controller.html["E5500SG 컨트롤러의 링크 구성을 변경합니다"]
 * link:../sg5800/changing-link-configuration-of-sg5800-controller.html["SG5800 컨트롤러의 링크 구성을 변경합니다"]
 * link:../sg6000/changing-link-configuration-of-sg6000-cn-controller.html["SG6000-CN 컨트롤러의 링크 구성을 변경합니다"]
 * link:../sg6100/changing-link-configuration-of-sgf6112-appliance.html["SG6100 어플라이언스의 링크 구성을 변경합니다"]
+* link:../sg6200/changing-link-configuration-of-sg6200-appliance.html["SG6200 어플라이언스의 링크 구성을 변경합니다"]
 
 
 [NOTE]

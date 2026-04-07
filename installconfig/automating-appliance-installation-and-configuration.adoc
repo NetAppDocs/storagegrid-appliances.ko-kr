@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: automate, automating, automation, automatic, install, installation, configuration, configure 
 summary: 설치 및 구성 자동화는 여러 StorageGRID 인스턴스 또는 하나의 크고 복잡한 StorageGRID 인스턴스를 구축하는 데 유용할 수 있습니다. 
 ---
-= 어플라이언스 설치 및 구성 자동화
+= StorageGRID 어플라이언스 설치 및 구성 자동화
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg5700, troubleshoot, storage node, storage appliance, upgrade, upgrading, firmware, drive, disk, SANtricity System Manager, SANtricity 
 summary: SANtricity System Manager를 사용하여 어플라이언스 드라이브의 펌웨어를 업그레이드할 때 발생할 수 있는 오류 해결 
 ---
-= 드라이브 펌웨어의 업그레이드 오류 문제 해결
+= SG5700 드라이브 펌웨어 업그레이드 오류 해결
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

@@ -1,0 +1,80 @@
+---
+permalink: sg120-1200/reinstalling-sg120-and-sg1200-into-cabinet-or-rack.html 
+sidebar: sidebar 
+keywords: storagegrid, sg120, sg1200, admin node, admin appliance, install, installing, installation, cabinet, rack 
+summary: 상단 덮개에 접근하거나 어플라이언스를 다른 위치로 이동하려면 캐비닛 또는 랙에서 SG120 또는 SG1200을 제거한 다음 하드웨어 유지보수가 완료되면 어플라이언스를 캐비닛 또는 랙에 다시 설치하십시오. 
+---
+= 캐비닛 또는 랙에서 SG120 및 SG1200 재배치
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+상단 덮개에 접근하거나 어플라이언스를 다른 위치로 이동하려면 캐비닛 또는 랙에서 SG120 또는 SG1200을 제거한 다음 하드웨어 유지보수가 완료되면 어플라이언스를 캐비닛 또는 랙에 다시 설치하십시오.
+
+.시작하기 전에
+* SG120 또는 SG1200에 연결된 각 케이블을 식별하기 위한 라벨이 있습니다.
+* 데이터 센터에서 유지보수를 수행하는 link:locating-sg120-and-sg1200-in-data-center.html["SG120 또는 SG1200이 물리적으로 위치한 곳"]가 있습니다.
+* link:power-sg120-and-sg1200-off-on.html#shut-down-the-sg120-or-sg1200-appliance["SG120 또는 SG1200을 종료합니다"]이(가) 있습니다.
++
+
+CAUTION: 전원 스위치를 사용하여 제품을 끄지 마십시오.
+
+
+
+
+
+== 1단계: 캐비닛 또는 랙에서 SG120 또는 SG1200을 꺼냅니다
+
+.단계
+. 제품 전원 케이블에 레이블을 부착한 다음 전원 케이블을 분리합니다.
+. ESD 밴드의 스트랩 끝을 손목 둘레에 감고 클립 끝을 금속 바닥에 단단히 고정하여 정전기 방전을 방지하십시오.
+. 어플라이언스 데이터 케이블과 SFP+, SFP28 또는 SFP56 트랜시버에 라벨을 붙인 후 분리하십시오.
++
+
+IMPORTANT: 성능 저하를 방지하려면 케이블을 비틀거나 접거나 끼거나 밟지 마십시오.
+
+. 제품 전면 패널에서 2개의 조임 나사를 풉니다.
++
+image::../media/sg120_sg1200_rack_retaining_screws.png[SG120 또는 SG1200 랙 고정 나사]
+
+. SG120 또는 SG1200을 랙에서 앞으로 밀어내어 장착 레일이 완전히 펼쳐지고 양쪽 걸쇠에서 딸깍 소리가 날 때까지 이동합니다.
++
+제품 상단 덮개를 사용할 수 있습니다.
+
++
+
+NOTE: 캐비닛이나 랙에서 제품을 완전히 분리하려면 레일 키트의 지침에 따라 레일에서 제품을 분리하십시오.
+
+
+
+
+
+== 2단계: SG120 또는 SG1200을 캐비닛이나 랙에 다시 설치합니다.
+
+.단계
+. 랙 레일 양쪽에 있는 파란색 레일 해제 버튼을 동시에 누른 후 SG120 또는 SG1200을 랙에 완전히 고정될 때까지 밀어 넣으십시오.
++
+컨트롤러를 더 이상 이동할 수 없는 경우 섀시 양쪽에 있는 파란색 래치를 당겨 컨트롤러를 완전히 밀어 넣습니다.
+
++
+image::../media/sg6000_cn_rails_blue_button.gif[레일 위를 미끄러지는 SG120 또는 SG1200]
+
++
+
+NOTE: 컨트롤러의 전원을 켜기 전에는 전면 베젤을 연결하지 마십시오.
+
+. 컨트롤러 전면 패널의 조임 나사를 조여 컨트롤러를 랙에 고정합니다.
++
+image::../media/sg120_sg1200_rack_retaining_screws.png[SG120 또는 SG1200 랙 고정 나사]
+
+. ESD 밴드의 스트랩 끝을 손목 둘레에 감고 클립 끝을 금속 바닥에 단단히 고정하여 정전기 방전을 방지하십시오.
+. link:../installconfig/cabling-appliance.html["컨트롤러 데이터 케이블과 SFP 트랜시버를 다시 연결하십시오"].
++
+
+IMPORTANT: 성능 저하를 방지하려면 케이블을 비틀거나 접거나 끼거나 밟지 마십시오.
+
+. link:../installconfig/connecting-power-cords-and-applying-power.html["컨트롤러 전원 케이블을 다시 연결합니다"].
+. link:power-sg120-and-sg1200-off-on.html#power-on-sg120-or-sg1200-and-verify-operation["어플라이언스를 다시 시작하십시오"].
+

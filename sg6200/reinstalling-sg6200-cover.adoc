@@ -1,0 +1,43 @@
+---
+permalink: sg6200/reinstalling-sg6200-cover.html 
+sidebar: sidebar 
+keywords: storagegrid, sg6200, sgf6212, storage node, storage appliance, cover, install, installing, installation, reinstall, reinstalling, reinstallation 
+summary: 유지관리 시 제품 덮개를 분리하여 내부 부품에 액세스하고, 작업이 끝나면 덮개를 다시 끼우십시오. 
+---
+= SGF6212 또는 SG6200-CN 커버 교체
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+유지관리 시 제품 덮개를 분리하여 내부 부품에 액세스하고, 작업이 끝나면 덮개를 다시 끼우십시오.
+
+
+
+== 1단계: 덮개 제거
+
+.단계
+. ESD 밴드의 스트랩 끝을 손목에 감고 제품 내부에서 작업할 때 정전기 방전을 방지하기 위해 클립 끝을 금속 접지에 고정합니다.
+. link:reinstalling-sg6200-into-cabinet-or-rack.html["캐비닛 또는 랙에서 제품을 분리하십시오"]상단 덮개에 액세스합니다.
+
+
+. 제품 덮개의 파란색 잠금 버튼을 눌러 덮개 래치를 해제하십시오.
++
+image:../media/drw_s2025_cover_replace_ieops-2559.svg["어플라이언스 덮개 잠금 해제 및 제거"]
+
+. 걸쇠가 멈출 때까지 어플라이언스 섀시의 뒤쪽으로 돌려 덮개를 섀시에서 조심스럽게 들어올려 한쪽에 둡니다.
+
+
+
+
+== 2단계: 덮개 재설치
+
+.단계
+. 덮개 걸쇠를 연 상태에서 덮개를 섀시 위에 맞춘 다음 조심스럽게 내립니다.
+. 덮개가 멈추고 덮개가 섀시에 완전히 장착될 때까지 덮개 래치를 앞으로 또는 아래로 돌립니다. 덮개의 전면 가장자리를 따라 틈이 없는지 확인합니다.
++
+덮개가 완전히 장착되지 않으면 제품을 랙에 밀어 넣지 못할 수 있습니다.
+
+. link:reinstalling-sg6200-into-cabinet-or-rack.html["캐비닛 또는 랙에 제품을 다시 설치합니다"].
+

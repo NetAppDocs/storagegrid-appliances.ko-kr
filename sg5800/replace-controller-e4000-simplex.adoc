@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg5800, storage node, storage appliance, Replacing, replace, e4000, controller, remove, removing, removal, install, installing, installation 
 summary: E4000 컨트롤러가 최적으로 작동하지 않거나 고장난 경우 교체해야 할 수 있습니다. 
 ---
-= E4000 컨트롤러 교체(SG5800)
+= SG5800의 E4000 컨트롤러를 교체하십시오
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -27,7 +27,7 @@ NOTE: 절차가 동일하지 않으므로 E-Series 지침에 따라 StorageGRID 
 * 을 사용하여 그리드 관리자에 로그인해야 https://docs.netapp.com/us-en/storagegrid/admin/web-browser-requirements.html["지원되는 웹 브라우저"^] 합니다.
 * SANtricity System Manager 액세스:
 +
-** 그리드 관리자에서 * nodes * > *_appliance node_ * > * SANtricity System Manager * 를 선택합니다. 컨트롤러 정보는 에 https://docs.netapp.com/us-en/storagegrid/monitor/viewing-santricity-system-manager-tab.html["SANtricity 시스템 관리자 탭"^]있습니다.
+** Grid Manager에서 *노드* > *_어플라이언스 노드_* > *SANtricity System Manager*를 선택합니다. 컨트롤러 정보는 https://docs.netapp.com/us-en/storagegrid/monitor/viewing-santricity-system-manager-tab.html["SANtricity 시스템 관리자 탭"^]에 있습니다.
 ** 관리 스테이션의 브라우저에서 컨트롤러의 도메인 이름 또는 IP 주소를 가리킵니다.
 
 
@@ -360,7 +360,7 @@ passPhrase="passPhrase";
 
 . 재부팅이 완료되었고 노드가 그리드에 다시 합류했는지 확인하세요.
 +
-.. 그리드 관리자에서 *노드*를 선택합니다.
+.. Grid Manager에서 *노드*를 선택합니다.
 .. 어플라이언스 노드가 정상 상태(녹색 확인 표시 아이콘)인지 확인하십시오.image:../media/icon_alert_green_checkmark.png["녹색 확인 표시"] (노드 이름 왼쪽에 있음)은 활성화된 알림이 없고 노드가 그리드에 연결되었음을 나타냅니다.
 
 
@@ -387,4 +387,4 @@ passPhrase="passPhrase";
 
 
 .다음 단계
-부품을 교체한 후 키트와 함께 제공된 RMA 지침에 따라 오류가 발생한 부품을 NetApp에 반환합니다. 를 참조하십시오 https://mysupport.netapp.com/site/info/rma["부품 반납 및 교체"^] 페이지를 참조하십시오.
+부품을 교체한 후에는 키트에 동봉된 RMA 지침에 따라 고장난 부품을 NetApp으로 반송하십시오.  https://mysupport.netapp.com/site/info/rma["부품 반품 및 교체"^] 페이지에서 자세한 내용을 참조하십시오.

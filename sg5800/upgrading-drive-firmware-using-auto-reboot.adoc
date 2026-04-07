@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg5800, storage node, storage appliance, upgrade, firmware, drive, disk, automatic 
 summary: StorageGRID Appliance Installer는 어플라이언스를 재부팅하는 동안 최신 E-Series 드라이브 펌웨어 파일을 자동으로 설치합니다. 
 ---
-= 어플라이언스 재부팅 중 SG5800 드라이브 펌웨어를 자동으로 업그레이드합니다.
+= 재부팅 중 SG5800 드라이브 펌웨어 자동 업그레이드
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

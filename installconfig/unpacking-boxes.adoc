@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: unpack, unbox, prepare, inventory, components, contents 
 summary: StorageGRID 제품을 설치하기 전에 모든 상자의 포장을 풀고 내용물을 포장 명세서에 있는 품목과 비교합니다. 
 ---
-= 박스 포장을 풉니다
+= StorageGRID 어플라이언스 박스 개봉
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -72,6 +72,42 @@ image::../media/rail_kit.gif[레일 키트]
 image::../media/sgf_6112_front_bezel.png[전면 베젤]
 
 --
+
+
+* * 전원 코드 *
++
+
+TIP: 캐비닛에는 제품과 함께 제공된 전원 코드 대신 사용하는 특수 전원 코드가 있을 수 있습니다.
+
++
+해당 국가용 전원 코드 2개::
++
+--
+image::../media/power_cords.gif[전원 코드]
+
+--
+
+
+
+
+--
+.SG120 및 SG1200
+--
+* * 하드웨어 *
++
+SG120 또는 SG1200::
++
+--
+image::../media/sg120_front_view.png[전면 드라이브 SG120 및 SG1200 어플라이언스]
+
+--
+레일 키트(지침 포함::
++
+--
+image::../media/rail_kit.gif[레일 키트]
+
+--
+전면 베젤(표시되지 않음)::
 
 
 * * 전원 코드 *
@@ -518,6 +554,128 @@ image::../media/rail_kit.gif[레일 키트]
 image::../media/sgf_6112_front_bezel.png[전면 베젤]
 
 --
+
+
+* * 전원 코드 *
++
+
+TIP: 캐비닛에는 제품과 함께 제공된 전원 코드 대신 사용하는 특수 전원 코드가 있을 수 있습니다.
+
++
+해당 국가용 전원 코드 2개::
++
+--
+image::../media/power_cords.gif[전원 코드]
+
+--
+
+
+
+
+--
+.SG6200
+--
+* *SG6260 하드웨어*
++
+SG6200-CN 컨트롤러::
++
+--
+image::../media/s25_front_with_ssds.png[SG6200-CN 컨트롤러]
+
+--
+드라이브가 설치되지 않은 E4000 컨트롤러 쉘프::
++
+--
+image::../media/de460c_table_size.gif[E4000 4U 컨트롤러]
+
+--
+전면 베젤 2개(표시되지 않음)::
++
+--
+image::../media/rail_kit.gif[레일 키트]
+
+--
+NL-SAS 드라이브 60개::
++
+--
+image::../media/sg5760_drive.gif[NL-SAS 드라이브 60개]
+
+--
+네 개의 핸들::
++
+--
+image::../media/handles.gif[E4000 핸들]
+
+--
+사각 구멍 랙 설치용 후면 브래킷 및 케이지 너트::
++
+--
+image::../media/back_brackets_table_size.gif[SG5860용 후면 브래킷 및 케이지 너트]
+
+--
+100GbE-4x25GbE 브레이크아웃 인터커넥트 케이블 1개::
++
+--
+image::../media/sg6100_4x25gbe_spf28_cable.png[100GbE~4x25GbE 브레이크아웃 케이블]
+
+--
+해당 국가용 전원 코드 4개::
++
+--
+image::../media/power_cords.gif[전원 코드]
+
+--
+
+
+* *SG6260 확장 쉘프*
++
+드라이브가 설치되지 않은 확장 쉘프::
++
+--
+image::../media/de460c_table_size.gif[E4000 4U 컨트롤러]
+
+--
+전면 베젤(표시되지 않음)::
++
+--
+image::../media/sg5760_drive.gif[드라이브]
+
+--
+지침이 있는 레일 키트 1개::
++
+--
+image::../media/rail_kit.gif[레일 키트]
+
+--
+네 개의 핸들::
++
+--
+image::../media/handles.gif[E4000 핸들]
+
+--
+사각 구멍 랙 설치용 후면 브래킷 및 케이지 너트::
++
+--
+image::../media/back_brackets_table_size.gif[SG5860용 후면 브래킷 및 케이지 너트]
+
+--
+
+
+* *SGF6212 하드웨어*
++
+SGF6212::
++
+--
+image::../media/s25_front_with_ssds.png[전면 드라이브 SGF6212 어플라이언스]
+
+--
+레일 키트(지침 포함::
++
+--
+image::../media/rail_kit.gif[레일 키트]
+
+--
+전면 베젤(표시되지 않음)::
 
 
 * * 전원 코드 *

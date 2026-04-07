@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: install, sg6100, sg6112, expansion shelf, cabinet, rack, drives 
 summary: SG6160 및 SGF6112의 경우 캐비닛 또는 랙에 레일을 설치하고 컨트롤러 쉘프, 확장 쉘프 및 컴퓨팅 컨트롤러를 레일에 밀어넣습니다. 
 ---
-= 캐비닛 또는 랙에 설치(SG6100)
+= SG6100을 캐비닛 또는 랙에 설치하십시오
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

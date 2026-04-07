@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords:  
 summary:  
 ---
-= 스토리지 컨트롤러 쉘프의 배터리 교체(SG6160)
+= SG6160 스토리지 컨트롤러 쉘프의 배터리 교체
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -23,7 +23,7 @@ SANtricity 시스템 관리자에서 Recovery Guru의 세부 정보를 검토하
 * 컨트롤러 캐니스터에 연결된 각 케이블을 식별하는 레이블입니다.
 * SANtricity System Manager 액세스:
 +
-** 그리드 관리자에서 * nodes * > *_appliance node_ * > * SANtricity System Manager * 를 선택합니다. 컨트롤러 정보는 에 https://docs.netapp.com/us-en/storagegrid/monitor/viewing-santricity-system-manager-tab.html["SANtricity 시스템 관리자 탭"]있습니다.
+** Grid Manager에서 *노드* > *_어플라이언스 노드_* > *SANtricity System Manager*를 선택합니다. 컨트롤러 정보는 https://docs.netapp.com/us-en/storagegrid/monitor/viewing-santricity-system-manager-tab.html["SANtricity 시스템 관리자 탭"]에 있습니다.
 ** 관리 스테이션의 브라우저에서 컨트롤러의 도메인 이름 또는 IP 주소를 가리킵니다.
 
 

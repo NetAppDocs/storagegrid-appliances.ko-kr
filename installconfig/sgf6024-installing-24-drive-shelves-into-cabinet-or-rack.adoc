@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg6000, storage node, storage appliance, install, installing, installation, cabinet, rack, controller, drive shelf, drive shelves, 24-drive, shelf, shelves, rail, rails 
 summary: 캐비닛 또는 랙에 EF570 컨트롤러 셸프용 레일 세트를 설치한 다음 레일을 따라 어레이를 밀어 넣습니다. 
 ---
-= 24 드라이브 쉘프 설치(SGF6024)
+= SGF6024용 24드라이브 쉘프 설치
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

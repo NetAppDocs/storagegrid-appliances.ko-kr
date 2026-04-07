@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: BMC, baseboard management controller, access, open, login 
 summary: BMC 관리 포트의 DHCP 또는 고정 IP 주소를 사용하여 다음 어플라이언스 모델에서 BMC 인터페이스에 액세스할 수 있습니다.  
 ---
-= BMC 인터페이스에 액세스합니다
+= StorageGRID 어플라이언스에서 BMC 인터페이스에 액세스합니다
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -15,10 +15,15 @@ BMC 관리 포트의 DHCP 또는 고정 IP 주소를 사용하여 다음 어플�
 
 * SG100을 참조하십시오
 * SG110입니다
+* SG120
 * SG1000입니다
 * SG1100으로 문의하십시오
-* SG6000 을 참조하십시오
-* SG6100
+* SG1200
+* SG6060입니다
+* SGF6112를 참조하십시오
+* SGF6212
+* SG6160
+* SG6260
 
 
 .시작하기 전에
@@ -37,6 +42,11 @@ image::../media/sg100_bmc_management_port.png[SG100 BMC 관리 포트]
 image::../media/sgf6112_cn_bmc_management_port.png[BMC 관리 포트 SG110]
 
 --
+.SG120
+--
+image::../media/sg120_bmc_management_port.png[BMC 관리 포트 SG120]
+
+--
 .SG1000입니다
 --
 image::../media/sg1000_bmc_management_port.png[SG1000 BMC 관리 포트]
@@ -45,6 +55,11 @@ image::../media/sg1000_bmc_management_port.png[SG1000 BMC 관리 포트]
 .SG1100으로 문의하십시오
 --
 image::../media/sg1100_bmc_management_port.png[BMC 관리 포트 SG1100]
+
+--
+.SG1200
+--
+image::../media/sg1200_bmc_management_port.png[BMC 관리 포트 SG1200]
 
 --
 .SG6000 을 참조하십시오
@@ -61,6 +76,17 @@ image::../media/sgf6112_cn_bmc_management_port.png[BMC 관리 포트 SGF6112]
 _SG6100-CN_:
 
 image::../media/sg6100_cn_bmc_management_port.png[BMC 관리 포트 SG610-CN]
+
+--
+.SG6200
+--
+_SGF6212_:
+
+image::../media/sgf6212_bmc_management_port.png[BMC 관리 포트 SGF6212]
+
+_SG6200-CN_:
+
+image::../media/sg6200_cn_bmc_management_port.png[BMC 관리 포트 SG6200-CN]
 
 --
 ====
@@ -85,9 +111,6 @@ NOTE: 아직 구성하지 않은 경우 `BMC_Port_IP`의 지침을 따릅니다 
 NOTE: 기본 사용자는 StorageGRID 어플라이언스를 설치한 시기에 따라 다릅니다. 기본 사용자는 새 설치의 경우 * admin *, 이전 설치의 경우 * root * 입니다.
 
 . 로그인 * 을 선택합니다.
-+
-image::../media/bmc_dashboard.gif[BMC 대시보드]
-
 . 선택적으로 * 설정 * > * 사용자 관리 * 를 선택하고 "사용 안 함" 사용자를 클릭하여 추가 사용자를 생성합니다.
 +
 

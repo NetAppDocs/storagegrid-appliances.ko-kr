@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: sg6000, sg6060, sg6060x, storage appliance 
 summary: StorageGRID SG6060 및 SG6060X 어플라이언스에는 각각 스토리지 컨트롤러 2개와 드라이브 60개가 포함된 컴퓨팅 컨트롤러 및 스토리지 컨트롤러 쉘프가 포함되어 있습니다. 
 ---
-= SG6060 및 SG6060X 장비:개요
+= StorageGRID SG6060 및 SG6060X 어플라이언스
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -137,7 +137,7 @@ LED를 식별합니다
  a| 
 * 파란색, 깜박임: 캐비닛이나 랙에 있는 제품을 나타냅니다.
 * 파란색, 켜짐: 캐비닛이나 랙에 있는 제품을 나타냅니다.
-* 꺼짐: 캐비닛이나 랙에서 제품을 육안으로 확인할 수 없습니다.
+* 꺼짐: 제품이 캐비닛이나 랙에서 육안으로 식별되지 않습니다.
 
 
 |===

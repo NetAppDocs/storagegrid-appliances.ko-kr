@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg110, sg1100, service appliance, services appliance, gateway Node, admin node, overview, models, features, applications, how to use, services 
 summary: 'StorageGRID SG110 서비스 어플라이언스와 SG1100 서비스 어플라이언스는 게이트웨이 노드 및 관리자 노드로 작동하여 StorageGRID 시스템에서 고가용성 로드 밸런싱 서비스를 제공할 수 있습니다. 두 어플라이언스 모두 게이트웨이 노드 및 관리 노드\(운영 또는 비운영\)로 동시에 작동할 수 있습니다.' 
 ---
-= SG110 및 SG1100 어플라이언스: 개요
+= StorageGRID SG110 및 SG1100 어플라이언스
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -72,7 +72,7 @@ LED를 식별합니다
  a| 
 * 파란색, 깜박임: 캐비닛이나 랙에 있는 제품을 나타냅니다.
 * 파란색, 켜짐: 캐비닛이나 랙에 있는 제품을 나타냅니다.
-* 꺼짐: 캐비닛이나 랙에서 제품을 육안으로 확인할 수 없습니다.
+* 꺼짐: 제품이 캐비닛이나 랙에서 육안으로 식별되지 않습니다.
 
 
 |===

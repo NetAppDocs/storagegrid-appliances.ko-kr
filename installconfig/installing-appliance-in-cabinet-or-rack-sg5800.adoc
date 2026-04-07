@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg5800, sg5812, sg5860, install, cabinet, rack, rails, drives 
 summary: 캐비닛 또는 랙에 레일 세트를 설치한 다음 제품을 레일에 밀어 넣습니다. SG5760을 사용하는 경우 어플라이언스를 설치한 후 드라이브를 설치하십시오. 
 ---
-= 캐비닛 또는 랙에 설치(SG5800)
+= SG5800을 캐비닛 또는 랙에 설치하십시오
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

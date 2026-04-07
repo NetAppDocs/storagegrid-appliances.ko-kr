@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg6100, sgf6112, troubleshoot, troubleshooting, hardware, install, installation, boot codes, boot-up codes, start codes, codes, boot, start, bmc, error codes, setup, hang, hangs, fails, failure, stop, terminate, terminates, stuck, connection, sg6160, sg5800, e4000 
 summary: 설치 중에 문제가 발생하는 경우 하드웨어 설정 및 연결 문제와 관련된 문제 해결 정보를 검토하는 것이 도움이 될 수 있습니다. 
 ---
-= 하드웨어 설치 문제 해결(SG5800 또는 SG6100)
+= SG5800 또는 SG6100 하드웨어 설치 문제 해결
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

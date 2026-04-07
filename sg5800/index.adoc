@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords:  
 summary:  
 ---
-= SG5800 어플라이언스를 유지 관리합니다
+= SG5800 어플라이언스 유지 관리
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: E4000 replace drive, replacing E4000 drive, E4000 replace drive, replacing E4000 drive, E4000, E-Series, eseries. sg5812 
 summary: SG5812에서 드라이브를 교체할 수 있습니다. 
 ---
-= SG5812의 드라이브를 교체합니다
+= SG5812의 드라이브 교체
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -24,7 +24,7 @@ StorageGRID 그리드 관리자는 어플라이언스 상태를 모니터링하�
 ** ESD 밴드이거나 다른 정전기 방지 예방 조치를 취했습니다.
 ** SANtricity System Manager 액세스:
 +
-*** 그리드 관리자에서 * nodes * > *_appliance node_ * > * SANtricity System Manager * 를 선택합니다. 컨트롤러 정보는 에 https://docs.netapp.com/us-en/storagegrid/monitor/viewing-santricity-system-manager-tab.html["SANtricity 시스템 관리자 탭"]있습니다.
+*** Grid Manager에서 *노드* > *_어플라이언스 노드_* > *SANtricity System Manager*를 선택합니다. 컨트롤러 정보는 https://docs.netapp.com/us-en/storagegrid/monitor/viewing-santricity-system-manager-tab.html["SANtricity 시스템 관리자 탭"]에 있습니다.
 *** 관리 스테이션의 브라우저에서 컨트롤러의 도메인 이름 또는 IP 주소를 가리킵니다.
 
 

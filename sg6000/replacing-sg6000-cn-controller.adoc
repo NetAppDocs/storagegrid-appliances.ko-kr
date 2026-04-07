@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg6000, storage node, storage appliance, Replacing, replace, sg6000-cn, controller, remove, removing, removal, install, installing, installation 
 summary: SG6000-CN 컨트롤러가 최적의 상태로 작동하지 않거나 오류가 발생한 경우 교체해야 할 수 있습니다. 
 ---
-= SG6000-CN 컨트롤러를 교체합니다
+= SG6000-CN 컨트롤러 교체
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -119,7 +119,7 @@ NOTE: 설치 프로세스의 일부 단계에서는 서비스 랩톱 연결을 �
 . 어플라이언스 노드가 그리드 관리자에 표시되고 경고가 나타나지 않는지 확인합니다.
 
 
-부품을 교체한 후 키트와 함께 제공된 RMA 지침에 따라 오류가 발생한 부품을 NetApp에 반환합니다. 를 참조하십시오 https://mysupport.netapp.com/site/info/rma["부품 반납 및 교체"^] 페이지를 참조하십시오.
+부품을 교체한 후에는 키트에 동봉된 RMA 지침에 따라 고장난 부품을 NetApp으로 반송하십시오.  https://mysupport.netapp.com/site/info/rma["부품 반품 및 교체"^] 페이지에서 자세한 내용을 참조하십시오.
 
 .관련 정보
 * link:../installconfig/sg6000-cn-installing-into-cabinet-or-rack.html["SG6000-CN을 캐비닛 또는 랙에 설치합니다"]

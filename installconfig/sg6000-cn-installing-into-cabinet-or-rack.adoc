@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg6000, storage node, storage appliance, install, installing, installation, cabinet, rack, controller, sg6000-cn, rail, rails 
 summary: 캐비닛 또는 랙에 SG6000-CN 컨트롤러용 레일 세트를 설치한 다음 레일을 따라 컨트롤러를 밀어 넣습니다. 
 ---
-= SG6000-CN 컨트롤러(SG6060 및 SG6024) 설치
+= SG6060 및 SG6024용 SG6000-CN 컨트롤러를 설치합니다
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

@@ -1,10 +1,10 @@
 ---
 permalink: commonhardware/manage-drives-tab.html 
 sidebar: sidebar 
-keywords: sgf6112, sg110, sg1100, sg6160, manage drives tab, locate drive, fail drive, logically replace drive 
+keywords: sgf6112, sg110, sg1100, sg6160, sg6200, sg6260, sgf6212 manage drives tab, locate drive, fail drive, logically replace drive 
 summary: Grid Manager의 Manage drives 탭을 사용하여 이 기능을 지원하는 어플라이언스에 대한 드라이브의 문제 해결 및 유지 보수 작업을 수행할 수 있습니다. 
 ---
-= 드라이브 관리 탭(SG110, SG1100, SGF6112 및 SG6160) 사용
+= SG110, SG120, SG1100, SG1200, SG6100 및 SG6200 StorageGRID 어플라이언스의 경우 드라이브 관리 탭을 사용하십시오.
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -50,7 +50,7 @@ image:../media/manage_drives_tab_details.png["드라이브 관리 탭 드라이�
 
 어플라이언스에서 드라이브를 물리적으로 찾으려면:
 
-. 그리드 관리자에서 * nodes * > * _data center_ * 를 선택합니다.
+. Grid Manager에서 *노드* > *_데이터 센터_*를 선택합니다.
 . select *_appliance storage node_ * > * 드라이브 관리 * > * 레이아웃 * > * _drive_ * 를 선택합니다.
 +
 드라이브 세부 정보 패널이 나타납니다.
@@ -70,7 +70,7 @@ image:../media/manage_drives_tab_details.png["드라이브 관리 탭 드라이�
 
 스토리지 어플라이언스의 드라이브를 재구성하거나 다시 초기화해야 하는 경우:
 
-. 그리드 관리자에서 * nodes * > * _data center_ * 를 선택합니다.
+. Grid Manager에서 *노드* > *_데이터 센터_*를 선택합니다.
 . select *_appliance storage node_ * > * 드라이브 관리 * > * 레이아웃 * > * _drive_ * 를 선택합니다.
 +
 드라이브 세부 정보 패널이 나타납니다.
@@ -87,7 +87,7 @@ image:../media/manage_drives_tab_details.png["드라이브 관리 탭 드라이�
 
 문제 해결을 위해 결함이 있는 것으로 의심되는 드라이브를 수동으로 "실패"할 수 있습니다. 그러면 해당 드라이브 없이 시스템이 실행됩니다.
 
-. 그리드 관리자에서 * nodes * > * _data center_ * 를 선택합니다.
+. Grid Manager에서 *노드* > *_데이터 센터_*를 선택합니다.
 . select *_appliance storage node_ * > * 드라이브 관리 * > * 레이아웃 * > * _drive_ * 를 선택합니다.
 +
 드라이브 세부 정보 패널이 나타납니다.

@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storage node, storage appliance, SANtricity System Manager, SANtricity, System Manager, configure, configuring, setup, set up, setting up, access, accessing, E-Series AutoSupport, autosupport, configure, configuring, setup, set up, setting up, access, accessing, hardware, status, diagnostic, environment drives, drive, temperature, IP, IP address, management port, Appliance Installer 
 summary: SANtricity 시스템 관리자를 사용하여 스토리지 컨트롤러 쉘프에 있는 스토리지 컨트롤러, 스토리지 디스크 및 기타 하드웨어 구성 요소의 상태를 모니터링할 수 있습니다. 또한 관리 포트를 사용하지 않고 어플라이언스에서 AutoSupport 메시지를 보낼 수 있도록 E-Series AutoSupport에 대한 프록시를 구성할 수도 있습니다. 
 ---
-= SANtricity System Manager 구성(SG6160, SG6000, SG5700 및 SG5800)
+= SG6260, SG6160, SG6000, SG5700 및 SG5800 StorageGRID 어플라이언스에 대한 SANtricity 구성
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -13,24 +13,45 @@ summary: SANtricity 시스템 관리자를 사용하여 스토리지 컨트롤�
 [role="lead"]
 SANtricity 시스템 관리자를 사용하여 스토리지 컨트롤러 쉘프에 있는 스토리지 컨트롤러, 스토리지 디스크 및 기타 하드웨어 구성 요소의 상태를 모니터링할 수 있습니다. 또한 관리 포트를 사용하지 않고 어플라이언스에서 AutoSupport 메시지를 보낼 수 있도록 E-Series AutoSupport에 대한 프록시를 구성할 수도 있습니다.
 
+다음 StorageGRID 어플라이언스는 SANtricity System Manager에 액세스할 수 있습니다.
+
+* SG5712를 참조하십시오
+* SG5760입니다
+* SG5812
+* SG5860
+* SGF6024를 참조하십시오
+* SG6060입니다
+* SG6160
+* SG6260
+
+
+SANtricity 시스템 관리자를 사용하여 다음을 모니터링할 수 있습니다.
+
+* 스토리지 어레이 레벨 성능, I/O 지연 시간, CPU 활용률, 처리량 등의 성능 데이터
+* 하드웨어 구성 요소 상태입니다
+* 진단 데이터 보기를 포함한 지원 기능
+
+
+SANtricity 시스템 관리자를 사용하여 다음 설정을 구성할 수 있습니다.
+
+* 스토리지 컨트롤러 쉘프에 있는 구성 요소에 대한 e-메일 경고, SNMP 경고 또는 syslog 알림을 제공합니다
+* 스토리지 컨트롤러 쉘프의 구성요소에 대한 E-Series AutoSupport 설정입니다.
++
+E-Series AutoSupport에 대한 자세한 내용은 를 https://docs.netapp.com/us-en/e-series-family/index.html["NetApp E-Series 설명서"^]참조하십시오.
+
+* 보안 드라이브 잠금 해제에 필요한 드라이브 보안 키
++
+
+NOTE: 어플라이언스에서 드라이브 보안 기능이 활성화된 경우 SANtricity System Manager를 설정하고 액세스 권한을 확보해야 합니다.
+
+* SANtricity 시스템 관리자에 액세스하기 위한 관리자 암호입니다
+
+
 
 
 == SANtricity 시스템 관리자를 설정하고 액세스합니다
 
 스토리지 컨트롤러의 하드웨어를 모니터링하거나 E-Series AutoSupport를 구성하려면 스토리지 컨트롤러의 SANtricity System Manager에 액세스해야 할 수 있습니다.
-
-.시작하기 전에
-* 을 사용하고 https://docs.netapp.com/us-en/storagegrid/admin/web-browser-requirements.html["지원되는 웹 브라우저"^] 있습니다.
-* 그리드 관리자를 통해 SANtricity 시스템 관리자에 액세스하려면 StorageGRID를 설치했으며 스토리지 어플라이언스 관리자 권한이나 루트 액세스 권한이 있어야 합니다.
-* StorageGRID 어플라이언스 설치 프로그램을 사용하여 SANtricity 시스템 관리자에 액세스하려면 SANtricity 시스템 관리자 사용자 이름과 암호가 있어야 합니다.
-* 웹 브라우저를 통해 SANtricity System Manager에 직접 액세스하려면 SANtricity System Manager 관리자의 사용자 이름과 암호를 알고 있어야 합니다.
-
-
-
-NOTE: 그리드 관리자 또는 StorageGRID 어플라이언스 설치 프로그램을 사용하여 SANtricity 시스템 관리자에 액세스하려면 SANtricity 펌웨어 8.70 이상이 있어야 합니다. StorageGRID 어플라이언스 설치 프로그램을 사용하여 * 도움말 * > * 정보 * 를 선택하여 펌웨어 버전을 확인할 수 있습니다.
-
-
-NOTE: 그리드 관리자 또는 어플라이언스 설치 프로그램에서 SANtricity 시스템 관리자에 액세스하는 것은 일반적으로 하드웨어를 모니터링하고 E-Series AutoSupport를 구성하는 데만 사용됩니다. 펌웨어 업그레이드와 같은 SANtricity System Manager 내의 많은 기능과 작업은 StorageGRID 어플라이언스 모니터링에는 적용되지 않습니다. 문제를 방지하려면 항상 어플라이언스에 대한 하드웨어 설치 및 유지 관리 지침을 따르십시오.
 
 .이 작업에 대해
 설치 및 구성 프로세스 단계에 따라 SANtricity System Manager에 액세스하는 방법에는 세 가지가 있습니다.
@@ -67,11 +88,24 @@ E-Series AutoSupport에 대한 자세한 내용은 를 https://docs.netapp.com/u
 * SANtricity 시스템 관리자에 액세스하기 위한 관리자 암호입니다
 
 
+.시작하기 전에
+* 을 사용하고 https://docs.netapp.com/us-en/storagegrid/admin/web-browser-requirements.html["지원되는 웹 브라우저"^] 있습니다.
+* 그리드 관리자를 통해 SANtricity 시스템 관리자에 액세스하려면 StorageGRID를 설치했으며 스토리지 어플라이언스 관리자 권한이나 루트 액세스 권한이 있어야 합니다.
+* StorageGRID 어플라이언스 설치 프로그램을 사용하여 SANtricity 시스템 관리자에 액세스하려면 SANtricity 시스템 관리자 사용자 이름과 암호가 있어야 합니다.
+* 웹 브라우저를 통해 SANtricity System Manager에 직접 액세스하려면 SANtricity System Manager 관리자의 사용자 이름과 암호를 알고 있어야 합니다.
+
+
+
+NOTE: 그리드 관리자 또는 StorageGRID 어플라이언스 설치 프로그램을 사용하여 SANtricity 시스템 관리자에 액세스하려면 SANtricity 펌웨어 8.70 이상이 있어야 합니다. StorageGRID 어플라이언스 설치 프로그램을 사용하여 * 도움말 * > * 정보 * 를 선택하여 펌웨어 버전을 확인할 수 있습니다.
+
+
+NOTE: 그리드 관리자 또는 어플라이언스 설치 프로그램에서 SANtricity 시스템 관리자에 액세스하는 것은 일반적으로 하드웨어를 모니터링하고 E-Series AutoSupport를 구성하는 데만 사용됩니다. 펌웨어 업그레이드와 같은 SANtricity System Manager 내의 많은 기능과 작업은 StorageGRID 어플라이언스 모니터링에는 적용되지 않습니다. 문제를 방지하려면 항상 어플라이언스에 대한 하드웨어 설치 및 유지 관리 지침을 따르십시오.
+
 .단계
 . 다음 중 하나를 수행합니다.
 +
 ** StorageGRID 어플라이언스 설치 프로그램을 사용하여 * 고급 * > * SANtricity 시스템 관리자 * 를 선택합니다
-** Grid Manager를 사용하여 * nodes *>(노드 *)를 선택합니다 `*_appliance Storage Node_*` > * SANtricity 시스템 관리자 *
+** 그리드 관리자를 사용하고 *노드* > `*_appliance Storage Node_*` > *SANtricity System Manager*를 선택하십시오.
 
 
 +
@@ -157,6 +191,22 @@ SG6160 스토리지 어플라이언스는 SG6100-CN 컴퓨팅 컨트롤러 및 E
 
 
 --
+.SG6260
+--
+SG6260 스토리지 어플라이언스는 SG6200-CN 컴퓨팅 컨트롤러와 E4000 컨트롤러 쉘프 모두에 FIPS 규격 드라이브를 장착할 수 있습니다. 드라이브 암호화는 SG6200-CN 드라이브와 E4000 드라이브에 대해 별도로 구성됩니다.
+
+.. link:optional-enabling-node-encryption.html#drive-encryption["드라이브 암호화를 활성화합니다"] SG6200-CN 컴퓨팅 노드에 설치된 SED SSD용입니다.
+.. 보안 키(읽기/쓰기 액세스를 위해 컨트롤러와 드라이브에서 공유하는 문자열)를 생성합니다.
++
+*** 컨트롤러의 영구 메모리에서 또는 키 관리 서버에서 제공하는 외부 키를 사용할 수 있습니다 https://docs.netapp.com/us-en/e-series-santricity/sm-settings/create-internal-security-key.html["내부 키를 만듭니다"^].
+*** 키 관리 서버에서 제공하는 외부 키를 사용하려면 먼저 SANtricity System Manager에서 확인해야 https://docs.netapp.com/us-en/e-series-santricity/sm-settings/overview-drive-security.html["키 관리 서버로 인증을 설정합니다"^] 합니다.
+
+
+.. link:deploying-appliance-storage-node.html["설치를 시작합니다"] 있습니다.
+.. 설치가 완료된 후 https://docs.netapp.com/us-en/e-series-santricity/sm-storage/enable-security.html["드라이브 보안을 활성화합니다"^] SANtricity System Manager에서 모든 디스크 풀 또는 볼륨 그룹을 확인합니다.
+
+
+--
 ====
 
 
@@ -226,7 +276,7 @@ image::../media/sam_hardware_controllers_a_and_b.gif[SANtricity 시스템 관리
 DHCP 할당 주소는 언제든지 변경할 수 있습니다. 고정 IP 주소를 컨트롤러에 할당하여 일관성 있는 접근성을 보장합니다.
 
 
-NOTE: StorageGRID 어플라이언스 설치 프로그램(* 고급*>* SANtricity 시스템 관리자*) 또는 그리드 관리자(* 노드*>* SANtricity 시스템 관리자*)에서 SANtricity 시스템 관리자에 액세스할 수 없는 경우에만 이 절차를 따르십시오.
+NOTE: StorageGRID Appliance Installer(*고급* > *SANtricity System Manager*) 또는 Grid Manager(*노드* > *SANtricity System Manager*)에서 SANtricity System Manager에 액세스할 수 없는 경우에만 이 절차를 따르십시오.
 
 .단계
 . 클라이언트에서 StorageGRID 어플라이언스 설치 프로그램의 URL을 입력합니다

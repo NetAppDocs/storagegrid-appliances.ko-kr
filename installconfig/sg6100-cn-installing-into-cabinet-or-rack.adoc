@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg6100, storage node, storage appliance, install, installing, installation, cabinet, rack, controller, sg6100-cn, rail, rails, sg6160 
 summary: SG6100-CN 컨트롤러용 레일 세트를 캐비닛이나 랙에 설치한 다음 컨트롤러를 레일에 밀어 넣습니다. 
 ---
-= SG6100-CN 컨트롤러 설치(SG6160)
+= SG6160용 SG6100-CN 컨트롤러를 설치합니다
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

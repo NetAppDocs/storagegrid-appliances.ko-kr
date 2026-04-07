@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sgf6112, storage node, storage appliance, install, installing, installation, cabinet, rack 
 summary: 캐비닛 또는 랙에서 SGF6112를 분리하여 상단 덮개에 액세스하거나 제품을 다른 위치로 이동한 다음 하드웨어 유지 관리가 완료되면 캐비닛이나 랙에 어플라이언스를 다시 설치합니다. 
 ---
-= 캐비닛 또는 랙에서 SGF6112 또는 SG6100-CN을 재배치합니다
+= 캐비닛 또는 랙에서 SGF6112 또는 SG6100-CN의 위치를 변경하십시오.
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -46,7 +46,7 @@ image::../media/sg6060_rack_retaining_screws.png[SGF6112 또는 SG6100-CN 랙 �
 . 선택 사항: 캐비닛이나 랙에서 제품을 완전히 분리하는 경우 레일 키트의 지침에 따라 레일에서 제품을 분리하십시오.
 
 
-부품을 교체한 후 키트와 함께 제공된 RMA 지침에 따라 오류가 발생한 부품을 NetApp에 반환합니다. 를 참조하십시오 https://mysupport.netapp.com/site/info/rma["부품 반납 및 교체"^] 페이지를 참조하십시오.
+부품을 교체한 후에는 키트에 동봉된 RMA 지침에 따라 고장난 부품을 NetApp으로 반송하십시오.  https://mysupport.netapp.com/site/info/rma["부품 반품 및 교체"^] 페이지에서 자세한 내용을 참조하십시오.
 
 
 

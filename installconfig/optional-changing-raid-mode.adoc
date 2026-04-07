@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storage node, storage appliance, raid, raid mode, change, changing, modify, DDP, ddp16, RAID 6 
 summary: 일부 어플라이언스 모델에서는 스토리지 및 복구 요구 사항을 수용하기 위해 어플라이언스에서 다른 RAID 모드로 변경할 수 있습니다. 어플라이언스 스토리지 노드를 구축하기 전에만 모드를 변경할 수 있습니다. 
 ---
-= 선택 사항: RAID 모드 변경(SG5760, SG5860, SG6000 및 SG6160)
+= SG5760, SG5860, SG6000, SG6160 또는 SG6260의 RAID 모드 변경
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -14,6 +14,16 @@ summary: 일부 어플라이언스 모델에서는 스토리지 및 복구 요�
 일부 어플라이언스 모델에서는 스토리지 및 복구 요구 사항을 수용하기 위해 어플라이언스에서 다른 RAID 모드로 변경할 수 있습니다. 어플라이언스 스토리지 노드를 구축하기 전에만 모드를 변경할 수 있습니다.
 
 ConfigBuilder를 사용하여 JSON 파일을 생성하는 경우 RAID 모드를 자동으로 변경할 수 있습니다. 을 참조하십시오 link:automating-appliance-installation-and-configuration.html["어플라이언스 설치 및 구성 자동화"].
+
+다음 어플라이언스에서 RAID 모드를 변경할 수 있습니다.
+
+* SG5760입니다
+* SG5860
+* SGF6024를 참조하십시오
+* SG6060입니다
+* SG6160
+* SG6260
+
 
 .이 작업에 대해
 어플라이언스가 지원하는 경우 다음 볼륨 구성 옵션 중 하나를 선택할 수 있습니다.
@@ -25,7 +35,7 @@ NOTE: 볼륨 크기가 모든 DDP 및 RAID 유형에서 일관되지 않습니�
 +
 ** DDP는 RAID 6과 비교하여 시스템 성능을 향상하고, 드라이브 장애 후 리빌드 시간을 줄이고, 관리를 간소화합니다.
 ** 스토리지 어플라이언스 또는 확장 쉘프당 하나의 디스크 풀이 생성됩니다.
-** DDP는 SG5760, SG5860 및 SG6160 어플라이언스에서 드로어 손실 보호를 제공합니다.
+** DDP는 SG5760, SG5860, SG6160 및 SG6260 어플라이언스에서 드로어 손실 보호 기능을 제공합니다.
 +
 
 NOTE: DDP는 두 개의 SSD로 인해 SG6060 어플라이언스에는 드로어 손실 보호를 제공하지 않습니다. SG6060에 추가된 확장 쉘프에서는 서랍 손실 보호를 효과적으로 수행합니다.
@@ -120,6 +130,30 @@ StorageGRID 어플라이언스 설치 관리자 홈 페이지가 나타납니다
 
 --
 .SG6160
+--
+.시작하기 전에
+* StorageGRID에 연결할 수 있는 모든 클라이언트를 사용 중입니다.
+* 클라이언트에는 가  https://docs.netapp.com/us-en/storagegrid/admin/web-browser-requirements.html["지원되는 웹 브라우저"^]있습니다.
+
+
+.단계
+. 브라우저를 열고 어플라이언스의 컴퓨팅 컨트롤러에 대한 IP 주소 중 하나를 입력합니다.
++
+`*https://_Controller_IP_:8443*`
+
++
+`_Controller_IP_` 는 3개의 StorageGRID 네트워크 중 하나에 있는 컴퓨팅 컨트롤러(스토리지 컨트롤러가 아님)의 IP 주소입니다.
+
++
+StorageGRID 어플라이언스 설치 관리자 홈 페이지가 나타납니다.
+
+. 고급 * > * RAID 모드 * 를 선택합니다.
+. RAID 모드 구성 * 페이지의 모드 드롭다운 목록에서 원하는 RAID 모드를 선택합니다.
+. 저장 * 을 클릭합니다.
+
+
+--
+.SG6260
 --
 .시작하기 전에
 * StorageGRID에 연결할 수 있는 모든 클라이언트를 사용 중입니다.

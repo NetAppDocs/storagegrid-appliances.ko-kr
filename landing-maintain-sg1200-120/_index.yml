@@ -1,0 +1,37 @@
+---
+indexpage:
+  title: SG120 및 SG1200 서비스 어플라이언스 하드웨어 유지 관리
+  summary: SG120 및 SG1200 서비스 어플라이언스의 하드웨어를 유지 관리하십시오.
+  keywords: maintain storagegrid sg120, maintain storagegrid sg1200
+  lead: SG120 및 SG1200 서비스 어플라이언스의 하드웨어를 유지 관리하십시오.
+  tiles:
+  - title: 자주 수행하는 절차
+    links:
+    - title: 식별 LED를 켜거나 끕니다
+      url: "../sg120-1200/turning-sg120-and-sg1200-identify-led-on-and-off.html"
+    - title: 데이터 센터에서 어플라이언스를 찾습니다
+      url: "../sg120-1200/locating-sg120-and-sg1200-in-data-center.html"
+    - title: 제품의 전원을 껐다가 켭니다
+      url: "../sg120-1200/power-sg120-and-sg1200-off-on.html"
+    - title: 링크 구성을 변경합니다
+      url: "../sg120-1200/changing-link-configuration-of-sg120-and-sg1200-appliance.html"
+  - title: 랙 절차
+    links:
+    - title: SG120 또는 SG1200 어플라이언스 교체
+      url: "../sg120-1200/replacing-sg120-and-sg1200-appliance.html"
+    - title: 랙에서 SG120 또는 SG1200의 위치를 변경하십시오.
+      url: "../sg120-1200/reinstalling-sg120-and-sg1200-into-cabinet-or-rack.html"
+  - title: 하드웨어 절차
+    links:
+    - title: 덮개를 다시 끼웁니다
+      url: "../sg120-1200/reinstalling-sg120-and-sg1200-cover.html"
+    - title: 전원 공급 장치를 교체합니다
+      url: "../sg120-1200/replacing-one-or-more-power-supplies-in-sg120-and-sg1200-appliance.html"
+    - title: 팬을 교체합니다
+      url: "../sg120-1200/replacing-fan-in-sg120-and-sg1200.html"
+    - title: 드라이브를 교체합니다
+      url: "../sg120-1200/replacing-drive-in-sg120-and-sg1200.html"
+    - title: NIC를 교체합니다
+      url: "../sg120-1200/replace-nic-in-sg120-and-sg1200.html"
+    - title: CMOS 배터리 교체
+      url: "../sg120-1200/replace-cmos-in-sg120-and-sg1200.html"

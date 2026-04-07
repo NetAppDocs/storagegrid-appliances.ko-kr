@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg1000, SG100, power off, turn off, shut off, shutdown, shut down, 
 summary: 서비스 어플라이언스를 종료하여 하드웨어 유지 관리를 수행합니다. 
 ---
-= SG100 또는 SG1000을 종료합니다
+= SG100 또는 SG1000 서비스 어플라이언스를 종료합니다
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

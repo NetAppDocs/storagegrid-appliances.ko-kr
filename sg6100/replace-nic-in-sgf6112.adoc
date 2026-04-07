@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg6100, storage node, storage appliance, Replacing, replace, NIC, network interface card 
 summary: 'SGF6112의 네트워크 인터페이스 카드\(NIC\)가 제대로 작동하지 않거나 오류가 발생한 경우 이를 교체해야 할 수 있습니다.' 
 ---
-= SGF6112 또는 SG6100-CN의 내부 NIC를 교체합니다
+= SGF6112 또는 SG6100-CN의 내장 NIC를 교체합니다
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -174,4 +174,4 @@ image::../media/sgf6112_one-slot-riser_system-pin.png[1슬롯 라이저 조립�
 .작업을 마친 후
 다른 유지보수 절차가 없는 경우 제품 덮개를 다시 설치하고 제품을 랙에 다시 장착하고 케이블을 연결한 다음 전원을 공급합니다.
 
-부품을 교체한 후 키트와 함께 제공된 RMA 지침에 따라 오류가 발생한 부품을 NetApp에 반환합니다. 를 참조하십시오 https://mysupport.netapp.com/site/info/rma["부품 반납 및 교체"^] 페이지를 참조하십시오.
+부품을 교체한 후에는 키트에 동봉된 RMA 지침에 따라 고장난 부품을 NetApp으로 반송하십시오.  https://mysupport.netapp.com/site/info/rma["부품 반품 및 교체"^] 페이지에서 자세한 내용을 참조하십시오.

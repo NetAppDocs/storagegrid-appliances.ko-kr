@@ -1,0 +1,86 @@
+---
+section: sg6200
+title: SG6200 하드웨어 유지 관리
+url: "/landing-maintain-sg6200/index.html"
+entries:
+- title: 개요
+  pdf-filename: SG6200 하드웨어 유지 관리
+  url: "/sg6200/index.html"
+- title: 유지보수 구성 절차
+  pdf-filename: 유지 관리 구성 절차 - SG6200
+  entries:
+  - title: SANtricity 업그레이드(SG6260)
+    entries:
+    - title: 그리드 관리자를 사용하여 스토리지 컨트롤러의 SANtricity OS를 업그레이드합니다
+      url: "/sg6200/upgrading-santricity-os-on-storage-controllers-using-grid-manager-sg6260.html"
+    - title: 유지보수 모드를 사용하여 SG6260 컨트롤러의 SANtricity OS 업그레이드
+      url: "/sg6200/upgrading-santricity-os-on-storage-controllers-using-maintenance-mode-sg6260.html"
+  - title: SANtricity System Manager를 사용하여 드라이브 펌웨어 업그레이드(SG6260)
+    entries:
+    - title: 어플라이언스 재부팅 중에 SG6260 드라이브 펌웨어를 자동으로 업그레이드합니다
+      url: "/sg6200/upgrading-drive-firmware-using-auto-reboot.html"
+    - title: SANtricity System Manager 온라인 방식을 사용하여 SG6260 드라이브 펌웨어를 업그레이드하십시오
+      url: "/sg6200/upgrading-drive-firmware-using-santricity-system-manager-online.html"
+    - title: SANtricity System Manager 오프라인 방식을 사용하여 SG6260 드라이브 펌웨어 업그레이드
+      url: "/sg6200/upgrading-drive-firmware-using-santricity-system-manager-offline.html"
+    - title: 드라이브 펌웨어의 업그레이드 오류 문제 해결
+      url: "/sg6200/troubleshoot-upgrading-drive-firmware-using-santricity-system-manager.html"
+  - title: 식별 LED를 켜고 끕니다
+    url: "/sg6200/turning-sg6200-identify-led-on-and-off.html"
+  - title: 데이터 센터에서 어플라이언스를 찾습니다
+    url: "/sg6200/locating-sg6200-in-data-center.html"
+  - title: 제품의 전원을 껐다가 다시 켜십시오
+    url: "/sg6200/power-sg6200-off-on.html"
+  - title: 링크 구성을 변경합니다
+    url: "/sg6200/changing-link-configuration-of-sg6200-appliance.html"
+- title: 하드웨어 유지보수 절차
+  pdf-filename: 하드웨어 유지 관리 절차 - SG6200
+  entries:
+  - title: 교체할 구성 요소를 확인합니다
+    url: "/sg6200/verify-component-to-replace.html"
+  - title: 팬을 교체합니다
+    entries:
+    - title: SGF6212 또는 SG6200-CN(SG6260)
+      url: "/sg6200/replacing-fan-in-sg6200.html"
+    - title: 스토리지 컨트롤러 쉘프 또는 확장 쉘프(SG6260)
+      url: "/sg6200/replace-e4000-fan-canister.html"
+  - title: 전원 공급 장치를 교체합니다
+    entries:
+    - title: SGF6212 또는 SG6200-CN(SG6260)
+      url: "/sg6200/replacing-one-or-more-power-supplies-in-sg6200-appliance.html"
+    - title: 스토리지 컨트롤러 쉘프 또는 확장 쉘프(SG6260)
+      url: "/sg6200/replace-e4000-power-canister.html"
+  - title: 드라이브를 교체합니다
+    entries:
+    - title: SGF6212
+      url: "/sg6200/replacing-drive-in-sgf6212.html"
+    - title: SG6200-CN (SG6260)
+      url: "/sg6200/replace-drive-sg6200-cn.html"
+    - title: 스토리지 컨트롤러 쉘프 또는 확장 쉘프(SG6260)
+      url: "/sg6200/replace-6260-drives-60.html"
+  - title: NIC를 교체합니다
+    entries:
+    - title: 내장형 NIC(SGF6212 및 SG6260)
+      url: "/sg6200/replace-nic-in-sg6200.html"
+    - title: 외부 NIC(SG6260)
+      url: "/sg6200/replace-ocp-nic-sg6200-cn.html"
+  - title: CMOS 배터리를 교체합니다
+    url: "/sg6200/replace-cmos-in-sg6200.html"
+  - title: DIMM을 교체합니다
+    url: "/sg6200/replace-dimms-e4000.html"
+  - title: 배터리를 교체하십시오
+    url: "/sg6200/replace-battery-e4000.html"
+  - title: 덮개를 다시 끼웁니다
+    url: "/sg6200/reinstalling-sg6200-cover.html"
+  - title: 배포된 SG6260에 확장 쉘프 추가
+    url: "/sg6200/adding-expansion-shelf-to-deployed-sg6260.html"
+  - title: 제품을 교체하십시오
+    entries:
+    - title: SGF6212
+      url: "/sg6200/replacing-sgf6212-appliance.html"
+    - title: SG6200-CN 컨트롤러(SG6260)
+      url: "/sg6200/replacing-sg6200-cn-controller.html"
+    - title: E4000 컨트롤러(SG6260)
+      url: "/sg6200/replace-controller-e4000-duplex.html"
+  - title: 랙에 재배치합니다
+    url: "/sg6200/reinstalling-sg6200-into-cabinet-or-rack.html"

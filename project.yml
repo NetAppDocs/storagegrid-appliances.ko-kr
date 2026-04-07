@@ -27,6 +27,8 @@ sidebar:
         url: "/installconfig/hardware-description-sg100-and-1000.html"
       - title: SG110 및 SG1100 서비스 어플라이언스
         url: "/installconfig/hardware-description-sg110-and-1100.html"
+      - title: SG120 및 SG1200 서비스 어플라이언스
+        url: "/installconfig/hardware-description-sg120-and-1200.html"
       - title: SG5700 스토리지 어플라이언스
         url: "/installconfig/hardware-description-sg5700.html"
       - title: SG5800 스토리지 어플라이언스
@@ -35,6 +37,8 @@ sidebar:
         url: "/installconfig/hardware-description-sg6000.html"
       - title: SG6100 스토리지 어플라이언스
         url: "/installconfig/hardware-description-sg6100.html"
+      - title: SG6200 스토리지 어플라이언스
+        url: "/installconfig/hardware-description-sg6200.html"
   - section: installconfig
   - title: 어플라이언스 하드웨어를 유지 관리합니다
     url: "/landing-maintain-hdwr/index.html"
@@ -51,11 +55,13 @@ sidebar:
         url: "/commonhardware/appliance-node-cloning-procedure.html"
     - section: sg100-1000
     - section: sg110-1100
+    - section: sg120-1200
     - section: sg5600
     - section: sg5700
     - section: sg5800
     - section: sg6000
     - section: sg6100
+    - section: sg6200
   - title: StorageGRID 솔루션 및 리소스
     url: "/storagegrid-enable.html"
   - title: 법적 고지

@@ -2,9 +2,9 @@
 permalink: sg110-1100/power-sg110-and-sg1100-off-on.html 
 sidebar: sidebar 
 keywords: storagegrid, sg110, sg1100, power off, turn off, shut off, shutdown, shut down, power on, turn on, start 
-summary: SGF6112 어플라이언스를 종료한 후 전원을 다시 켜서 유지 관리를 수행할 수 있습니다. 
+summary: SG110 또는 SG1100 어플라이언스를 종료한 후 전원을 다시 켜서 유지 관리를 수행할 수 있습니다. 
 ---
-= SG110 또는 SG1100의 전원을 껐다가 켭니다
+= SG110 또는 SG1100의 전원을 껐다가 켜십시오
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

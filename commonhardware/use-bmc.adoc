@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, bmc 
 summary: '일부 StorageGRID 어플라이언스에는 어플라이언스 구성, 모니터링 및 진단을 위해 낮은 수준의 하드웨어 액세스를 허용하는 베이스보드 관리 컨트롤러(BMC)가 포함되어 있습니다.' 
 ---
-= StorageGRID 어플라이언스의 베이스보드 관리 컨트롤러(BMC) 사용
+= StorageGRID 어플라이언스용 베이스보드 관리 컨트롤러
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -17,10 +17,13 @@ BMC 인터페이스는 다음 StorageGRID 어플라이언스 모델에서 지원
 
 * SG100을 참조하십시오
 * SG110입니다
+* SG120
 * SG1000입니다
 * SG1100으로 문의하십시오
+* SG1200
 * SG6000 을 참조하십시오
 * SG6100
+* SG6200
 
 
 이러한 어플라이언스에 대한 BMC 인터페이스 사용에 대한 자세한 내용은 를 https://kb.netapp.com/hybrid/StorageGRID/Platforms/How_to_use_StorageGRID_Appliance_BMC_with_vendor_supplied_user_guide["BMC 사용 설명서 를 참조하십시오"^] 참조하십시오. 기술 지원 부서의 지시에 따라 StorageGRID 설명서에 _NOT_설명되어 있는 BMC 기능에만 액세스해야 합니다.
@@ -42,26 +45,32 @@ BMC 인터페이스는 다음 StorageGRID 어플라이언스 모델에서 지원
 * link:../installconfig/setting-up-email-notifications-for-alerts.html["이메일 경고 알림을 설정합니다"]
 * 하드웨어 설치 문제 해결:
 +
-** link:../installconfig/troubleshooting-hardware-installation-sg100-and-sg1000.html["SG1000 및 SG100"]
-** link:../installconfig/troubleshooting-hardware-installation-sg110-and-sg1100.html["SG1100 및 SG110"]
+** link:../installconfig/troubleshooting-hardware-installation-sg100-and-sg1000.html["SG100 및 SG1000입니다"]
+** link:../installconfig/troubleshooting-hardware-installation-sg110-and-sg1100.html["SG110 및 SG1100"]
+** link:../installconfig/troubleshooting-hardware-installation-sg120-and-sg1200.html["SG120 및 SG1200"]
 ** link:../installconfig/troubleshooting-hardware-installation.html["SG6000 을 참조하십시오"]
 ** link:../installconfig/troubleshooting-hardware-installation-sg6100.html["SG6100"]
+** link:../installconfig/troubleshooting-hardware-installation-sg6200.html["SG6200"]
 
 
 * 어플라이언스 전원 상태를 확인합니다.
 +
 ** link:../sg100-1000/shut-down-sg100-and-sg1000.html["SG1000 및 SG100"]
-** link:../sg110-1100/power-sg110-and-sg1100-off-on.html["SG1100 및 SG110"]
+** link:../sg110-1100/power-sg110-and-sg1100-off-on.html["SG110 및 SG1100"]
+** link:../sg120-1200/power-sg120-and-sg1200-off-on.html["SG120 및 SG1200"]
 ** link:../sg6000/power-sg6000-cn-controller-off-on.html["SG6000 을 참조하십시오"]
 ** link:../sg6100/power-sgf6112-off-on.html["SG6100"]
+** link:../sg6200/power-sg6200-off-on.html["SG6200"]
 
 
 * 어플라이언스 식별 LED를 켜고 끕니다.
 +
 ** link:../sg100-1000/turning-controller-identify-led-on-and-off.html["SG1000 및 SG100"]
 ** link:../sg110-1100/turning-sg110-and-sg1100-identify-led-on-and-off.html["SG1100 및 SG110"]
+** link:../sg120-1200/turning-sg120-and-sg1200-identify-led-on-and-off.html["SG120 및 SG1200"]
 ** link:../sg6000/turning-controller-identify-led-on-and-off.html["SG6000 을 참조하십시오"]
 ** link:../sg6100/turning-sgf6112-identify-led-on-and-off.html["SG6100"]
+** link:../sg6200/turning-sg6200-identify-led-on-and-off.html["SG6200"]
 
 
 

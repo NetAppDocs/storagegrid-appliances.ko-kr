@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg100, sg1000, service appliance, services appliance, gateway Node, admin node, install, installing, installation, cabinet, rack, rail, rails 
 summary: 캐비닛이나 랙에 제품의 레일 세트를 설치한 다음 제품을 레일에 밀어 넣습니다. 
 ---
-= 캐비닛 또는 랙에 설치(SG100 및 SG1000)
+= SG100 또는 SG1000을 캐비닛 또는 랙에 설치하십시오
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

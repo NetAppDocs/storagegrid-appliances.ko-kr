@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: storagegrid, sg6000, storage node, storage appliance, Replacing, replace, hardware, components, remove, removing, removal, install, installing, installation, storage controller shelf, Battery, Drive, Power canister, power supply, Fan canister, fan, Drive drawer 
 summary: 하드웨어 문제가 발생할 경우 스토리지 컨트롤러 쉘프에 있는 구성 요소를 교체해야 할 수 있습니다. 
 ---
-= SG6000 스토리지 컨트롤러 쉘프의 하드웨어 구성요소를 교체합니다
+= SG6000 스토리지 컨트롤러 셸프의 하드웨어 구성 요소 교체
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -73,4 +73,4 @@ E-Series: 팬 캐니스터 교체(60 드라이브)
 E-Series: 드라이브 드로어 교체(60 드라이브)
 
 |===
-부품을 교체한 후 키트와 함께 제공된 RMA 지침에 따라 오류가 발생한 부품을 NetApp에 반환합니다. 를 참조하십시오 https://mysupport.netapp.com/site/info/rma["부품 반납 및 교체"^] 페이지를 참조하십시오.
+부품을 교체한 후에는 키트에 동봉된 RMA 지침에 따라 고장난 부품을 NetApp으로 반송하십시오.  https://mysupport.netapp.com/site/info/rma["부품 반품 및 교체"^] 페이지에서 자세한 내용을 참조하십시오.

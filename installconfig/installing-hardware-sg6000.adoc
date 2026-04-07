@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: install, sg6000, sg6060, sgf6024, expansion shelf, cabinet, rack, drives 
 summary: SG6060 및 SGF6024의 경우 캐비닛 또는 랙에 레일을 설치하고 컨트롤러 쉘프, 확장 쉘프 및 컴퓨팅 컨트롤러를 레일에 밀어넣습니다. SG6060의 경우, 쉘프를 설치할 때까지 각 쉘프에 드라이브를 설치하지 마십시오. 
 ---
-= 캐비닛 또는 랙에 설치(SG6000)
+= SG6000을 캐비닛 또는 랙에 설치하십시오
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
