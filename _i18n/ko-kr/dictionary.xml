@@ -5498,7 +5498,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="05d13b5d561ee02e05de7ea4f7169cee" category="list-text"><block ref="6f88de86b8743bbe23202c83b893e250" category="inline-link-rx"></block>기본 관리자 노드의 경우 보류 중인 스토리지 노드를 승인하고 StorageGRID 설치 프로세스를 완료합니다.</block>
   <block id="376bb4454cc4f54c591b8f4ae07ae743" category="list-text">기본 관리 노드를 제외한 모든 어플라이언스 노드의 경우 StorageGRID 설치 단계가 일시 중지되고 내장 콘솔에 메시지가 나타나 관리 노드에서 이 노드를 승인하라는 메시지가 표시됩니다.<block ref="e9b839af5117614531eec6994f76d987" category="inline-link-rx"></block> ; 그런 다음 다음 단계로 넘어가세요.</block>
   <block id="3ac50f2a980e2a0dd9d6fa781710632a" category="inline-link">보안 정책을 선택하세요</block>
-  <block id="2111243c6011996eba7d5df0a47ac508" category="paragraph">또한 노드 암호화를 활성화한 후 FIPS 모드를 활성화하면 NetApp StorageGRID Kernel Crypto API 6.1.129-1-ntap1-amd64 모듈이 저장 중인 데이터의 암호화에 사용됩니다. 참조하다<block ref="0e91844ad7f820ecc514bcaae0035f92" category="inline-link-rx"></block> 자세한 내용은.</block>
   <block id="7c64a0ffe12c24b27b1dd68957dd18aa" category="admonition">노드 암호화가 활성화된 어플라이언스를 설치하면 임시 키가 할당됩니다.  어플라이언스가 키 관리 시스템(KMS)에 연결되고 KMS 보안 키가 설정될 때까지 어플라이언스의 데이터는 보호되지 않습니다.  를 참조하세요<block ref="1b141fe85ee275193be0bd326245089d" category="inline-link-rx"></block> 추가 정보를 원하시면.</block>
   <block id="51ec0745d9ba491bcc4f5f242c8c0d31" category="paragraph">FIPS 드라이브가 있는 StorageGRID 어플라이언스에 대해 드라이브 암호화를 활성화하면 FIPS 드라이브에서 제공하는 FIPS 암호화가 저장 데이터의 암호화에 사용됩니다.</block>
   <block id="ff6fefc7a96e8115d9c98e950380cb1b" category="paragraph">Grid Manager를 로드하기 전에 초기 어플라이언스 설치 중에 드라이브 암호화를 활성화할 수 있습니다.  또한, 어플라이언스를 유지 관리 모드로 전환하여 드라이브 암호화를 활성화하거나 암호를 변경할 수도 있습니다.</block>
@@ -5559,7 +5558,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="9e71171ece37d79d6a9ea0b46f4f2e83" category="list-text">페이지 상단에 표시되는 배너는 감지된 확장 선반의 총 수를 나타냅니다.</block>
   <block id="287d3c085da3b5779cf076e1815c7217" category="list-text">페이지 하단의 메시지는 확장을 시작할 준비가 되었음을 나타냅니다.</block>
   <block id="d927c8996626c51de70a8dfc5704162b" category="paragraph">재부팅이 완료되면 *작업* 탭에 노드를 재부팅하거나 어플라이언스를 유지 관리 모드로 전환할 수 있는 선택 항목이 표시됩니다.</block>
-  <block id="8eca4ebb793a1236eac6e1dd47dd0f10" category="section-title">[[poweron]]SG6000-CN 컨트롤러의 전원을 켜고 작동을 확인합니다.</block>
   <block id="eb147bbc308036fe81fabc831fb029ad" category="summary">SG6000-CN 컴퓨팅 컨트롤러에는 8개의 냉각 팬이 있습니다.  팬 중 하나가 고장난 경우 컨트롤러에 적절한 냉각이 이루어지도록 최대한 빨리 교체해야 합니다.</block>
   <block id="58e9871c73652215d8793286f86ac1fb" category="paragraph">팬을 교체하는 동안에는 저장 노드에 접근할 수 없습니다.</block>
   <block id="e7a2bf1d05b1975e8efb0afe9d894d7c" category="paragraph">이 사진은 SG6000-CN 컴퓨팅 컨트롤러용 팬을 보여줍니다.  냉각 팬은 컨트롤러의 상단 덮개를 제거한 후에 접근할 수 있습니다.</block>
@@ -6587,4 +6585,5 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="e878dffa8e66e8c25ff8e57de8cc1e29" category="sidebar">외부 NIC(SG6260)</block>
   <block id="2ba40bc143304c6482f4d84aed967cc7" category="sidebar">SG6200-CN 컨트롤러(SG6260)</block>
   <block id="966b0abd256df531996f5779b0267572" category="sidebar">E4000 컨트롤러(SG6260)</block>
+  <block id="7a6eea70e2a063993169b9f20b674a54" category="paragraph">또한 노드 암호화를 활성화한 후 FIPS 모드를 활성화하면 NetApp StorageGRID Kernel Crypto API 6.1.129-1-ntap1-amd64 모듈이 저장 데이터 암호화에 사용됩니다. 자세한 내용은<block ref="fb536484ccdd3f2f62bef4c60558bb81" category="inline-link-rx"></block>을 참조하십시오.</block>
 </blocks>

@@ -29,7 +29,7 @@ StorageGRID 어플라이언스에 사용할 수 있는 모든 암호화 방법�
 
 ConfigBuilder를 사용하여 JSON 파일을 생성하는 경우 노드 암호화를 자동으로 활성화할 수 있습니다. 을 참조하십시오 link:automating-appliance-installation-and-configuration.html["어플라이언스 설치 및 구성 자동화"].
 
-또한 노드 암호화를 활성화한 후 FIPS 모드를 활성화하면 NetApp StorageGRID Kernel Crypto API 6.1.129-1-ntap1-amd64 모듈이 저장 중인 데이터의 암호화에 사용됩니다. 참조하다 https://review.docs.netapp.com/us-en/storagegrid_storagegrid-120-dev/admin/manage-tls-ssh-policy.html#select-a-security-policy["보안 정책을 선택하세요"^] 자세한 내용은.
+또한 노드 암호화를 활성화한 후 FIPS 모드를 활성화하면 NetApp StorageGRID Kernel Crypto API 6.1.129-1-ntap1-amd64 모듈이 저장 데이터 암호화에 사용됩니다. 자세한 내용은 https://docs.netapp.com/us-en/storagegrid/admin/manage-tls-ssh-policy.html#select-a-security-policy["보안 정책을 선택하세요"^]을 참조하십시오.
 
 .시작하기 전에
 에 대한 정보를 https://docs.netapp.com/us-en/storagegrid/admin/kms-configuring.html["KMS 구성"^] 검토합니다.
