@@ -6586,4 +6586,5 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="2ba40bc143304c6482f4d84aed967cc7" category="sidebar">SG6200-CN 컨트롤러(SG6260)</block>
   <block id="966b0abd256df531996f5779b0267572" category="sidebar">E4000 컨트롤러(SG6260)</block>
   <block id="7a6eea70e2a063993169b9f20b674a54" category="paragraph">또한 노드 암호화를 활성화한 후 FIPS 모드를 활성화하면 NetApp StorageGRID Kernel Crypto API 6.1.129-1-ntap1-amd64 모듈이 저장 데이터 암호화에 사용됩니다. 자세한 내용은<block ref="fb536484ccdd3f2f62bef4c60558bb81" category="inline-link-rx"></block>을 참조하십시오.</block>
+  <block id="8eca4ebb793a1236eac6e1dd47dd0f10" category="section-title">[[poweron]]SG6000-CN 컨트롤러의 전원을 켜고 작동을 확인하십시오</block>
 </blocks>
