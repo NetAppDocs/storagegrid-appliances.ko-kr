@@ -15,6 +15,7 @@ summary: 캐비닛 또는 랙에서 SG100 또는 SG1000을 제거하여 상단 �
 
 
 
+[[remove-sg100-or-sg1000-from-cabinet-or-rack]]
 == 캐비닛 또는 랙에서 SG100 또는 SG1000을 분리합니다
 
 캐비닛 또는 랙에서 SG100 또는 SG1000을 제거하여 상단 덮개에 접근하거나 어플라이언스를 다른 위치로 이동합니다.
@@ -55,6 +56,7 @@ image::../media/sg6060_rack_retaining_screws.png[SG6060 랙 고정 나사]
 
 
 
+[[reinstall-sg100-or-sg1000-into-cabinet-or-rack]]
 == SG100 또는 SG1000을 캐비닛 또는 랙에 다시 설치합니다
 
 하드웨어 유지 관리가 완료되면 캐비닛 또는 랙에 어플라이언스를 다시 설치하십시오.

@@ -15,6 +15,8 @@ summary: 설치 중에 문제가 발생하는 경우 하드웨어 설정 및 연
 
 
 
+[[view-boot-up-codes-sg6000-cn-controller]]
+[[view-boot-codes]]
 == 부팅 코드 보기(SG6000-CN 컨트롤러)
 
 어플라이언스에 전원을 공급하면 BMC는 SG6000-CN 컨트롤러에 대한 일련의 부팅 코드를 기록합니다. 이러한 코드는 여러 가지 방법으로 볼 수 있습니다.
@@ -188,6 +190,8 @@ StorageGRID가 실행 중입니다.
 
 
 
+[[view-error-codes-sg6000-cn-controller]]
+[[error-codes]]
 == 오류 코드 보기(SG6000-CN 컨트롤러)
 
 SG6000-CN 컨트롤러가 부팅 중일 때 하드웨어 오류가 발생하면 BMC가 오류 코드를 기록합니다. 필요에 따라 BMC 인터페이스 또는 어플라이언스 직렬 포트를 사용하여 이러한 오류 코드를 확인한 다음 기술 지원 부서와 협력하여 문제를 해결할 수 있습니다.
@@ -584,6 +588,8 @@ MRC:ERR_interLeave_failure
 
 
 
+[[hardware-setup-appears-to-hang-sg6000-or-sg5700]]
+[[hardware-setup-hangs]]
 == 하드웨어 설정이 멈춤(SG6000 또는 SG5700)
 
 하드웨어 장애 또는 케이블 연결 오류로 인해 스토리지 컨트롤러 또는 어플라이언스 컨트롤러가 부팅 처리를 완료하지 못하는 경우 StorageGRID 어플라이언스 설치 프로그램을 사용할 수 없습니다.
@@ -647,12 +653,15 @@ https://library.netapp.com/ecmdocs/ECMLP2588751/html/frameset.html["_E5700 및 E
 ====
 
 
+[[connection-issues-sg5700-or-sg6000]]
+[[connection-issues]]
 == 연결 문제(SG5700 또는 SG6000)
 
 StorageGRID 어플라이언스 설치 중에 연결 문제가 발생하면 나열된 수정 조치 단계를 수행해야 합니다.
 
 
 
+[[unable-to-connect-to-sg6000-appliance]]
 === SG6000 어플라이언스에 연결할 수 없습니다
 
 어플라이언스에 연결할 수 없는 경우 네트워크 문제가 있거나 하드웨어 설치가 성공적으로 완료되지 않았을 수 있습니다.
@@ -703,6 +712,7 @@ SANtricity 시스템 관리자의 로그인 페이지가 나타납니다.
 
 
 
+[[sg6060-expansion-shelves-dont-appear-in-appliance-installer]]
 === SG6060 확장 셸프는 Appliance Installer에 나타나지 않습니다
 
 SG6060용 확장 셸프가 설치되어 있고 StorageGRID 어플라이언스 설치 프로그램에 나타나지 않는 경우 셸프가 완전히 설치되어 전원이 켜져 있는지 확인해야 합니다.
@@ -729,6 +739,7 @@ StorageGRID 어플라이언스 설치 프로그램 페이지에 확장 셸프가
 
 
 
+[[unable-to-connect-to-sg5700-appliance]]
 === SG5700 어플라이언스에 연결할 수 없습니다
 
 어플라이언스에 연결할 수 없는 경우 네트워크 문제가 있거나 하드웨어 설치가 성공적으로 완료되지 않았을 수 있습니다.
@@ -778,6 +789,8 @@ SANtricity 시스템 관리자의 로그인 페이지가 나타납니다.
 
 
 
+[[he-error-error-synchronizing-with-santricity-os-software-sg5700]]
+[[he-error]]
 == 오류: SANtricity OS 소프트웨어(SG5700)와 동기화하는 동안 오류가 발생했습니다.
 
 StorageGRID 어플라이언스 설치 프로그램이 SANtricity OS 소프트웨어와 동기화할 수 없는 경우 컴퓨팅 컨트롤러의 7세그먼트 디스플레이에 해당 오류 코드가 표시됩니다.

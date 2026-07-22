@@ -25,6 +25,7 @@ E2800 컨트롤러의 배터리를 교체하려면 에 대한 지침에 따라 �
 
 
 
+[[sg5712-component-replacement-instructions]]
 == SG5712 구성 요소 교체 지침
 
 [cols="1a,3a"]
@@ -47,6 +48,7 @@ link:https://docs.netapp.com/us-en/e-series/maintenance-e2800/canisters-fan-supe
 |===
 
 
+[[sg5760-component-replacement-instructions]]
 == SG5760 구성요소 교체 지침 을 참조하십시오
 
 [cols="1a,3a"]

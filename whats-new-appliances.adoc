@@ -18,36 +18,42 @@ StorageGRID 어플라이언스의 새로운 기능을 알아보세요.
 
 
 
+[[sg120-and-sg1200-services-appliances]]
 == SG120 및 SG1200 서비스 어플라이언스
 
 새로운 StorageGRID SG120 및 SG1200 서비스 어플라이언스는 향상된 관리 및 로드 밸런싱 성능을 제공하는 진화된 하드웨어 업데이트입니다. 자세한 내용은 link:./installconfig/hardware-description-sg120-and-1200.html["SG120 및 SG1200 서비스 어플라이언스: 개요"]을 참조하십시오.
 
 
 
+[[sgf6212-appliance]]
 == SGF6212 어플라이언스
 
 새로운 StorageGRID SGF6212 스토리지 어플라이언스는 컴퓨팅 컨트롤러와 스토리지 컨트롤러가 1U 섀시에 통합된 컴팩트한 설계가 특징입니다. 이 어플라이언스는 복원력 있는 객체 스토리지를 제공하는 RAID 구성으로 12개의 SSD NVMe 드라이브를 지원합니다. 자세한 내용은 link:installconfig/hardware-description-sg6200.html["SGF6212 어플라이언스: 개요"]을 참조하십시오.
 
 
 
+[[sg6260-appliance]]
 == SG6260 어플라이언스
 
 새로운 StorageGRID SG6260 어플라이언스는 컴퓨팅 컨트롤러와 스토리지 컨트롤러 쉘프를 포함하며, 스토리지 컨트롤러 쉘프에는 스토리지 컨트롤러 2개와 드라이브 60개, 그리고 캐싱용 NVMe SSD 드라이브 2개가 탑재되어 있습니다. 필요에 따라 SG6260에 드라이브 60개를 추가할 수 있는 확장 쉘프를 추가할 수 있습니다. 자세한 내용은 link:./installconfig/hardware-description-sg6200.html["SGF6200 어플라이언스: 개요"]을 참조하십시오.
 
 
 
+[[client-network-can-be-configured-without-an-ip-address]]
 == IP 주소 없이도 클라이언트 네트워크를 구성할 수 있습니다.
 
 이제 IP 주소를 지정하지 않고도 클라이언트 네트워크를 활성화할 수 있습니다.  이를 통해 클라이언트 네트워크는 인터페이스 자체에 대한 추가 IP 주소가 필요 없이 StorageGRID 에 VLAN 인터페이스를 구성할 수 있습니다. link:.//installconfig/setting-ip-configuration.html["StorageGRID IP 주소를 구성합니다"] .
 
 
 
+[[version-numbers-for-storagegrid-software-and-appliance-installer-aligned]]
 == StorageGRID 소프트웨어 및 Appliance Installer의 버전 번호가 정렬되었습니다.
 
 StorgeGRID 버전 12.0의 경우 StorageGRID Appliance Installer의 버전 번호는 StorageGRID 소프트웨어 버전과 일치합니다.  사용자는 더 이상 어떤 버전이 서로 어울리는지 알아낼 필요가 없습니다. link:./installconfig/verifying-and-upgrading-storagegrid-appliance-installer-version.html["StorageGRID 어플라이언스 설치 프로그램 버전을 확인하고 업그레이드합니다"] .
 
 
 
+[[bmc-information]]
 == BMC 정보입니다
 
 StorageGRID 어플라이언스 BMC 인터페이스 사용에 대한 자세한 정보를 이제 사용할 수 있습니다. link:./commonhardware/use-bmc.html["StorageGRID 어플라이언스의 베이스보드 관리 컨트롤러(BMC) 사용"] .

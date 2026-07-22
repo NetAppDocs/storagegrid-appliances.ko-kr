@@ -31,11 +31,12 @@ NetApp StorageGRID 툴을 사용하면 StorageGRID 어플라이언스의 설치 
 
 
 
+[[automation-options]]
 == 자동화 옵션
 
 어플라이언스 설치 및 구성을 자동화하려면 다음 옵션 중 하나 이상을 사용하십시오.
 
-* 구성 세부 정보가 포함된 JSON 파일을 생성합니다. NetApp 프로페셔널 서비스 컨설턴트와 함께 을 사용합니다 link:https://configbuilder.netapp.com/index.aspx["NetApp ConfigBuilder 툴"^] 다음 단계를 완료하려면:
+* 구성 세부 정보가 포함된 JSON 파일을 생성합니다. NetApp 전문 서비스 컨설턴트와 협력하여 link:https://configbuilder.netapp.com/Index.aspx["NetApp ConfigBuilder 툴"^](로그인 필요)를 사용하여 다음 단계를 완료하십시오.
 +
 .. 영업 주문 번호를 얻으려면 NetApp 프로페셔널 서비스에 문의하십시오.
 .. ConfigBuilder에서 통합 문서를 가져옵니다.
@@ -69,6 +70,8 @@ NOTE: StorageGRID 자동화 Python 스크립트를 직접 사용하거나 직접
 
 
 
+[[automate-appliance-configuration-using-storagegrid-appliance-installer]]
+[[automate-with-appliance-installer]]
 == StorageGRID 어플라이언스 설치 프로그램을 사용하여 어플라이언스 구성을 자동화합니다
 
 JSON 파일을 생성한 후에는 StorageGRID 어플라이언스 설치 프로그램을 사용하여 JSON 파일을 업로드하여 하나 이상의 어플라이언스 구성을 자동화할 수 있습니다.
@@ -109,6 +112,8 @@ JSON 설정 적용 * 버튼이 활성화됩니다.
 
 
 
+[[automate-appliance-installation-and-configuration-using-configure-sga-py-script]]
+[[automate-with-configure-sga-py-script]]
 == configure-sga.py 스크립트를 사용하여 어플라이언스 설치 및 구성을 자동화합니다
 
 고급 사용자인 경우 를 사용할 수 있습니다 `configure-sga.py` StorageGRID 어플라이언스 노드에 대한 여러 설치 및 구성 작업을 자동화하는 스크립트(기본 관리 노드 설치 및 구성 포함) 이 스크립트는 구성할 어플라이언스가 많은 경우 유용할 수 있습니다.

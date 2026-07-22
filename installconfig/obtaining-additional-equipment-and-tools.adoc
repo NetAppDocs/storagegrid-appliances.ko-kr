@@ -15,6 +15,7 @@ StorageGRID 어플라이언스를 설치하기 전에 필요한 추가 장비와
 
 
 
+[[all-appliances]]
 == 모든 어플라이언스
 
 모든 어플라이언스를 설치 및 구성하려면 다음 장비가 필요합니다.
@@ -53,6 +54,7 @@ NOTE: 일부 포트는 10/100 이더넷 속도를 지원하지 않을 수 있습
 
 
 
+[[appliance-specific-equipment-and-tools]]
 == 장비별 장비 및 도구
 
 [role="tabbed-block"]

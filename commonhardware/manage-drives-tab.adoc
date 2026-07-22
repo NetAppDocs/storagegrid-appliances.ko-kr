@@ -46,6 +46,7 @@ image:../media/manage_drives_tab_details.png["드라이브 관리 탭 드라이�
 
 
 
+[[turn-locator-light-on-or-off]]
 == 로케이터 조명을 켜거나 끕니다
 
 어플라이언스에서 드라이브를 물리적으로 찾으려면:
@@ -66,6 +67,7 @@ image:../media/manage_drives_tab_details.png["드라이브 관리 탭 드라이�
 
 
 
+[[logically-replace-drivelogically-replace-drive]]
 == [[logical-replace-drive]] 논리적으로 드라이브를 교체합니다
 
 스토리지 어플라이언스의 드라이브를 재구성하거나 다시 초기화해야 하는 경우:
@@ -83,6 +85,7 @@ image:../media/manage_drives_tab_details.png["드라이브 관리 탭 드라이�
 
 
 
+[[fail-drive]]
 == 드라이브 오류
 
 문제 해결을 위해 결함이 있는 것으로 의심되는 드라이브를 수동으로 "실패"할 수 있습니다. 그러면 해당 드라이브 없이 시스템이 실행됩니다.

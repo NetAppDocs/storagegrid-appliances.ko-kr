@@ -18,6 +18,7 @@ TIP: 표를 사용하는 대신 ConfigBuilder와 함께 제공된 통합 문서�
 
 
 
+[[check-storagegrid-version]]
 == StorageGRID 버전을 확인합니다
 
 SGF6212 또는 SG6260 어플라이언스를 설치하기 전에 StorageGRID 시스템에서 필요한 버전의 StorageGRID 소프트웨어를 사용하고 있는지 확인하십시오.
@@ -42,6 +43,7 @@ SG6260
 |===
 
 
+[[connect-to-santricity-system-manager]]
 == SANtricity 시스템 관리자에 연결합니다
 
 SG6260 어플라이언스의 두 스토리지 컨트롤러를 SANtricity System Manager에 사용할 관리 네트워크에 연결합니다. 컨트롤러 A는 위쪽에 있고 컨트롤러 B는 아래쪽에 있습니다.
@@ -142,6 +144,7 @@ IP 주소 형식입니다
 |===
 
 
+[[administration-and-maintenance-ports]]
 == 관리 및 유지보수 포트
 
 StorageGRID용 관리 네트워크는 시스템 관리 및 유지 보수에 사용되는 선택적 네트워크입니다. 어플라이언스는 어플라이언스의 다음 1/10GbE 포트를 사용하여 관리 네트워크에 연결합니다.
@@ -222,6 +225,7 @@ image::../media/sg6200_cn_rj_45_ports.png[SG6200-CN RJ-45 포트]
 |===
 
 
+[[networking-ports]]
 == 네트워킹 포트
 
 어플라이언스에 있는 4개의 네트워킹 포트는 StorageGRID 그리드 네트워크 및 선택적 클라이언트 네트워크에 연결됩니다.
@@ -282,6 +286,7 @@ image::../media/sg6200_cn_rj_45_ports.png[SG6200-CN RJ-45 포트]
 |===
 
 
+[[grid-network-ports]]
 == 그리드 네트워크 포트
 
 StorageGRID용 그리드 네트워크는 모든 내부 StorageGRID 트래픽에 사용되는 필수 네트워크입니다. 이 어플라이언스는 네트워크 포트 4개를 사용하여 그리드 네트워크에 연결됩니다.
@@ -353,6 +358,7 @@ MTU(Maximum Transmission Unit) 설정(선택 사항) 기본값인 1500을 사용
 |===
 
 
+[[client-network-ports]]
 == 클라이언트 네트워크 포트
 
 StorageGRID용 클라이언트 네트워크는 일반적으로 그리드에 대한 클라이언트 프로토콜 액세스를 제공하는 데 사용되는 선택적 네트워크입니다. 어플라이언스는 네트워크 포트 4개를 사용하여 클라이언트 네트워크에 연결됩니다.
@@ -423,6 +429,7 @@ VLAN 태그(VLAN 태그 지정이 활성화된 경우)
 |===
 
 
+[[bmc-management-network-ports]]
 == BMC 관리 네트워크 포트
 
 다이어그램에 표시된 1GbE 관리 포트를 사용하여 어플라이언스에서 BMC 인터페이스에 액세스할 수 있습니다. 이 포트는 IPMI(Intelligent Platform Management Interface) 표준을 사용하여 이더넷을 통한 컨트롤러 하드웨어의 원격 관리를 지원합니다.
@@ -472,12 +479,14 @@ BMC 관리 포트에 사용할 고정 IP 주소입니다
 |===
 
 
+[[port-bond-modes]]
 == 포트 본드 모드
 
 link:configuring-network-links.html["네트워크 링크 구성"] SGF6212 어플라이언스의 경우 Grid Network 및 선택적 Client Network에 연결되는 포트와 선택적 Admin Network에 연결되는 1/10-GbE 관리 포트에 포트 본딩을 사용할 수 있습니다. 포트 본딩은 StorageGRID 네트워크와 어플라이언스 간에 이중화된 경로를 제공하여 데이터를 보호하는 데 도움이 됩니다.
 
 
 
+[[network-bond-modes]]
 === 네트워크 연결 모드
 
 어플라이언스의 네트워킹 포트는 그리드 네트워크 및 클라이언트 네트워크 연결을 위한 고정 포트 결합 모드 또는 집계 포트 결합 모드를 지원합니다.
@@ -563,6 +572,7 @@ NOTE: 네트워크 포트를 4개 미만으로 사용하도록 선택한 경우 
 
 
 
+[[network-bond-modes-for-management-ports]]
 === 관리 포트의 네트워크 연결 모드입니다
 
 1/10GbE 관리 포트 2개의 경우 독립 네트워크 연결 모드 또는 Active-Backup 네트워크 연결 모드를 선택하여 선택적 관리 네트워크에 연결할 수 있습니다.

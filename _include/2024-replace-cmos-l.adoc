@@ -17,6 +17,7 @@ image::../media/sg6060_riser_assembly_location.jpg[라이저 어셈블리 위치
 
 
 
+[[reinstall-the-cmos-battery]]
 == CMOS 배터리를 다시 설치합니다
 
 교체용 CMOS 배터리를 시스템 보드의 소켓에 설치합니다.

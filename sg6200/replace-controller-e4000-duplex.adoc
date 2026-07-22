@@ -49,6 +49,7 @@ NOTE: 절차가 동일하지 않으므로 E-Series 지침에 따라 StorageGRID 
 
 
 
+[[step-1-prepare-the-replacement-controller]]
 == 1단계: 교체용 컨트롤러를 준비합니다
 
 교체용 E4000 컨트롤러를 준비합니다.
@@ -63,6 +64,7 @@ NOTE: 절차가 동일하지 않으므로 E-Series 지침에 따라 StorageGRID 
 
 
 
+[[step-2-take-the-controller-offline]]
 == 2단계: 컨트롤러를 오프라인으로 전환합니다
 
 장애가 발생한 컨트롤러를 제거하고 오프라인 상태로 전환할 준비가 되어 있습니다. SANtricity System Manager를 사용하여 다음 단계를 수행할 수 있습니다.
@@ -108,6 +110,7 @@ NOTE: 구성 요소를 교체하기 전과 교체 후에 지원 데이터를 수
 
 
 
+[[step-3-remove-controller-canister]]
 == 3단계: 컨트롤러 캐니스터를 제거합니다
 
 컨트롤러 캐니스터를 제거합니다.
@@ -127,6 +130,7 @@ CAUTION: 성능 저하를 방지하려면 케이블을 비틀거나 접거나 �
 
 
 
+[[step-4-determine-parts-to-transfer-to-replacement-controller]]
 == 4단계: 교체용 컨트롤러로 옮길 부품을 결정합니다
 
 교체 컨트롤러에는 부품이 미리 설치되어 있을 수 있습니다. 교체용 컨트롤러 캐니스터로 옮겨야 할 부품을 결정합니다.
@@ -143,6 +147,8 @@ CAUTION: 성능 저하를 방지하려면 케이블을 비틀거나 접거나 �
 
 
 
+[[step-5-remove-the-battery]]
+[[step5_remove_battery]]
 == 5단계: 배터리를 분리합니다
 
 손상된 컨트롤러에서 배터리를 분리하고 필요한 경우 교체용 컨트롤러에 설치합니다.
@@ -181,6 +187,8 @@ image::../media/legend_icon_02.png[설명선 참조 2]
 
 
 
+[[step-6-move-the-dimms]]
+[[step6_remove_dimm]]
 == 6단계: DIMM을 이동합니다
 
 손상된 컨트롤러 캐니스터에서 DIMM을 제거하고 교체용 컨트롤러 캐니스터에 설치합니다.
@@ -239,6 +247,8 @@ NOTE: DIMM이 균일하게 정렬되어 슬롯에 완전히 삽입되었는지 �
 
 
 
+[[step-7-install-the-battery]]
+[[step7_install_battery]]
 == 7단계: 배터리를 설치합니다
 
 교체용 컨트롤러 캐니스터에 배터리를 설치합니다.
@@ -255,6 +265,8 @@ NOTE: DIMM이 균일하게 정렬되어 슬롯에 완전히 삽입되었는지 �
 
 
 
+[[step-8-replace-controller]]
+[[step8_replace_controller]]
 == 8단계: 컨트롤러를 교체합니다
 
 교체 컨트롤러를 설치하고 노드가 그리드에 다시 연결되었는지 확인합니다.

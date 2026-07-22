@@ -15,6 +15,7 @@ SG6000-CN 컨트롤러를 캐비닛 또는 랙에서 분리하여 상단 덮개�
 
 
 
+[[remove-sg6000-cn-controller-from-cabinet-or-rack]]
 == 캐비닛 또는 랙에서 SG6000-CN 컨트롤러를 제거합니다
 
 캐비닛 또는 랙에서 SG6000-CN 컨트롤러를 분리하여 상단 덮개에 액세스하거나 컨트롤러를 다른 위치로 이동합니다.
@@ -55,6 +56,7 @@ image::../media/sg6060_rack_retaining_screws.png[SG6060 랙 고정 나사]
 
 
 
+[[reinstall-sg6000-cn-controller-into-cabinet-or-rack]]
 == 캐비닛 또는 랙에 SG6000-CN 컨트롤러를 다시 설치합니다
 
 하드웨어 유지 관리가 완료되면 컨트롤러를 캐비닛 또는 랙에 다시 설치합니다.

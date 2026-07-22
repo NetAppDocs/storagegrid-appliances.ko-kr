@@ -202,7 +202,6 @@
   <block id="5b3b1684d4744d60d0ea559befae0b79" category="doc">SG6000 스토리지 어플라이언스 하드웨어를 유지 관리합니다</block>
   <block id="a8f1846e6f8184bc3046276498b961f1" category="summary">StorageGRID 시스템 설치를 위해 사이트를 준비합니다.</block>
   <block id="8f58a5361471a29bd4cd009b10ad3e55" category="doc">StorageGRID 설치를 준비합니다</block>
-  <block id="7ed8cfd7589ccb16457b793b3fcdbe4a" category="summary">서비스 어플라이언스를 기본 관리 노드, 비기본 관리 노드 또는 게이트웨이 노드로 배포할 수 있습니다. 모든 서비스 어플라이언스는 게이트웨이 노드 및 관리 노드\(운영 또는 비운영\)로 동시에 작동할 수 있습니다.</block>
   <block id="336299dd63542543d20b9e2473db44b8" category="doc">서비스 어플라이언스 노드를 배포합니다</block>
   <block id="c6e7000dc5b49d6aeef69c46f89c0fda" category="paragraph">서비스 어플라이언스를 기본 관리 노드, 비기본 관리 노드 또는 게이트웨이 노드로 배포할 수 있습니다. 모든 서비스 어플라이언스는 게이트웨이 노드 및 관리 노드(운영 또는 비운영)로 동시에 작동할 수 있습니다.</block>
   <block id="5982956d1cd896b46b04ee40aafef91c" category="section-title">서비스 어플라이언스를 기본 관리 노드로 배포합니다</block>
@@ -433,7 +432,6 @@
   <block id="637d84093e47a2d311f70c16efd1fbaf" category="section-title">자동화 옵션</block>
   <block id="860c87a182ca31f44cc41655b6ef0e38" category="paragraph">어플라이언스 설치 및 구성을 자동화하려면 다음 옵션 중 하나 이상을 사용하십시오.</block>
   <block id="580a5e0ce39ae2ec5351c812bce2c0fd" category="inline-link-macro">NetApp ConfigBuilder 툴</block>
-  <block id="37d45de60b7a8ed97f4f0abd5b1f4fe7" category="list-text">구성 세부 정보가 포함된 JSON 파일을 생성합니다. NetApp 프로페셔널 서비스 컨설턴트와 함께 을 사용합니다 <block ref="6e01088b801244abaf1606b43aa333bc" category="inline-link-macro-rx"></block> 다음 단계를 완료하려면:</block>
   <block id="47d00aac8daab338422a3465a9886690" category="list-text">영업 주문 번호를 얻으려면 NetApp 프로페셔널 서비스에 문의하십시오.</block>
   <block id="28f34d834b7a27ef978d9d87c9083c40" category="list-text">ConfigBuilder에서 통합 문서를 가져옵니다.</block>
   <block id="f927657604cba8e17d1d86e40d1cf59f" category="list-text">워크북을 완료하려면 프로페셔널 서비스에 문의하십시오.</block>
@@ -621,7 +619,6 @@
   <block id="0fee0f52421181527dca342e62631904" category="list-text">경고 정책 그룹에 알림을 보낼 모든 이벤트에 대한 필터를 만듭니다.</block>
   <block id="be3213e417fd502705643e4549968d50" category="list-text">전원 동작, 특정 센서 이벤트 또는 모든 이벤트에 대한 이벤트 필터를 만들 수 있습니다.</block>
   <block id="5119bbd8747a73ede6231374d0ae78d9" category="list-text">모니터링할 이벤트를 잘 모르는 경우 센서 유형에 대해 * All Sensors * 를 선택하고 이벤트 옵션에 대해 * All Events * 를 선택합니다. 원치 않는 알림을 받으면 나중에 선택 사항을 변경할 수 있습니다.</block>
-  <block id="fcf672ea93cdf70821fc498932b88f50" category="summary">SG5700 StorageGRID 어플라이언스는 StorageGRID 그리드에서 스토리지 노드로 작동하는 통합 스토리지 및 컴퓨팅 플랫폼입니다. 어플라이언스는 어플라이언스 스토리지 노드와 가상\(소프트웨어 기반\) 스토리지 노드를 결합하는 하이브리드 그리드 환경에서 사용할 수 있습니다.</block>
   <block id="9988d2e8cbe0869dd21d6284c017b853" category="paragraph">SG5700 StorageGRID 어플라이언스는 StorageGRID 그리드에서 스토리지 노드로 작동하는 통합 스토리지 및 컴퓨팅 플랫폼입니다. 어플라이언스는 어플라이언스 스토리지 노드와 가상(소프트웨어 기반) 스토리지 노드를 결합하는 하이브리드 그리드 환경에서 사용할 수 있습니다.</block>
   <block id="bfdc9d1fb0dc76b1f5af63251ca8d737" category="paragraph">StorageGRID SG5700 시리즈 어플라이언스는 다음 기능을 제공합니다.</block>
   <block id="63c4aebff5dcf4232c42fbc5ca0e270e" category="list-text">StorageGRID 스토리지 노드의 스토리지 및 컴퓨팅 요소 통합</block>
@@ -1154,7 +1151,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="ccff858e243f2d310a8c9501d4e241f9" category="paragraph">SANtricity 시스템 관리자를 사용하여 다음 설정을 구성할 수 있습니다.</block>
   <block id="7480b3d5b96758e9706895f9f09074a6" category="list-text">스토리지 컨트롤러 쉘프에 있는 구성 요소에 대한 e-메일 경고, SNMP 경고 또는 syslog 알림을 제공합니다</block>
   <block id="2afb5eeba8ea3c04fefb11c5aac8aaa0" category="list-text">스토리지 컨트롤러 쉘프의 구성요소에 대한 E-Series AutoSupport 설정입니다.</block>
-  <block id="0d50ff542a20edfdc030f87225abed8a" category="list-text">드라이브 보안 키 - 보안 드라이브 잠금을 해제하는 데 필요(드라이브 보안 기능이 활성화된 경우 이 단계 필요)</block>
   <block id="ee9d34135078ea9745c7862276886545" category="list-text">SANtricity 시스템 관리자에 액세스하기 위한 관리자 암호입니다</block>
   <block id="365d382b2d9ecca9b0d40171c69b38ff" category="list-text">다음 중 하나를 수행합니다.</block>
   <block id="d88448093f00932101bdf21de1585cc1" category="list-text">StorageGRID 어플라이언스 설치 프로그램을 사용하여 * 고급 * &gt; * SANtricity 시스템 관리자 * 를 선택합니다</block>
@@ -1213,7 +1209,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="79658e10ca015f24acdccf34e6840296" category="list-text">기본 게이트웨이를 입력합니다.</block>
   <block id="3c7ae12db7024ffd08d2bca474f5ed35" category="paragraph">변경 사항을 적용하는 데 몇 분 정도 걸릴 수 있습니다.</block>
   <block id="fa819e302c806f17c39d49ed55f0265d" category="paragraph">SANtricity 시스템 관리자에 연결할 때 새 고정 IP 주소를 URL:+로 사용합니다<block ref="29c66d4541758aec7932976994c3319a" prefix=" " category="inline-code"></block></block>
-  <block id="16eb8283e310826145f33fe6116ba3eb" category="summary">StorageGRID SG100 서비스 어플라이언스 및 SG1000 서비스 어플라이언스는 게이트웨이 노드 및 관리자 노드로 작동하여 StorageGRID 시스템에서 고가용성 로드 밸런싱 서비스를 제공할 수 있습니다. 두 어플라이언스 모두 게이트웨이 노드 및 관리 노드\(운영 또는 비운영\)로 동시에 작동할 수 있습니다.</block>
   <block id="6d0ade2fa24dcd390db4eebf8a1390df" category="paragraph">StorageGRID SG100 서비스 어플라이언스 및 SG1000 서비스 어플라이언스는 게이트웨이 노드 및 관리자 노드로 작동하여 StorageGRID 시스템에서 고가용성 로드 밸런싱 서비스를 제공할 수 있습니다. 두 어플라이언스 모두 게이트웨이 노드와 관리 노드(운영 또는 비운영)로 동시에 작동할 수 있습니다.</block>
   <block id="07c7e7e8da60c1194366cb92a963b708" category="section-title">어플라이언스 기능</block>
   <block id="b9d4703bd7bc28d5d3523eb88d7e2146" category="paragraph">두 서비스 어플라이언스 모델 모두 다음과 같은 기능을 제공합니다.</block>
@@ -1417,7 +1412,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="05da532ab893fe35781cf6f2b75bf763" category="list-text">DHCP * 를 선택한 경우 다음 단계에 따라 클라이언트 네트워크를 구성합니다.</block>
   <block id="c66bca512904c85a57880fa47eaa3ce9" category="paragraph">IPv4 주소 * 및 * 게이트웨이 * 필드가 자동으로 채워집니다. DHCP 서버가 MTU 값을 할당하도록 설정된 경우 * MTU * 필드가 해당 값으로 채워지고 필드는 읽기 전용이 됩니다.</block>
   <block id="d80dcce5a45b36200579b2180aa0d922" category="list-text">게이트웨이가 올바른지 확인합니다.</block>
-  <block id="f68ea530857d41d84c76df868f9eb7d9" category="summary">BMC 관리 포트의 DHCP 또는 고정 IP 주소를 사용하여 다음 어플라이언스 모델에서 BMC 인터페이스에 액세스할 수 있습니다. </block>
   <block id="b2c25fe42d77ac47cb90bf69bf420964" category="paragraph">BMC 관리 포트의 DHCP 또는 고정 IP 주소를 사용하여 다음 어플라이언스 모델에서 BMC 인터페이스에 액세스할 수 있습니다.</block>
   <block id="2883e46b0cc053610a740a38d3926f04" category="list-text">어플라이언스의 BMC 관리 포트가 사용하려는 관리 네트워크에 연결되어 있습니다.</block>
   <block id="4be2dcfae6d0da21daf5c0d492c93112" category="image-alt">SG100 BMC 관리 포트</block>
@@ -1780,7 +1774,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="60b8ced56b242b43efe07a671368d5a7" category="list-text">처음 12개의 드라이브를 설치한 후 중앙을 누르고 양쪽 레버를 부드럽게 닫아 드로어를 다시 밀어 넣습니다.</block>
   <block id="3202a3d2f21835931c6e615b4e441dec" category="list-text">다른 4개의 문서함에 대해 이 단계를 반복합니다.</block>
   <block id="f0e4d108bd327aa0295d08fc98aaafd0" category="list-text">전면 베젤을 부착합니다.</block>
-  <block id="f8f92f8e3df4caaa331a15ebf21c66fe" category="summary">설치 프로그램 버전을 확인하고 그리드 네트워크, 관리자 네트워크\(선택 사항\) 및 클라이언트 네트워크\(선택 사항\)와 같은 세 StorageGRID 네트워크 간의 연결을 구성하려면 StorageGRID 어플라이언스 설치 프로그램에 액세스해야 합니다.</block>
   <block id="5ec7f22d3e51b38237d9e49f06df79c2" category="paragraph">설치 프로그램 버전을 확인하고 그리드 네트워크, 관리자 네트워크(옵션) 및 클라이언트 네트워크(옵션)의 세 StorageGRID 네트워크와 어플라이언스 및 네트워크 사이의 연결을 구성하려면 StorageGRID 어플라이언스 설치 프로그램에 액세스해야 합니다.</block>
   <block id="be86e83cca4c5d05fe7d5b6b9a6e55ee" category="list-text">서비스 어플라이언스 또는 스토리지 어플라이언스 컨트롤러는 사용하려는 모든 StorageGRID 네트워크에 연결됩니다.</block>
   <block id="17afffb34f67dd060b9cdff4dad524cf" category="list-text">이러한 네트워크에서 서비스 어플라이언스 또는 스토리지 어플라이언스 컨트롤러의 IP 주소, 게이트웨이 및 서브넷을 알고 있습니다.</block>
@@ -2749,7 +2742,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="a79e81724891718056b140bfa1a514de" category="list-text">제거한 어플라이언스의 DNS/네트워크 및 IP 주소를 대체 어플라이언스의 MAC 주소와 연관시킬 것을 네트워크 관리자에게 요청하십시오.</block>
   <block id="8953cf6acd035e33305d53707b5a433b" category="admonition">교체 어플라이언스에 전원을 공급하려면 먼저 원래 어플라이언스의 모든 IP 주소가 업데이트되었는지 확인해야 합니다. 그렇지 않으면 장치가 부팅될 때 새 DHCP IP 주소를 받게 되며 StorageGRID에 다시 연결할 수 없게 됩니다. 이 단계는 어플라이언스에 연결된 모든 StorageGRID 네트워크에 적용됩니다.</block>
   <block id="e94bdaef0d9cae7ec49505ca7dc2034e" category="admonition">원래 어플라이언스가 고정 IP 주소를 사용하는 경우 새 어플라이언스는 제거된 어플라이언스의 IP 주소를 자동으로 채택합니다.</block>
-  <block id="5848604b5fe59288c4b2e70e183c15f3" category="summary">클론 생성 프로세스는 소스 노드 \(어플라이언스 교체 \)와 타겟 \(새 \) 어플라이언스 간에 데이터를 전송하는 데 며칠이 걸릴 수 있습니다.</block>
   <block id="2dfb9b9fe663376184bfd65a4deb94fd" category="doc">클론 어플라이언스 노드</block>
   <block id="0235e20f203c294d37deda19de63884d" category="paragraph">클론 생성 프로세스는 소스 노드(어플라이언스 교체)와 타겟(새) 어플라이언스 간에 데이터를 전송하는 데 며칠이 걸릴 수 있습니다.</block>
   <block id="47e8652b2101615daf061495f94fd6e3" category="list-text">호환 대상 어플라이언스를 캐비닛이나 랙에 설치하고, 모든 케이블을 연결하고, 전원을 공급했습니다.</block>
@@ -2831,8 +2823,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="5662450490d384590a15e305a3d7dbf1" category="paragraph">클론 복제 중에 다음 문제가 발생하면 복제 프로세스가 중지되고 오류 메시지가 생성됩니다.</block>
   <block id="6b6698841d4a344fe258deb6bde48008" category="list-text">네트워크 구성이 잘못되었습니다</block>
   <block id="b330203392074bd8387d32b32cbd4c30" category="list-text">소스와 타겟 어플라이언스 간의 연결 부족</block>
-  <block id="59d2f54bed9c6d1ff315a058a4a52671" category="list-text">소스 및 타겟 어플라이언스가 호환되지 않습니다</block>
-  <block id="89e16c9efc1a3195a41f4ac0343ca036" category="list-text">스토리지 노드의 경우 용량이 부족한 대체 어플라이언스입니다</block>
   <block id="82a441e64c838645d368374b712e97b3" category="paragraph">복제를 계속하려면 각 문제를 해결해야 합니다.</block>
   <block id="e4652cabe8177b6898c3fceccf7e0889" category="summary">이 지침에 따라 StorageGRID 시스템을 유지보수하십시오.</block>
   <block id="0eb7986c87b6853bd0db330cbf27b26c" category="section-title">참조하십시오</block>
@@ -2869,7 +2859,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="665b2ee84b3ce1addec753e47812a753" category="list-text">노드 클론 생성 프로세스를 완료하는 데 충분한 시간을 확보하십시오. 운영 스토리지 노드에서 타겟 어플라이언스로 데이터를 전송하려면 며칠이 걸릴 수 있습니다. 비즈니스에 미치는 영향을 최소화할 수 있도록 한 번에 클론 복제 일정을 수립합니다.</block>
   <block id="ed44cdb4d3e080dee6b895b78592b4b8" category="list-text">한 번에 하나의 어플라이언스 노드만 복제해야 합니다. 클론 생성 시 다른 StorageGRID 유지 보수 기능을 동시에 수행할 수 없습니다.</block>
   <block id="3bb09eb481180921ee13fa6049a488e0" category="list-text">어플라이언스 노드를 복제한 후에는 설치 전 상태로 반환된 소스 어플라이언스를 대상으로 사용하여 다른 호환 노드 어플라이언스를 복제할 수 있습니다.</block>
-  <block id="e485a2bb58eff1a96bc2f6c877e4c6e8" category="summary">설치 중에 어플라이언스에 대한 노드 암호화를 활성화한 경우 노드 암호화 상태 및 키 관리 서버(KMS\) 세부 정보를 포함하여 각 어플라이언스 노드의 노드 암호화 상태를 모니터링할 수 있습니다.</block>
   <block id="a7a12ea1a4c80643b85cc22b459bd606" category="paragraph">설치 중에 어플라이언스에 대한 노드 암호화를 활성화한 경우 노드 암호화 상태 및 키 관리 서버(KMS) 세부 정보를 포함하여 각 어플라이언스 노드의 노드 암호화 상태를 모니터링할 수 있습니다.</block>
   <block id="91fba6642e220c9d6b627c272ca1f4b0" category="inline-link">키 관리 서버를 구성합니다</block>
   <block id="629dd4a72c9a27968c541923d0344da9" category="list-text">설치 중에 어플라이언스에 대한 노드 암호화를 활성화했습니다. 어플라이언스를 설치한 후에는 노드 암호화를 설정할 수 없습니다.</block>
@@ -3151,7 +3140,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="4ebeeaa7ee87ac8b2673d03aa209528d" category="list-text"><block ref="44281fb68d37f427e8563b8bb64bc984" category="inline-link-macro-rx"></block>래치를 아래로 눌러 덮개를 제자리에 고정합니다.</block>
   <block id="e8cbcebfd4a0149b15a9fe6fe6bfb926" category="inline-link-macro">제품의 전원을 켜십시오</block>
   <block id="1b0eb2545518d0e0366e6b971f537a44" category="list-text"><block ref="417f185b431b470ffef7aa3d838054f4" category="inline-link-macro-rx"></block> 어플라이언스 LED 및 부팅 코드를 모니터링합니다.</block>
-  <block id="bf04cfba5d2cd0ba1be7c4d7cde79fba" category="summary">SGF6112의 네트워크 인터페이스 카드\(NIC\)가 제대로 작동하지 않거나 오류가 발생한 경우 이를 교체해야 할 수 있습니다.</block>
   <block id="025553a609b217df0cc104ad958d9e8c" category="list-text">NIC를 분리합니다</block>
   <block id="d492c7ad8ff60caffa0e7efaeedbb9a4" category="inline-link-macro">교체할 NIC의 위치입니다</block>
   <block id="54f61529cc51ad6624acceb851e19e96" category="list-text">을(를) 결정했습니다 <block ref="157fb39ae4912c0305e48246cdfc5cc6" category="inline-link-macro-rx"></block>.</block>
@@ -3243,7 +3231,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="459b2d61785b202f6e87131bca916dcc" category="list-text">스토리지 컨트롤러가 08.42.20.00(11.42) 이전의 SANtricity OS 버전을 사용하는 경우 유지보수 모드를 사용하여 업그레이드를 수행합니다.</block>
   <block id="c29cf29a2bce34e5013e1a82ec72ef4a" category="inline-link-macro">유지보수 모드를 사용하여 E2800 컨트롤러에서 SANtricity OS를 업그레이드합니다</block>
   <block id="646d87e1de76b95beee2ac952a5c5653" category="paragraph"><block ref="646d87e1de76b95beee2ac952a5c5653" category="inline-link-macro-rx"></block></block>
-  <block id="d1bb1de66e65ddf766b2dc80cb3a706c" category="summary">현재 SANtricity OS가 08.42.20.00\(11.42\)보다 오래된 스토리지 컨트롤러의 경우 유지보수 모드 절차를 사용하여 업그레이드를 적용해야 합니다.</block>
   <block id="fe39b5535f4e6df2b9e600318b2459d3" category="paragraph">현재 08.42.20.00(11.42) 이전의 SANtricity OS를 사용하는 스토리지 컨트롤러의 경우, 업그레이드를 적용하려면 유지보수 모드 절차를 사용해야 합니다.</block>
   <block id="4ff199beae6291bec2f5557a8578779a" category="list-text">E5500SG 컨트롤러를 에 장착해야 합니다 <block ref="66517df9b2a708b9947fc0143b4273f5" category="inline-link-macro-rx"></block>E2800 컨트롤러와의 연결을 중단합니다.</block>
   <block id="5bd0791bf672edd73937c100b2f0ddfc" category="paragraph">한 번에 두 개 이상의 StorageGRID 어플라이언스에 있는 E-Series 컨트롤러의 SANtricity OS 또는 NVSRAM을 업그레이드하지 마십시오.</block>
@@ -3255,7 +3242,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="ccb1df2c12036c342b870e4c64ece899" category="list-text">E2800 및 E5700 SANtricity 소프트웨어 및 펌웨어 업그레이드 가이드 _ 또는 SANtricity 시스템 관리자 온라인 도움말의 지침에 따라 E2800 컨트롤러의 펌웨어 및 NVSRAM을 업그레이드합니다.</block>
   <block id="8d6b5bef60ff6bcada8bf246bf494e34" category="admonition">업그레이드 파일을 즉시 활성화합니다. 활성화를 지연하지 마십시오.</block>
   <block id="63842e9ce414fd5ee413e3082d8d6932" category="list-text">유지보수 모드로 재부팅 * 을 선택하여 유지보수 모드로 남아 있는 노드를 사용하여 컨트롤러를 재부팅합니다.  절차 중에 오류가 발생하여 다시 시작하려면 이 옵션을 선택합니다.  노드가 유지보수 모드로 재부팅된 후 장애가 발생한 절차의 적절한 단계에서 다시 시작하십시오.</block>
-  <block id="9742999f9fee77777cbda7af8a8b8ebc" category="summary">현재 SANtricity OS 08.42.20.00\(11.42\) 이상을 사용하는 스토리지 컨트롤러의 경우 그리드 관리자를 사용하여 업그레이드를 적용해야 합니다.</block>
   <block id="73e6ae3c7ecd9bcb5330f9692132c087" category="doc">그리드 관리자를 사용하여 SG5700 스토리지 컨트롤러에서 SANtricity OS를 업그레이드합니다</block>
   <block id="be5478803b1a452fb672a118c66f1f8e" category="paragraph">현재 SANtricity OS 08.42.20.00(11.42) 이상을 사용하는 스토리지 컨트롤러의 경우 그리드 관리자를 사용하여 업그레이드를 적용해야 합니다.</block>
   <block id="29c81145f8df4c302d2a5db797d28b64" category="paragraph"><block ref="29c81145f8df4c302d2a5db797d28b64" category="inline-link-rx"></block></block>
@@ -3880,7 +3866,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="80373303baca203e4e14cdd9e3730d3a" category="image-alt">통합 포트 본드 모드 SG1100</block>
   <block id="c185e2af57eb486402a7055cd7b9584b" category="image-alt">관리 네트워크 포트 본드 SG1100</block>
   <block id="168fbbc8217ae40bd5086de4e4935611" category="image-alt">관리 네트워크 포트 본드 SG110</block>
-  <block id="835d59e48069a93606ecd047daaf1f61" category="summary">StorageGRID SG110 서비스 어플라이언스와 SG1100 서비스 어플라이언스는 게이트웨이 노드 및 관리자 노드로 작동하여 StorageGRID 시스템에서 고가용성 로드 밸런싱 서비스를 제공할 수 있습니다. 두 어플라이언스 모두 게이트웨이 노드 및 관리 노드\(운영 또는 비운영\)로 동시에 작동할 수 있습니다.</block>
   <block id="df039f5a970acf6d438e3773b9545296" category="paragraph">StorageGRID SG110 서비스 어플라이언스와 SG1100 서비스 어플라이언스는 게이트웨이 노드 및 관리자 노드로 작동하여 StorageGRID 시스템에서 고가용성 로드 밸런싱 서비스를 제공할 수 있습니다. 두 어플라이언스 모두 게이트웨이 노드와 관리 노드(운영 또는 비운영)로 동시에 작동할 수 있습니다.</block>
   <block id="78fe9ec70c03c307edaf827b55bf78d3" category="list-text">SG110은 그리드 네트워크 및 클라이언트 네트워크에 대한 10 또는 25-GbE 연결을 최대 4개까지 지원합니다.</block>
   <block id="da5b95c24564c9b901b35d67fe3e06f9" category="list-text">SG1100은 그리드 네트워크 및 클라이언트 네트워크에 대한 10, 25, 40 또는 100GbE 연결을 최대 4개까지 지원합니다.</block>
@@ -3933,7 +3918,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="0a5b0b97f6329c71c665a41fb8e50546" category="paragraph"><block ref="0a5b0b97f6329c71c665a41fb8e50546" category="inline-link-macro-rx"></block></block>
   <block id="17f139a2fd45164bf31db4cbc506794e" category="paragraph"><block ref="94283cdb05b445a973e84301f97caf0b" category="inline-link-macro-rx"></block> 상단 덮개에 접근합니다.</block>
   <block id="a216695ce5b47cfaec12a1b19ae3fb60" category="paragraph"><block ref="1b46dbdc1359715fefc31e850941339c" category="inline-link-macro-rx"></block>.</block>
-  <block id="4cac03fe582c6e9c7b00f6150d8de44e" category="summary">SG110 또는 SG1100의 네트워크 인터페이스 카드\(NIC\)가 최적으로 작동하지 않거나 장애가 발생한 경우 교체해야 할 수 있습니다.</block>
   <block id="4c68b0943e79e049731958e525193bbd" category="paragraph">SG110 또는 SG1100에서 NIC(네트워크 인터페이스 카드)가 최적으로 작동하지 않거나 장애가 발생한 경우 교체해야 할 수 있습니다.</block>
   <block id="927be83d9035c123f8d7d9e8cfafeb94" category="inline-link-macro">SG110 또는 SG1100 어플라이언스를 실제로 찾았습니다</block>
   <block id="24bf7ce85a6fb58803cea8f5c88ca74b" category="list-text">있습니다 <block ref="452dbc820d5040c6f7a26972163c857d" category="inline-link-macro-rx"></block> 데이터 센터에서 NIC를 교체하는 위치입니다.</block>
@@ -4759,7 +4743,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="21beafac072af3624f5cf77d3c470a43" category="paragraph">* SG6100 *:</block>
   <block id="cc5f703bb883e7b54c8db00321eecaae" category="paragraph">이 그림에서는 관리 네트워크에 대해 두 개의 1GbE 관리 포트가 Active-Backup 네트워크 연결 모드에서 연결되는 방법을 보여 줍니다.</block>
   <block id="6cb92c0d4f550369b07be209fb280050" category="image-alt">관리 네트워크 포트 본드 SG6100-CN</block>
-  <block id="dcba35698266a429ba97a9df72d33ecb" category="summary">SG5800 StorageGRID 어플라이언스는 StorageGRID 그리드에서 스토리지 노드로 작동하는 통합 스토리지 및 컴퓨팅 플랫폼입니다. 어플라이언스는 어플라이언스 스토리지 노드와 가상\(소프트웨어 기반\) 스토리지 노드를 결합하는 하이브리드 그리드 환경에서 사용할 수 있습니다.</block>
   <block id="bc0affc4503a133a51781ca78ac8bdaa" category="paragraph">SG5800 어플라이언스는 SG5812와 SG5860의 두 가지 모델로 제공됩니다.</block>
   <block id="1d59ebac544f15dc4241a8a4af7a618d" category="section-title">SG5800 구성 요소</block>
   <block id="5581a20a3b85686c910dfa4dab223387" category="paragraph">SG5800 모델에는 다음과 같은 구성 요소가 포함되어 있습니다.</block>
@@ -4950,7 +4933,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="77442a88ebd7cb0929276245bb6fa261" category="doc">SGF6112 또는 SG6100-CN의 하나 또는 두 전원 공급 장치를 교체합니다</block>
   <block id="b40f48980b91f6eeeaca45a02098961f" category="paragraph">이 그림은 SGF6112 어플라이언스 또는 SG6100-CN 컴퓨팅 노드에 대한 2개의 전원 공급 장치를 보여줍니다. 전원 공급 장치는 제품 뒷면에서 액세스할 수 있습니다.</block>
   <block id="56347f82384b21f0e089b756280bf350" category="image-alt">2개의 전원 공급 장치가 있는 SGF6112 또는 SG6100-CN 후면</block>
-  <block id="45c26226adb5ac780361eb67562102b4" category="summary">SG6100-CN의 네트워크 인터페이스 카드\(NIC\)가 최적으로 작동하지 않거나 장애가 발생한 경우 교체해야 할 수 있습니다.</block>
   <block id="68389729ef500c851bd175b61c435629" category="paragraph">SG6100-CN의 외부 NIC(네트워크 인터페이스 카드)가 최적으로 작동하지 않거나 장애가 발생한 경우 교체해야 할 수 있습니다.</block>
   <block id="873f4e1b6b1acfd0f6ea7fc4a7cee73c" category="image-alt">NIC 전면판.</block>
   <block id="a906778e494f0b40580e1e85dcb33e85" category="inline-link-macro">SG6100-CN 컨트롤러를 물리적으로 배치했습니다</block>
@@ -4969,7 +4951,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="b362454c1b783a548faa935e3a1610de" category="paragraph">제품에서 수행해야 할 다른 유지 보수 절차가 없는 경우 제품을 랙에 장착하고 케이블을 연결한 후 전원을 공급하십시오.</block>
   <block id="f40a968e022f47cf01d4d58ef9437f0c" category="summary">SGF6112 어플라이언스 및 SG6100-CN 컨트롤러에는 8개의 냉각 팬이 있습니다. 팬 중 하나에 장애가 발생할 경우 제품이 제대로 식었는지 확인하려면 가능한 한 빨리 교체해야 합니다.</block>
   <block id="dff98198bff06709975037453d00df52" category="list-text">있습니다 <block ref="8a600a3d3695735e4213dc5c6fac3a3e" category="inline-link-macro-rx"></block> 데이터 센터에서 팬을 교체하는 위치입니다.</block>
-  <block id="7a70e2c3c98205b7029ea7982add5e80" category="summary">현재 SANtricity OS 08.42.20.00\(11.42\) 이상을 사용하는 스토리지 컨트롤러의 경우 그리드 관리자 또는 유지보수 모드를 사용하여 업그레이드를 적용할 수 있습니다.</block>
   <block id="80bcdb369c1aaaea9daefaf6cf5773ae" category="inline-link-macro">유지보수 모드를 사용하여 SG6160 컨트롤러에서 SANtricity OS를 업그레이드합니다</block>
   <block id="75bae77bd5a1e5d5a3fa60c2123780ca" category="summary">SG6100-CN 컨트롤러가 최적으로 작동하지 않거나 장애가 발생한 경우 교체해야 할 수 있습니다.</block>
   <block id="001591654095885fb8e8bae93eba4b37" category="paragraph">SG6100-CN 컨트롤러를 교체하면 어플라이언스 스토리지 노드에 액세스할 수 없습니다. SG6100-CN 컨트롤러가 충분히 작동하는 경우 이 절차를 시작할 때 제어된 종료를 수행할 수 있습니다.</block>
@@ -5578,8 +5559,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="8fce7c0144a940f37356de4b05f9ac03" category="list-text"><block ref="20c889cb497b19c6d78c457067272345" category="inline-link-macro-rx"></block> .</block>
   <block id="8ac73f13e2902ea7b6ebc3206cf4e576" category="doc">어플라이언스 재부팅 중 SG6160 드라이브 펌웨어를 자동으로 업그레이드합니다.</block>
   <block id="a53555787eb9101bec73830602e0bb62" category="list-text">동안<block ref="b3a7463520c62d140f81699021ea94dc" category="inline-link-macro-rx"></block> 유지 관리 모드 사용</block>
-  <block id="b7daca44acbdce2ad9adb9ec5b318f4b" category="inline-link">StorageGRID 12.0 문서</block>
-  <block id="9dfc67a67b34935b9d51d04e94d0bd2f" category="paragraph">로 가다<block ref="b9e47dcffd0e3534b2aa2e23c80b77c4" category="inline-link-rx"></block> StorageGRID 12.0 시스템을 구성하고 사용하는 방법을 알아보세요.</block>
   <block id="63e3b64d9d602e40bbccab8712d1918a" category="list-text"><block ref="63e3b64d9d602e40bbccab8712d1918a" category="inline-link-rx"></block></block>
   <block id="4acae57d3119f0b81d2bfd14c9585f13" category="doc">StorageGRID 솔루션 및 리소스</block>
   <block id="7a4f669ff4b9f9df5860c2049386e61b" category="paragraph">로 가다<block ref="f382e11c205630073ea43ce3c4862094" category="inline-link-rx"></block> StorageGRID 환경에서 애플리케이션을 테스트하고 활성화하는 방법을 알아보세요.</block>
@@ -5832,7 +5811,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="aad8333d9e08949cd787302910775fbd" category="inline-link-macro">배포된 SG6200에 확장 쉘프를 추가하는 지침</block>
   <block id="77541c94006da9bb86a8b552d9150ad3" category="list-text">제품에 확장 쉘프가 포함된 경우 케이블 연결 정보는 <block ref="3c6d222471db8085e113525c8d296c6e" category="inline-link-macro-rx"></block>를 참조하십시오.</block>
   <block id="0b778849bc67a68c1504430e6f89c910" category="doc">StorageGRID 어플라이언스에서 BMC 관리자 또는 루트 암호를 변경합니다</block>
-  <block id="1e4d0568052c73aee41b0cb2ff1595bd" category="summary">SG6200, SG6100, SG6000 또는 서비스 어플라이언스의 베이스보드 관리 컨트롤러(BMC) 사용자 인터페이스는 하드웨어에 대한 상태 정보를 제공하고 어플라이언스에 대한 SNMP 설정 및 기타 옵션을 구성할 수 있도록 합니다.</block>
   <block id="adf9a7e2462899f094ee8d99eacd965c" category="doc">SG6000, SG6100 및 SG6200 StorageGRID 어플라이언스 및 서비스 어플라이언스용 BMC 인터페이스</block>
   <block id="75fa8c64fee9e263091f2aabe5ba9979" category="paragraph">베이스보드 관리 컨트롤러(BMC)의 사용자 인터페이스는 하드웨어에 대한 상태 정보를 제공하고 어플라이언스 구성, 모니터링 및 진단을 위한 하위 수준 하드웨어 액세스를 허용합니다.</block>
   <block id="1b198eee3944850f4a8e4e9951682d03" category="paragraph">BMC를 사용하여 다음을 수행할 수 있습니다.</block>
@@ -5953,7 +5931,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="1338bd416f1abedfada7187cbfb63e8d" category="image-alt">SG6200-CN 네트워크 관리 포트</block>
   <block id="3148745e05a92a83fbcdbccae31be2ff" category="doc">StorageGRID SG100 및 SG1000 어플라이언스</block>
   <block id="8a9e7a4a0ba3117db1340bac2975d997" category="doc">StorageGRID SG110 및 SG1100 어플라이언스</block>
-  <block id="54dff7bc9e8851c674baa85e0141c6e2" category="summary">StorageGRID SG120 서비스 어플라이언스와 SG1200 서비스 어플라이언스는 게이트웨이 노드 및 관리자 노드로 작동하여 StorageGRID 시스템에서 고가용성 로드 밸런싱 서비스를 제공할 수 있습니다. 두 어플라이언스 모두 게이트웨이 노드와 관리자 노드\(운영 또는 비운영\)로 동시에 작동할 수 있습니다.</block>
   <block id="72d14a85defc92fd5fda26789faa138e" category="doc">StorageGRID SG120 및 SG1200 어플라이언스</block>
   <block id="570d10e11394117783d8c8dab12bf825" category="paragraph">StorageGRID SG120 서비스 어플라이언스와 SG1200 서비스 어플라이언스는 게이트웨이 노드 및 관리자 노드로 작동하여 StorageGRID 시스템에서 고가용성 로드 밸런싱 서비스를 제공할 수 있습니다. 두 어플라이언스 모두 게이트웨이 노드와 관리자 노드(운영 또는 비운영)로 동시에 작동할 수 있습니다.</block>
   <block id="d5df4584b0480b86b0b995c289936913" category="paragraph">SG120 및 SG1200 어플라이언스는 다음과 같은 기능을 제공합니다.</block>
@@ -5999,7 +5976,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="3d925e4ac6c7edb56daad072a9390dbf" category="section-title">SG6200 하드웨어 구성요소</block>
   <block id="483be79b3dc8c7471d09aae41e9bdf85" category="section-title">SGF6212 어플라이언스</block>
   <block id="cef36d6e2f38b36fe14bff6966550a5a" category="paragraph">SGF6212 어플라이언스에는 다음 구성 요소가 포함되어 있습니다.</block>
-  <block id="af670023b4c4ecbebf3b7158d7faf276" category="list-text">240GB 내장 부팅 드라이브(StorageGRID 소프트웨어 포함)</block>
   <block id="a1e9cd3e861e4270eeaaad03d992621e" category="list-text">그리드/클라이언트 네트워크 트래픽용 4 × 10/25/40/100GbE Ethernet 포트(또는 옵션 200GbE NIC 사용 시 4 × 200GbE)</block>
   <block id="625a5060aef941dce2ab4f1a83799fff" category="list-text">데이터 스토리지를 위한 NVMe SSD 12개</block>
   <block id="3b0c38c561c81b8b7610b9dce48319ec" category="section-title">SG6260 어플라이언스</block>
@@ -6025,7 +6001,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="24c4f54304a2b2a1f8221451d3337f81" category="image-alt">SG6260 후면도</block>
   <block id="652eb9f76a7f5eb8d212f34d0750c8fc" category="paragraph">SG6200-CN 컴퓨팅 컨트롤러용 전원 공급 장치(2개 중 1개)</block>
   <block id="78029a54d37a7b9067334796ad30c931" category="paragraph">SG6200-CN 컴퓨팅 컨트롤러용 커넥터</block>
-  <block id="e5a8c894ca52500bc6bcb77e429cb813" category="paragraph">E-Series E400 스토리지 컨트롤러(2개 중 1개) 및 커넥터</block>
   <block id="d753a76a0baf8f1c6857bce395567f76" category="section-title">SG6200 컨트롤러</block>
   <block id="aac0c58f7aca8c4f08a48de6a596c61d" category="section-title">SG6200-CN 컴퓨팅 컨트롤러</block>
   <block id="a09cfb881650bb87069f49e82edd9a62" category="paragraph">이 그림은 SG6200-CN 컴퓨팅 컨트롤러 뒷면의 포트를 보여줍니다.</block>
@@ -6249,7 +6224,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="d623147a5f7d75bb8912c700c2393455" category="list-text"><block ref="1f791f788031021f9297b1694c7fd1de" category="inline-link-macro-rx"></block> 데이터 센터에서 CMOS 배터리를 교체합니다.</block>
   <block id="21530853daff50ee68eb3826cbdc3d23" category="admonition">제품을 랙에서 제거하기 전에 <block ref="aacef6b8aacbdb58a17a36f8322c5fa8" category="inline-link-macro-rx"></block>가 필요합니다.</block>
   <block id="7bd65d76c2104f3111ba3e70e63f679b" category="list-text">모든 케이블을 분리하고 <block ref="c69f25429c7763eb6c3c9bf0c5f5c46e" category="inline-link-macro-rx"></block>했습니다.</block>
-  <block id="2a2e917b8f70968ad6c8b3c645b9a2bc" category="summary">SG120 또는 SG1200의 네트워크 인터페이스 카드(NIC)가 최적의 성능을 발휘하지 못하거나 고장난 경우 교체해야 할 수 있습니다.</block>
   <block id="9e7295186913519c3b66f256adc3bcbc" category="doc">SG120 또는 SG1200의 NIC 교체</block>
   <block id="e5c0747c33f9c713cf1e76eeac41700c" category="paragraph">SG120 또는 SG1200의 네트워크 인터페이스 카드(NIC)가 최적의 성능을 발휘하지 못하거나 고장난 경우 교체해야 할 수 있습니다.</block>
   <block id="ad2860de0ccbcf99211869ef137b43df" category="list-text"><block ref="1f791f788031021f9297b1694c7fd1de" category="inline-link-macro-rx"></block> 데이터 센터에서 NIC를 교체하는 상황입니다.</block>
@@ -6454,13 +6428,11 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="7ec81f7c59287b2ec24608a13dbeef87" category="paragraph">SG6260의 팬 캐니스터를 교체할 수 있습니다.</block>
   <block id="401ba8db4cfce3b1103d073d1ca8e572" category="doc">스토리지 컨트롤러 쉘프 또는 확장 쉘프의 전원 캐니스터 교체(SG6260)</block>
   <block id="1e0769c0e45b3c53ce145d67fc0fa62a" category="paragraph">SG6260 스토리지 컨트롤러 쉘프 또는 확장 쉘프(DE460C)의 전원 캐니스터를 교체할 수 있습니다.</block>
-  <block id="c85adbc7b90b709c79f5f11a6473e485" category="summary">SGF6212의 네트워크 인터페이스 카드(NIC)가 최적으로 작동하지 않거나 고장난 경우 교체해야 할 수 있습니다.</block>
   <block id="e1c697f14a5f48d1180fc721ee2847f8" category="doc">SGF6212 또는 SG6200-CN의 내부 NIC 교체</block>
   <block id="aadb26ed1258e60d5437e37df86b363b" category="paragraph">SGF6212 또는 SG6200-CN의 내부 Network Interface Card(NIC)가 최적의 성능을 발휘하지 못하거나 고장난 경우 교체해야 할 수 있습니다.</block>
   <block id="e90ea74cdd5b93d7b4771e731f1e1a12" category="list-text"><block ref="a553a7500f49ff052d8271ae45ee79db" category="inline-link-macro-rx"></block> 데이터 센터에서 NIC를 교체하는 상황입니다.</block>
   <block id="a10d08d1cc67ca2a00e50e2c259fd686" category="inline-image-macro">어플라이언스의 NIC 위치</block>
   <block id="a5509df1d5502655fac5ba26da0f1f0e" category="paragraph"><block ref="a5509df1d5502655fac5ba26da0f1f0e" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="0480b9d04998086ac97bce91f3527114" category="summary">SG6200-CN의 네트워크 인터페이스 카드\(NIC\)가 최적의 성능을 발휘하지 못하거나 고장난 경우 교체해야 할 수 있습니다.</block>
   <block id="d34c29ed7eba5e18d02dde98ce165589" category="doc">SG6200-CN의 외부 NIC 교체</block>
   <block id="8525225888042219b00b3182f1404adb" category="paragraph">SG6200-CN의 외부 네트워크 인터페이스 카드(NIC)가 최적으로 작동하지 않거나 고장난 경우 교체해야 할 수 있습니다.</block>
   <block id="f23564587172dfdbfe2370e00a02a9e5" category="paragraph">서비스 중단을 방지하려면 네트워크 인터페이스 카드(NIC) 교체를 시작하기 전에 다른 모든 스토리지 노드가 그리드에 연결되어 있는지 확인하거나, 서비스 중단 기간이 허용되는 예정된 유지보수 윈도우 동안 NIC를 교체하십시오. <block ref="5059dc4531f4f3adf649d818b95a89ff" category="inline-link-macro-rx"></block>에 대한 정보를 참조하십시오.</block>
@@ -6587,4 +6559,44 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="966b0abd256df531996f5779b0267572" category="sidebar">E4000 컨트롤러(SG6260)</block>
   <block id="7a6eea70e2a063993169b9f20b674a54" category="paragraph">또한 노드 암호화를 활성화한 후 FIPS 모드를 활성화하면 NetApp StorageGRID Kernel Crypto API 6.1.129-1-ntap1-amd64 모듈이 저장 데이터 암호화에 사용됩니다. 자세한 내용은<block ref="fb536484ccdd3f2f62bef4c60558bb81" category="inline-link-rx"></block>을 참조하십시오.</block>
   <block id="8eca4ebb793a1236eac6e1dd47dd0f10" category="section-title">[[poweron]]SG6000-CN 컨트롤러의 전원을 켜고 작동을 확인하십시오</block>
+  <block id="a02c04f57c9d24a09341ad188ad5056d" category="list-text">대상 노드에서 소스 노드에 고정 IP로 설정된 포트에 DHCP를 활성화하는 경우, 소스 노드의 MAC 주소에 대해 영구 DHCP 임대가 설정되어 있지 않은지 확인하십시오. 그렇지 않으면 클로닝 프로세스가 끝날 때 IP 주소 충돌이 발생할 수 있습니다.</block>
+  <block id="96478ad56343da4a15ef813226b04122" category="admonition">클로닝 프로세스가 끝날 때 IP 주소 충돌이 발생하면, 소스 노드에서 고정 IP를 사용하고 대상 노드에서 DHCP가 활성화된 포트의 MAC 주소에 대해 영구 DHCP 임대가 할당되지 않았는지 확인하십시오. DHCP 서버에서 영구 DHCP 임대를 제거하거나 업데이트하여 이 충돌을 해결하십시오.</block>
+  <block id="59f7e3046921d51c539dddae36c2f01e" category="list-text">클로닝 프로세스가 이미 진행 중입니다.</block>
+  <block id="898b0a39f4fcce4a02baaef85f8249ed" category="list-text">대상 어플라이언스가 기본 관리 노드에 연결할 수 없습니다.</block>
+  <block id="ada492f01e47b0cf2cb0325cfb6b126b" category="list-text">소스 및 대상 장치가 호환되지 않습니다.</block>
+  <block id="d891b9ae76665fdd65302619a8cab907" category="list-text">소스 및 대상 장치가 서로 다른 유지 관리 모드 상태에 있습니다.</block>
+  <block id="a1d0f709a30e4dd825cc3f94604ddc58" category="list-text">소스 및 대상 어플라이언스의 StorageGRID Appliance Installer 버전이 일치하지 않습니다</block>
+  <block id="5bfb9b8aced7a740a38c3bd0db4afb0f" category="list-text">스토리지 노드의 경우 대상 어플라이언스의 스토리지가 호환되지 않거나 용량이 부족합니다.</block>
+  <block id="c5cf1be6c0cbbea4909300064ca7fda2" category="list-text">대상 기기가 준비되지 않았습니다.</block>
+  <block id="ec0af0bbc716d1a5abbaca3cb637701b" category="inline-link">Grid Manager에서 어플라이언스 BMC 암호 변경</block>
+  <block id="7cd10a307ffaa778f670752af271bec0" category="list-text"><block ref="7cd10a307ffaa778f670752af271bec0" category="inline-link-rx"></block></block>
+  <block id="aa0d1628396078d94f836e15c538d5f9" category="inline-link">BMC LAN IP 설정 구성</block>
+  <block id="1b40980b31e6fbd345cb7b3dfbdcc7e2" category="list-text"><block ref="1b40980b31e6fbd345cb7b3dfbdcc7e2" category="inline-link-rx"></block></block>
+  <block id="7f6a4921bb59e8bb7057d8d99f29ceba" category="summary">일부 어플라이언스 모델에서는 BMC 관리 포트에 DHCP 또는 고정 IP 주소를 사용하여 BMC 인터페이스에 액세스할 수 있습니다.</block>
+  <block id="5c295dca198e2a97205f66e0540b51da" category="summary">StorageGRID Appliance Installer에 접속하여 설치 프로그램 버전을 확인하고 어플라이언스와 세 개의 StorageGRID 네트워크(그리드 네트워크, 관리 네트워크(선택 사항), 클라이언트 네트워크(선택 사항)) 간의 연결을 구성해야 합니다.</block>
+  <block id="f923e1c5f5f06ed886029456eda68f25" category="list-text">구성 세부 정보가 포함된 JSON 파일을 생성합니다. NetApp 전문 서비스 컨설턴트와 협력하여 <block ref="cb38605f979ad15fdfe0937bcdfa8b06" category="inline-link-macro-rx"></block>(로그인 필요)를 사용하여 다음 단계를 완료하십시오.</block>
+  <block id="030b6039a516e96f184d0033c5814913" category="summary">SG6200, SG6100, SG6000 또는 서비스 어플라이언스의 베이스보드 관리 컨트롤러(BMC)용 사용자 인터페이스는 하드웨어에 대한 상태 정보를 제공하고 어플라이언스에 대한 SNMP 설정 및 기타 옵션을 구성할 수 있도록 합니다.</block>
+  <block id="ce3beac288ae30a03c252463cd88a868" category="list-text">AMD 3.65GHz 프로세서 1개(16코어, 32스레드)</block>
+  <block id="d7b98c4ffe3354b92b68c3db83a903b6" category="summary">SG5800 StorageGRID 어플라이언스는 StorageGRID 그리드에서 스토리지 노드로 작동하는 통합 스토리지 및 컴퓨팅 플랫폼입니다. 이 어플라이언스는 어플라이언스 스토리지 노드와 가상(소프트웨어 기반) 스토리지 노드를 결합한 하이브리드 그리드 환경에서 사용할 수 있습니다.</block>
+  <block id="54230842be04c518b856973c6c5538dd" category="list-text">AMD 3.55GHz 프로세서 1개(32코어, 64스레드)</block>
+  <block id="966a50ab5dd74b514ad3fc94147789aa" category="list-text">256GB 내장 부팅 드라이브(StorageGRID 소프트웨어 포함)</block>
+  <block id="13fb2c57cf2bf7b44f9e7cd6f877ca18" category="summary">StorageGRID는 설치 작업을 수행하기 위한 두 가지 REST API, 즉 StorageGRID Installation API와 StorageGRID Appliance Installer API를 제공합니다.</block>
+  <block id="46c643cc3d01be44e67474011d1dd8b3" category="list-text">*temporary-password*: 설치 중 mgmt-api를 보호하기 위한 임시 비밀번호에 대한 작업입니다.</block>
+  <block id="8c4a2e17b81ab2d77d98df9bed08e6b9" category="paragraph"><block ref="8c4a2e17b81ab2d77d98df9bed08e6b9" category="inline-link-rx"></block></block>
+  <block id="282418dc956670d70cbccc928ae61570" category="paragraph">1슬롯 라이저 어셈블리의 NIC 1</block>
+  <block id="c95e915262dda80ae4ee7b439321663d" category="paragraph">그리드 및 클라이언트 네트워크용 10/25-GbE 이더넷 네트워크 포트</block>
+  <block id="9ca0a6cf757875ae6fac7bb5191dd0d2" category="paragraph">1슬롯 라이저 어셈블리의 NIC 2</block>
+  <block id="2568c6c63541d1ca1e03cf2d69d3b8f6" category="paragraph">관리 네트워크용 1/10-GbE 이더넷 네트워크 포트</block>
+  <block id="d96661054a63102b40cffbc0a3c80934" category="paragraph">1슬롯 라이저 어셈블리의 NIC 3</block>
+  <block id="24b89649152883ff93478293160852c4" category="admonition">SG1200 장비는 고속 네트워크 포트를 지원하며 고속 NIC가 설치되어 있을 수 있습니다.</block>
+  <block id="8c088bcedd8df5fd658d18dd1f766f49" category="summary">SGF6112의 네트워크 인터페이스 카드(NIC)가 최적의 성능을 발휘하지 못하거나 고장난 경우 교체해야 할 수 있습니다.</block>
+  <block id="29c5953fe558bfdf13f8371d885e60da" category="summary">SG6100-CN의 네트워크 인터페이스 카드(NIC)가 최적의 성능을 발휘하지 못하거나 고장난 경우 교체해야 할 수 있습니다.</block>
+  <block id="b03c6be97f39c7f0ba4c6b57360c5c24" category="summary">SGF6212의 네트워크 인터페이스 카드(NIC)가 최적의 성능을 발휘하지 못하거나 고장난 경우 교체해야 할 수 있습니다.</block>
+  <block id="ea0f3ca004bd8c54c135a08d619fd276" category="admonition">일부 기기는 고속 네트워크 포트를 지원하며 고속 NIC가 설치되어 있을 수 있습니다.</block>
+  <block id="09edbf13f6b5850cdc6dfc569bc775ad" category="summary">SG6200-CN의 네트워크 인터페이스 카드(NIC)가 최적의 성능을 발휘하지 못하거나 고장난 경우 교체해야 할 수 있습니다.</block>
+  <block id="73b13828240be2d4ed9ff2f029c5ac9c" category="summary">현재 SANtricity OS 08.42.20.00(11.42) 이상 버전을 사용하는 스토리지 컨트롤러의 경우 Grid Manager 또는 유지 관리 모드를 사용하여 업그레이드를 적용할 수 있습니다.</block>
+  <block id="3d2cdd02c109aa569f1302e572d040ba" category="inline-link">StorageGRID 12.1 설명서</block>
+  <block id="04d321322c8bed5ea3ecf52d0cc925ff" category="paragraph"><block ref="96bdbd25d3882b5d0b14b10ec28bb02d" category="inline-link-rx"></block>로 이동하여 StorageGRID 12.1 시스템을 구성하고 사용하는 방법을 알아보십시오.</block>
+  <block id="db37c78d5faa7061d7b5039209b440c1" category="list-text"><block ref="db37c78d5faa7061d7b5039209b440c1" category="inline-link-rx"></block></block>
+  <block id="d70a1ab70742f2af598f9acb795fc0f2" category="sidebar">StorageGRID 12.1 설명서</block>
 </blocks>

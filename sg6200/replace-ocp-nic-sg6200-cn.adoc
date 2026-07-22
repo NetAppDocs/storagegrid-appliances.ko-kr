@@ -2,7 +2,7 @@
 permalink: sg6200/replace-ocp-nic-sg6200-cn.html 
 sidebar: sidebar 
 keywords: storagegrid, sg6200, storage node, storage appliance, Replacing, replace, NIC, network interface card 
-summary: 'SG6200-CN의 네트워크 인터페이스 카드\(NIC\)가 최적의 성능을 발휘하지 못하거나 고장난 경우 교체해야 할 수 있습니다.' 
+summary: 'SG6200-CN의 네트워크 인터페이스 카드(NIC)가 최적의 성능을 발휘하지 못하거나 고장난 경우 교체해야 할 수 있습니다.' 
 ---
 = SG6200-CN의 외부 NIC 교체
 :allow-uri-read: 
@@ -36,6 +36,7 @@ NOTE: 이 절차에서는 핫 스와핑이 지원되지 *않습니다*. 케이�
 
 
 
+[[step-1-remove-the-external-nic]]
 == 1단계: 외부 NIC 제거
 
 .단계
@@ -50,6 +51,7 @@ CAUTION: 이 절차에서는 핫 스왑이 * 지원되지 않습니다 *. NIC를
 
 
 
+[[step-2-reinstall-the-external-nic]]
 == 2단계: 외부 NIC 재설치
 
 .단계

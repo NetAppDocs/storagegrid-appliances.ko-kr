@@ -2,7 +2,7 @@
 permalink: sg5700/upgrading-santricity-os-on-e2800-controller-using-maintenance-mode.html 
 sidebar: sidebar 
 keywords: storagegrid, sg5700, storage node, storage appliance, controller, e2800, storage controller, upgrade, upgrading, SANtricity OS, SANtricity, maintenance mode 
-summary: '현재 SANtricity OS가 08.42.20.00\(11.42\)보다 오래된 스토리지 컨트롤러의 경우 유지보수 모드 절차를 사용하여 업그레이드를 적용해야 합니다.' 
+summary: '현재 08.42.20.00(11.42) 이전의 SANtricity OS를 사용하는 스토리지 컨트롤러의 경우, 업그레이드를 적용하려면 유지보수 모드 절차를 사용해야 합니다.' 
 ---
 = 유지보수 모드를 사용하여 SG5700 E2800 컨트롤러의 SANtricity OS 업그레이드
 :allow-uri-read: 

@@ -45,6 +45,7 @@ NOTE: 대부분의 어플라이언스 모델의 스토리지 컨트롤러에는 
 
 
 
+[[step-1-prepare-to-remove-the-controller]]
 == 1단계: 컨트롤러 분리 준비
 
 이러한 수치는 E2800A 컨트롤러 및 E2800B 컨트롤러를 보여줍니다. E2800 시리즈 컨트롤러 및 EF570 컨트롤러를 교체하는 절차는 동일합니다.
@@ -115,6 +116,7 @@ NOTE: 구성 요소를 교체하기 전과 교체 후에 지원 데이터를 수
 
 
 
+[[step-2-take-the-controller-offline]]
 == 2단계: 컨트롤러를 오프라인으로 전환합니다
 
 컨트롤러를 오프라인 상태로 전환하고 모든 작업이 완료되었는지 확인합니다.
@@ -132,6 +134,7 @@ NOTE: 구성 요소를 교체하기 전과 교체 후에 지원 데이터를 수
 
 
 
+[[step-3-remove-the-controller]]
 == 단계 3: 컨트롤러를 제거합니다
 
 오류가 발생한 컨트롤러를 제품에서 분리합니다.
@@ -155,6 +158,7 @@ CAUTION: 컨트롤러의 무게를 지탱하려면 항상 두 손을 사용하�
 
 
 
+[[step-4-move-battery-to-the-new-controller]]
 == 단계 4: 새 컨트롤러로 배터리를 이동합니다
 
 장애가 발생한 컨트롤러에서 배터리를 분리하여 교체 컨트롤러에 설치합니다.
@@ -242,6 +246,7 @@ image::../media/e2800_battery_flange_not_ok.gif[배터리 플랜지 잘못됨]
 
 
 
+[[step-5-move-hic-to-new-controller-if-needed]]
 == 5단계: 필요한 경우 HIC를 새 컨트롤러로 이동합니다
 
 장애 컨트롤러에 HIC(호스트 인터페이스 카드)가 포함된 경우 장애가 발생한 컨트롤러에서 교체 컨트롤러로 HIC를 이동합니다.
@@ -350,6 +355,8 @@ image::../media/28_dwg_e2800_hic_faceplace_screws_maint-e2800.png[E2800A 면판 
 ====
 
 
+[[step-6-replace-controller]]
+[[step6_replace_controller]]
 == 6단계: 컨트롤러를 교체합니다
 
 교체용 컨트롤러를 설치하고 그리드에 다시 연결했는지 확인합니다.

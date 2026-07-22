@@ -15,6 +15,7 @@ summary: 이 지침에 따라 StorageGRID 시스템을 유지보수하십시오.
 
 
 
+[[about-these-instructions]]
 == 참조하십시오
 
 이 지침에서는 소프트웨어 핫픽스 적용, 그리드 노드 복구, 장애가 발생한 사이트 복구, 그리드 노드 또는 전체 사이트 파기, 네트워크 유지보수 수행, 호스트 레벨 및 미들웨어 유지보수 절차 수행, 그리드 노드 절차 수행 방법 등 모든 노드에 공통된 절차를 설명합니다.
@@ -24,6 +25,7 @@ NOTE: 이 지침에서 ""Linux"는 Red Hat ® Enterprise Linux ®, Ubuntu ® 또
 
 
 
+[[before-you-begin]]
 == 시작하기 전에
 
 * StorageGRID 시스템에 대한 폭넓은 지식을 갖추고 있습니다.
@@ -34,6 +36,7 @@ NOTE: 이 지침에서 ""Linux"는 Red Hat ® Enterprise Linux ®, Ubuntu ® 또
 
 
 
+[[maintenance-procedures-for-appliances]]
 == 어플라이언스에 대한 유지보수 절차
 
 각 StorageGRID 어플라이언스 유형에 대한 구체적인 유지보수 절차는 어플라이언스 유지보수 섹션에 나와 있습니다.

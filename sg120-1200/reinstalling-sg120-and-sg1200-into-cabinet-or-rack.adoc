@@ -25,6 +25,8 @@ CAUTION: 전원 스위치를 사용하여 제품을 끄지 마십시오.
 
 
 
+[[step-1-remove-sg120-or-sg1200-from-cabinet-or-rack]]
+[[remove-from-rack]]
 == 1단계: 캐비닛 또는 랙에서 SG120 또는 SG1200을 꺼냅니다
 
 .단계
@@ -51,6 +53,7 @@ NOTE: 캐비닛이나 랙에서 제품을 완전히 분리하려면 레일 키�
 
 
 
+[[step-2-reinstall-sg120-or-sg1200-into-cabinet-or-rack]]
 == 2단계: SG120 또는 SG1200을 캐비닛이나 랙에 다시 설치합니다.
 
 .단계

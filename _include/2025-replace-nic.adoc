@@ -4,6 +4,7 @@
 
 
 
+[[step-1-remove-the-nic]]
 == 1단계: NIC 제거
 
 [role="tabbed-block"]
@@ -48,6 +49,7 @@ image:../media/drw_s2025_IO_card_replace_ieops-2557.svg["라이저 어셈블리�
 ====
 
 
+[[step-2-reinstall-the-internal-nic]]
 == 2단계: 내장 NIC 재설치
 
 분리된 것과 동일한 위치에 교체용 NIC를 설치합니다.

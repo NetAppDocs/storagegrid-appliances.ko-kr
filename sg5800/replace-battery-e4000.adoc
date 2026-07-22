@@ -31,6 +31,7 @@ SANtricity 시스템 관리자에서 Recovery Guru의 세부 정보를 검토하
 
 
 
+[[step-1-prepare-to-replace-battery]]
 == 1단계: 배터리 교체 준비
 
 장애가 발생한 배터리를 안전하게 제거할 수 있도록 컨트롤러 쉘프의 전원을 끕니다.
@@ -101,6 +102,7 @@ SANtricity 시스템 관리자에서 Recovery Guru의 세부 정보를 검토하
 
 
 
+[[step-2-remove-e4000-controller-canister]]
 == 2단계: E4000 컨트롤러 캐니스터를 제거합니다
 
 배터리를 분리하려면 컨트롤러 쉘프에서 컨트롤러 캐니스터를 제거해야 합니다.
@@ -125,6 +127,7 @@ CAUTION: 성능 저하를 방지하려면 케이블을 비틀거나 접거나 �
 
 
 
+[[step-3-install-the-new-battery]]
 == 3단계: 새 배터리를 설치합니다
 
 고장난 배터리를 분리하고 교체해야 합니다.
@@ -181,6 +184,7 @@ image::../media/legend_icon_02.png[설명선 참조 2]
 
 
 
+[[step-4-reinstall-the-controller-canister]]
 == 4단계: 컨트롤러 캐니스터 재설치
 
 컨트롤러 캐니스터의 구성 요소를 교체한 후 섀시에 다시 설치합니다.
@@ -213,6 +217,7 @@ NOTE: 커넥터 손상을 방지하기 위해 컨트롤러 캐니스터를 섀�
 
 
 
+[[step-5-complete-battery-replacement]]
 == 5단계: 배터리 교체를 완료합니다
 
 컨트롤러 전원을 켭니다.

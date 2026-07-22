@@ -2,7 +2,7 @@
 permalink: installconfig/overview-of-installation-rest-apis.html 
 sidebar: sidebar 
 keywords: installation REST API, REST API, installation REST APIs, REST APIs, Appliance Installer API, Appliance Installer APIs, Install API, Install APIs, Installer API, Installer APIs, Installation API, Installation APIs, api, apis 
-summary: StorageGRID는 설치 작업을 수행하기 위한 두 가지 REST API, 즉 StorageGRID 설치 API와 StorageGRID 어플라이언스 설치 관리자 API를 제공합니다. 
+summary: StorageGRID는 설치 작업을 수행하기 위한 두 가지 REST API, 즉 StorageGRID Installation API와 StorageGRID Appliance Installer API를 제공합니다. 
 ---
 = StorageGRID 설치 REST API
 :allow-uri-read: 
@@ -22,6 +22,7 @@ CAUTION: API Docs 웹 페이지를 사용하여 수행하는 모든 API 작업�
 
 
 
+[[storagegrid-installation-api]]
 == StorageGRID 설치 API
 
 StorageGRID 설치 API는 StorageGRID 시스템을 처음 구성할 때와 기본 관리자 노드 복구를 수행해야 하는 경우에만 사용할 수 있습니다. 설치 API는 Grid Manager에서 HTTPS를 통해 액세스할 수 있습니다.
@@ -37,10 +38,12 @@ StorageGRID 설치 API에는 다음 섹션이 포함되어 있습니다.
 * * 복구 *: 기본 관리자 노드 복구 작업 정보를 재설정하고, 복구 패키지를 업로드하고, 복구를 시작하고, 복구 작업의 상태를 볼 수 있습니다.
 * * recovery-package *: 복구 패키지를 다운로드하기 위한 작업.
 * * 사이트 *: 사이트 레벨 구성 작업 사이트를 만들고, 보고, 삭제하고, 수정할 수 있습니다.
+* *temporary-password*: 설치 중 mgmt-api를 보호하기 위한 임시 비밀번호에 대한 작업입니다.
 
 
 
 
+[[storagegrid-appliance-installer-api]]
 == StorageGRID 어플라이언스 설치 관리자 API입니다
 
 StorageGRID 어플라이언스 설치 관리자 API는 에서 HTTPS를 통해 액세스할 수 있습니다 `_Controller_IP_:8443`.

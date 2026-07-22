@@ -21,6 +21,7 @@ summary: 이 절차를 사용하여 시스템 보드에 CMOS 코인 셀 전지�
 
 
 
+[[remove-the-cmos-battery]]
 == CMOS 배터리를 제거합니다
 
 .시작하기 전에
@@ -73,6 +74,7 @@ image::../media/SGF6112-battery-cmos.png[CMOS 배터리 클립]
 
 
 
+[[reinstall-the-cmos-battery]]
 == CMOS 배터리를 다시 설치합니다
 
 교체용 CMOS 배터리를 시스템 보드의 소켓에 설치합니다.

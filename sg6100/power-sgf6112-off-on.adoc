@@ -15,6 +15,7 @@ summary: SGF6112 어플라이언스를 종료한 후 전원을 다시 켜서 유
 
 
 
+[[shut-down-the-sgf6112-appliance-or-sg6100-cn-controller]]
 == SGF6112 어플라이언스 또는 SG6100-CN 컨트롤러를 종료합니다
 
 하드웨어 유지 보수를 수행하려면 어플라이언스를 종료하십시오.
@@ -60,6 +61,7 @@ CAUTION: 아래 지정된 명령을 입력하여 어플라이언스 종료를 �
 
 
 
+[[power-on-sgf6112-or-sg6100-cn-and-verify-operation]]
 == SGF6112 또는 SG6100-CN의 전원을 켜고 작동을 확인합니다
 
 유지 관리를 완료한 후 컨트롤러 전원을 켭니다.

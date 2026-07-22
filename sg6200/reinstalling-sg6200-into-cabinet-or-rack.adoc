@@ -15,6 +15,8 @@ summary: 상단 덮개에 접근하거나 어플라이언스를 다른 위치로
 
 
 
+[[remove-sgf6212-or-sg6200-cn-from-cabinet-or-rack]]
+[[remove-from-rack]]
 == 캐비닛이나 랙에서 SGF6212 또는 SG6200-CN을 꺼내십시오.
 
 .시작하기 전에
@@ -50,6 +52,7 @@ image::../media/s25_rack_retaining_screws.png[SGF6212 또는 SG6200-CN 랙 고�
 
 
 
+[[reinstall-sgf6212-or-sg6200-cn-into-cabinet-or-rack]]
 == SGF6212 또는 SG6200-CN을 캐비닛 또는 랙에 다시 설치하십시오
 
 .시작하기 전에

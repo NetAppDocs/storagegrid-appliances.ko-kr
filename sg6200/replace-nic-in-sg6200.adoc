@@ -2,7 +2,7 @@
 permalink: sg6200/replace-nic-in-sg6200.html 
 sidebar: sidebar 
 keywords: storagegrid, sg6200, storage node, storage appliance, Replacing, replace, NIC, network interface card 
-summary: 'SGF6212의 네트워크 인터페이스 카드(NIC)가 최적으로 작동하지 않거나 고장난 경우 교체해야 할 수 있습니다.' 
+summary: 'SGF6212의 네트워크 인터페이스 카드(NIC)가 최적의 성능을 발휘하지 못하거나 고장난 경우 교체해야 할 수 있습니다.' 
 ---
 = SGF6212 또는 SG6200-CN의 내부 NIC 교체
 :allow-uri-read: 
@@ -34,10 +34,47 @@ NOTE: 제품을 랙에서 제거하기 전에 link:power-sg6200-off-on.html#shut
 +
 image:../media/drw_s2025_io_numbers_ieops-2554.svg["어플라이언스의 NIC 위치"]
 
++
+[cols="1a,3a,5a"]
+|===
+|  | 장치 또는 부품 이름 | 설명 
+
+
+ a| 
+1
+ a| 
+1슬롯 라이저 어셈블리의 NIC 1
+ a| 
+그리드 및 클라이언트 네트워크용 10/25-GbE 이더넷 네트워크 포트
+
+
+
+ a| 
+2
+ a| 
+1슬롯 라이저 어셈블리의 NIC 2
+ a| 
+관리 네트워크용 1/10-GbE 이더넷 네트워크 포트
+
+
+
+ a| 
+3
+ a| 
+1슬롯 라이저 어셈블리의 NIC 3
+ a| 
+그리드 및 클라이언트 네트워크용 10/25-GbE 이더넷 네트워크 포트
+
+|===
++
+
+NOTE: 일부 기기는 고속 네트워크 포트를 지원하며 고속 NIC가 설치되어 있을 수 있습니다.
 
 
 
 
+
+[[step-1-remove-the-nic]]
 == 1단계: NIC 제거
 
 [role="tabbed-block"]
@@ -82,6 +119,7 @@ image:../media/drw_s2025_IO_card_replace_ieops-2557.svg["라이저 어셈블리�
 ====
 
 
+[[step-2-reinstall-the-internal-nic]]
 == 2단계: 내장 NIC 재설치
 
 분리된 것과 동일한 위치에 교체용 NIC를 설치합니다.

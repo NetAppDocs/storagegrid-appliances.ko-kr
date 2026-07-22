@@ -2,7 +2,7 @@
 permalink: installconfig/configuring-bmc-interface.html 
 sidebar: sidebar 
 keywords: BMC, baseboard management controller, configure, setup, set up 
-summary: 'SG6200, SG6100, SG6000 또는 서비스 어플라이언스의 베이스보드 관리 컨트롤러(BMC) 사용자 인터페이스는 하드웨어에 대한 상태 정보를 제공하고 어플라이언스에 대한 SNMP 설정 및 기타 옵션을 구성할 수 있도록 합니다.' 
+summary: 'SG6200, SG6100, SG6000 또는 서비스 어플라이언스의 베이스보드 관리 컨트롤러(BMC)용 사용자 인터페이스는 하드웨어에 대한 상태 정보를 제공하고 어플라이언스에 대한 SNMP 설정 및 기타 옵션을 구성할 수 있도록 합니다.' 
 ---
 = SG6000, SG6100 및 SG6200 StorageGRID 어플라이언스 및 서비스 어플라이언스용 BMC 인터페이스
 :allow-uri-read: 

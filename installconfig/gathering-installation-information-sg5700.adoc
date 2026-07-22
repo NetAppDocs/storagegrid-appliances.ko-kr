@@ -1,7 +1,7 @@
 ---
 permalink: installconfig/gathering-installation-information-sg5700.html 
 sidebar: sidebar 
-keywords: storagegrid, sg5700, storage node, storage appliance, install, information, site, pre-install, preparing, prepare, preinstall, info, preparation, port bond, port bonding, port bond mode, port-bond mode, Network bond, Network bonding, Network bond mode, Network-bond mode, fixed, Aggregate, 10/25-gbe, 10/25 gbe, e5700sg, independent, active-backup, active backup, 1-gbe, 1 gbe 
+keywords: storagegrid, sg5700, storage node, storage appliance, install, information, site, pre-install, preparing, prepare, preinstall, info, preparation, port bond, port bonding, port bond mode, port-bond mode, Network bond, Network bonding, Network bond mode, Network-bond mode, fixed, Aggregate, 10-gbe, 10 gbe, 25-gbe, 25 gbe, e5700sg, independent, active-backup, active backup, 1-gbe, 1 gbe 
 summary: 표를 사용하여 어플라이언스에 연결하는 각 네트워크에 필요한 정보를 기록합니다. 이러한 값은 하드웨어를 설치하고 구성하는 데 필요합니다. 
 ---
 = SG5700의 네트워크 정보를 수집합니다
@@ -18,6 +18,7 @@ TIP: 표를 사용하는 대신 ConfigBuilder와 함께 제공된 통합 문서�
 
 
 
+[[information-needed-to-connect-to-santricity-system-manager-on-e2800-controller]]
 == E2800 컨트롤러의 SANtricity System Manager에 연결하는 데 필요한 정보입니다
 
 E2800 시리즈 컨트롤러는 SANtricity 시스템 관리자에 사용할 관리 네트워크에 연결됩니다.
@@ -90,6 +91,7 @@ IPv6의 경우:
 |===
 
 
+[[information-needed-to-connect-e5700sg-controller-to-admin-network]]
 == E700SG 컨트롤러를 관리 네트워크에 연결하는 데 필요한 정보입니다
 
 StorageGRID용 관리 네트워크는 시스템 관리 및 유지 보수에 사용되는 선택적 네트워크입니다. 어플라이언스는 E5500SG 컨트롤러의 1GbE 관리 포트를 사용하여 관리 네트워크에 연결됩니다.
@@ -162,6 +164,7 @@ StorageGRID용 관리 네트워크는 시스템 관리 및 유지 보수에 사�
 |===
 
 
+[[information-needed-to-connect-and-configure-1025-gbe-ports-on-e5700sg-controller]]
 == E5500SG 컨트롤러에서 10/25-GbE 포트를 연결 및 구성하는 데 필요한 정보입니다
 
 E5500SG 컨트롤러에 있는 4개의 10/25-GbE 포트는 StorageGRID 그리드 네트워크 및 클라이언트 네트워크에 연결됩니다.
@@ -223,6 +226,7 @@ NOTE: 을 참조하십시오 link:gathering-installation-information-sg5700.html
 |===
 
 
+[[information-needed-to-connect-e5700sg-controller-to-grid-network]]
 == E700SG 컨트롤러를 그리드 네트워크에 연결하는 데 필요한 정보입니다
 
 StorageGRID용 그리드 네트워크는 모든 내부 StorageGRID 트래픽에 사용되는 필수 네트워크입니다. 이 어플라이언스는 E5500SG 컨트롤러의 10/25-GbE 포트를 사용하여 그리드 네트워크에 연결됩니다.
@@ -295,6 +299,7 @@ VLAN 태그(VLAN 태그 지정이 활성화된 경우)
 |===
 
 
+[[information-needed-to-connect-e5700sg-controller-to-client-network]]
 == E700SG 컨트롤러를 클라이언트 네트워크에 연결하는 데 필요한 정보입니다
 
 StorageGRID용 클라이언트 네트워크는 일반적으로 그리드에 대한 클라이언트 프로토콜 액세스를 제공하는 데 사용되는 선택적 네트워크입니다. 어플라이언스는 E5500SG 컨트롤러의 10/25-GbE 포트를 사용하여 클라이언트 네트워크에 연결됩니다.
@@ -370,12 +375,14 @@ VLAN 태그
 |===
 
 
+[[port-bond-modes]]
 == 포트 본드 모드
 
 시기 link:configuring-network-links.html["네트워크 링크 구성"] E700SG 컨트롤러의 경우 Grid Network 및 선택적 Client Network에 연결되는 10/25-GbE 포트와 선택적 Admin Network에 연결되는 1GbE 관리 포트에 포트 결합을 사용할 수 있습니다. 포트 본딩을 사용하면 StorageGRID 네트워크와 어플라이언스 간에 중복 경로를 제공하여 데이터를 보호할 수 있습니다.
 
 
 
+[[network-bond-modes-for-1025-gbe-ports]]
 === 10/25-GbE 포트의 네트워크 연결 모드
 
 E5500SG 컨트롤러의 10/25GbE 네트워킹 포트는 그리드 네트워크 및 클라이언트 네트워크 연결을 위한 고정 포트 결합 모드 또는 애그리게이트 포트 결합 모드를 지원합니다.
@@ -449,6 +456,7 @@ NOTE: 4개 미만의 포트를 사용하도록 선택한 경우 StorageGRID가 �
 
 
 
+[[network-bond-modes-for-1-gbe-management-ports]]
 === 1GbE 관리 포트의 네트워크 연결 모드
 
 E5500SG 컨트롤러에 있는 2개의 1GbE 관리 포트의 경우 독립 네트워크 연결 모드 또는 Active-Backup 네트워크 연결 모드를 선택하여 옵션 관리 네트워크에 연결할 수 있습니다.

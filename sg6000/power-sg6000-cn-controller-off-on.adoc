@@ -15,6 +15,7 @@ SG6000-CN 컨트롤러를 종료한 다음 전원을 다시 켜서 유지 관리
 
 
 
+[[shut-down-sg6000-cn-controller]]
 == SG6000-CN 컨트롤러를 종료합니다
 
 SG6000-CN 컨트롤러를 종료하여 하드웨어 유지 관리를 수행합니다.
@@ -83,6 +84,7 @@ image::../media/bmc_power_control_page_controller_off.png[BMC 전원 제어 페�
 
 
 
+[[poweronpower-on-sg6000-cn-controller-and-verify-operation]]
 == [[poweron]]SG6000-CN 컨트롤러의 전원을 켜고 작동을 확인하십시오
 
 유지 관리를 완료한 후 컨트롤러 전원을 켭니다.

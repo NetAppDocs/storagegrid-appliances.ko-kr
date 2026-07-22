@@ -80,6 +80,7 @@ image::../media/one-slot-assembly-sgf6112.png[1슬롯 라이저 조립품에 있
 
 
 
+[[reinstall-the-internal-nic]]
 == 내장 NIC를 다시 설치합니다
 
 분리된 것과 동일한 위치에 교체용 NIC를 설치합니다.

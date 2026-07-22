@@ -2,7 +2,7 @@
 permalink: installconfig/accessing-storagegrid-appliance-installer.html 
 sidebar: sidebar 
 keywords: appliance installer, installer, access, accessing, start, starting 
-summary: '설치 프로그램 버전을 확인하고 그리드 네트워크, 관리자 네트워크\(선택 사항\) 및 클라이언트 네트워크\(선택 사항\)와 같은 세 StorageGRID 네트워크 간의 연결을 구성하려면 StorageGRID 어플라이언스 설치 프로그램에 액세스해야 합니다.' 
+summary: 'StorageGRID Appliance Installer에 접속하여 설치 프로그램 버전을 확인하고 어플라이언스와 세 개의 StorageGRID 네트워크(그리드 네트워크, 관리 네트워크(선택 사항), 클라이언트 네트워크(선택 사항)) 간의 연결을 구성해야 합니다.' 
 ---
 = StorageGRID 어플라이언스 설치 프로그램에 액세스합니다
 :allow-uri-read: 

@@ -1,7 +1,7 @@
 ---
 permalink: sg6000/replacing-hardware-components-in-optional-60-drive-expansion-shelf.html 
 sidebar: sidebar 
-keywords: storagegrid, sg6000, storage node, storage appliance, Replacing, replace, hardware, components, remove, removing, removal, install, installing, installation, i/o module, input/output module, power supply, fan, 60-drive expansion shelf, expansion shelf 
+keywords: storagegrid, sg6000, storage node, storage appliance, Replacing, replace, hardware, components, remove, removing, removal, install, installing, installation, io module, input-output module, power supply, fan, 60-drive expansion shelf, expansion shelf 
 summary: 확장 쉘프에 있는 입출력 모듈, 전원 공급 장치 또는 팬을 교체해야 할 수 있습니다. 
 ---
 = 옵션 사양인 SG6000 60드라이브 확장 쉘프의 하드웨어 구성요소 교체

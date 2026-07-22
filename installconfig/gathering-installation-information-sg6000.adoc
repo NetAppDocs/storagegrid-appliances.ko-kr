@@ -18,6 +18,7 @@ TIP: 표를 사용하는 대신 ConfigBuilder와 함께 제공된 통합 문서�
 
 
 
+[[information-needed-to-connect-to-santricity-system-manager-on-storage-controllers]]
 == 스토리지 컨트롤러의 SANtricity System Manager에 연결하는 데 필요한 정보입니다
 
 어플라이언스(E2800 시리즈 컨트롤러 또는 EF570 컨트롤러)의 두 스토리지 컨트롤러를 SANtricity 시스템 관리자에 사용할 관리 네트워크에 연결합니다. 컨트롤러는 각 어플라이언스에 다음과 같이 있습니다.
@@ -122,6 +123,7 @@ IP 주소 형식입니다
 |===
 
 
+[[information-needed-to-connect-sg6000-cn-controller-to-admin-network]]
 == SG6000-CN 컨트롤러를 관리 네트워크에 연결하는 데 필요한 정보입니다
 
 StorageGRID용 관리 네트워크는 시스템 관리 및 유지 보수에 사용되는 선택적 네트워크입니다. 어플라이언스는 SG6000-CN 컨트롤러의 다음 1GbE 관리 포트를 사용하여 관리 네트워크에 연결됩니다.
@@ -204,6 +206,7 @@ image::../media/rj_45_ports_circled.png[RJ-45 포트]
 |===
 
 
+[[information-needed-to-connect-and-configure-1025-gbe-ports-on-sg6000-cn-controller]]
 == SG6000-CN 컨트롤러에서 10/25-GbE 포트를 연결하고 구성하는 데 필요한 정보입니다
 
 SG6000-CN 컨트롤러의 10/25-GbE 포트 4개는 StorageGRID 그리드 네트워크 및 선택적 클라이언트 네트워크에 연결됩니다.
@@ -261,6 +264,7 @@ SG6000-CN 컨트롤러의 10/25-GbE 포트 4개는 StorageGRID 그리드 네트�
 |===
 
 
+[[information-needed-to-connect-sg6000-cn-controller-to-grid-network]]
 == SG6000-CN 컨트롤러를 그리드 네트워크에 연결하는 데 필요한 정보
 
 StorageGRID용 그리드 네트워크는 모든 내부 StorageGRID 트래픽에 사용되는 필수 네트워크입니다. 어플라이언스는 SG6000-CN 컨트롤러의 10/25-GbE 포트를 사용하여 그리드 네트워크에 연결됩니다.
@@ -326,6 +330,7 @@ VLAN 태그(VLAN 태그 지정이 활성화된 경우)
 |===
 
 
+[[information-needed-to-connect-sg6000-cn-controller-to-client-network]]
 == SG6000-CN 컨트롤러를 클라이언트 네트워크에 연결하는 데 필요한 정보입니다
 
 StorageGRID용 클라이언트 네트워크는 일반적으로 그리드에 대한 클라이언트 프로토콜 액세스를 제공하는 데 사용되는 선택적 네트워크입니다. 어플라이언스는 SG6000-CN 컨트롤러의 10/25-GbE 포트를 사용하여 클라이언트 네트워크에 연결됩니다.
@@ -396,6 +401,7 @@ VLAN 태그(VLAN 태그 지정이 활성화된 경우)
 |===
 
 
+[[information-needed-to-connect-sg6000-cn-controller-to-bmc-management-network]]
 == SG6000-CN 컨트롤러를 BMC 관리 네트워크에 연결하는 데 필요한 정보입니다
 
 다음 1GbE 관리 포트를 사용하여 SG6000-CN 컨트롤러의 BMC 인터페이스에 액세스할 수 있습니다. 이 포트는 IPMI(Intelligent Platform Management Interface) 표준을 사용하여 이더넷을 통한 컨트롤러 하드웨어의 원격 관리를 지원합니다.
@@ -437,12 +443,14 @@ BMC 관리 포트에 사용할 고정 IP 주소입니다
 |===
 
 
+[[port-bond-modes]]
 == 포트 본드 모드
 
 시기 link:configuring-network-links.html["네트워크 링크 구성"] SG6000-CN 컨트롤러의 경우, Grid Network 및 선택적 Client Network에 연결되는 10/25-GbE 포트와 선택적 Admin Network에 연결되는 1GbE 관리 포트에 포트 결합을 사용할 수 있습니다. 포트 본딩을 사용하면 StorageGRID 네트워크와 어플라이언스 간에 중복 경로를 제공하여 데이터를 보호할 수 있습니다.
 
 
 
+[[network-bond-modes-for-1025-gbe-ports]]
 === 10/25-GbE 포트의 네트워크 연결 모드
 
 SG6000-CN 컨트롤러의 10/25-GbE 네트워킹 포트는 그리드 네트워크 및 클라이언트 네트워크 연결을 위한 고정 포트 결합 모드 또는 집계 포트 결합 모드를 지원합니다.
@@ -518,6 +526,7 @@ NOTE: 4개 미만의 포트를 사용하도록 선택한 경우 StorageGRID가 �
 
 
 
+[[network-bond-modes-for-1-gbe-management-ports]]
 === 1GbE 관리 포트의 네트워크 연결 모드
 
 SG6000-CN 컨트롤러의 1GbE 관리 포트 2개의 경우 독립 네트워크 연결 모드 또는 Active-Backup 네트워크 연결 모드를 선택하여 선택적 관리 네트워크에 연결할 수 있습니다.

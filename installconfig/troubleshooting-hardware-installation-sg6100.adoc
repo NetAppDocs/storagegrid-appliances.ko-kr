@@ -15,6 +15,7 @@ summary: 설치 중에 문제가 발생하는 경우 하드웨어 설정 및 연
 
 
 
+[[view-boot-codesview-boot-up-codes-sgf6112-and-sg6160-only]]
 == [[view-boot-codes]] 부팅 코드 보기(SGF6112 및 SG6160만 해당)
 
 장치에 전원을 공급하면 BMC가 일련의 부팅 코드를 기록합니다. BMC 관리 포트에 연결된 그래픽 콘솔에서 이러한 코드를 볼 수 있습니다.
@@ -188,6 +189,7 @@ StorageGRID가 실행 중입니다.
 
 
 
+[[view-error-codesview-error-codes-sgf6112-and-sg6160-only]]
 == [[view-error-codes]] 오류 코드 보기(SGF6112 및 SG6160만 해당)
 
 어플라이언스를 부팅할 때 하드웨어 오류가 발생하면 BMC가 오류 코드를 기록합니다. 필요에 따라 어플라이언스 직렬 포트를 사용하여 이러한 오류 코드를 확인한 다음 기술 지원 부서와 협력하여 문제를 해결할 수 있습니다.
@@ -560,6 +562,8 @@ MRC:ERR_interLeave_failure
 
 
 
+[[hardware-setup-appears-to-hang]]
+[[hardware-setup-hangs]]
 == 하드웨어 설치가 중단된 것 같습니다
 
 하드웨어 장애 또는 케이블 연결 오류로 인해 어플라이언스가 부팅 프로세스를 완료하지 못하는 경우 StorageGRID 어플라이언스 설치 프로그램을 사용할 수 없습니다.
@@ -571,10 +575,12 @@ MRC:ERR_interLeave_failure
 
 
 
+[[connection-issues]]
 == 연결 문제
 
 
 
+[[expansion-shelves-dont-appear-in-appliance-installer-sg6160]]
 === 확장 셸프가 어플라이언스 설치 프로그램에 나타나지 않음(SG6160)
 
 확장 셸프가 설치되어 있고 StorageGRID 어플라이언스 설치 프로그램에 나타나지 않는 경우 셸프가 완전히 설치되어 있고 전원이 켜져 있는지 확인해야 합니다.
@@ -599,6 +605,7 @@ StorageGRID 어플라이언스 설치 프로그램 페이지에 확장 셸프가
 
 
 
+[[unable-to-connect-to-appliance]]
 === 어플라이언스에 연결할 수 없습니다
 
 스토리지 어플라이언스에 연결할 수 없는 경우 네트워크 문제이거나 하드웨어 설치가 성공적으로 완료되지 않았을 수 있습니다.

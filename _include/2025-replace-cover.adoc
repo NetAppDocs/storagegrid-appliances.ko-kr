@@ -11,6 +11,7 @@ image:../media/drw_s2025_cover_replace_ieops-2559.svg["어플라이언스 덮개
 
 
 
+[[step-2-reinstall-cover]]
 == 2단계: 덮개 재설치
 
 .단계

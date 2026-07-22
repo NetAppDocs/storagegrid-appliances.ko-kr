@@ -18,6 +18,7 @@ CMOS 배터리를 교체할 때 어플라이언스 스토리지 노드에 액세
 
 
 
+[[step-1-shut-down-the-sg5800-controller]]
 == 1단계: SG5800 컨트롤러를 종료합니다
 
 .단계
@@ -40,6 +41,7 @@ CMOS 배터리를 교체할 때 어플라이언스 스토리지 노드에 액세
 
 
 
+[[step-2-remove-the-controller-from-the-appliance]]
 == 2단계: 어플라이언스에서 컨트롤러를 분리합니다
 
 .단계
@@ -64,6 +66,7 @@ image::../media/drw_sg5800_open_controller_module_cover_IEOPS-695.svg[SG5800 컨
 
 
 
+[[step-3-replace-the-cmos-battery]]
 == 3단계: CMOS 배터리 교체
 
 .단계
@@ -89,6 +92,7 @@ NOTE: 홀더에서 배터리를 꺼낼 때 극성을 확인하세요. 배터리�
 
 
 
+[[step-4-reinstall-the-controller-into-the-appliance]]
 == 4단계: 컨트롤러를 어플라이언스에 다시 설치합니다
 
 .단계

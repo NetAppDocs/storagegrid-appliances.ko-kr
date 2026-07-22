@@ -2,7 +2,7 @@
 permalink: sg110-1100/replace-nic-in-sg110-and-sg1100.html 
 sidebar: sidebar 
 keywords: storagegrid, sg110, sg1100, admin node, admin appliance, replacing, replace, NIC, network interface card 
-summary: 'SG110 또는 SG1100의 네트워크 인터페이스 카드\(NIC\)가 최적으로 작동하지 않거나 장애가 발생한 경우 교체해야 할 수 있습니다.' 
+summary: 'SG110 또는 SG1100에서 NIC(네트워크 인터페이스 카드)가 최적으로 작동하지 않거나 장애가 발생한 경우 교체해야 할 수 있습니다.' 
 ---
 = SG110 또는 SG1100의 NIC 교체
 :allow-uri-read: 
@@ -21,6 +21,7 @@ SG110 또는 SG1100에서 NIC(네트워크 인터페이스 카드)가 최적으�
 
 
 
+[[remove-the-nic]]
 == NIC를 분리합니다
 
 .시작하기 전에
@@ -115,6 +116,7 @@ image::../media/one-slot-assembly-sgf6112.png[1슬롯 라이저 조립품에 있
 
 
 
+[[reinstall-the-internal-nic]]
 == 내장 NIC를 다시 설치합니다
 
 분리된 것과 동일한 위치에 교체용 NIC를 설치합니다.

@@ -36,11 +36,14 @@ BMC 인터페이스는 다음 StorageGRID 어플라이언스 모델에서 지원
 
 
 
+[[bmc-use-for-storagegrid-appliances]]
 == BMC는 StorageGRID 어플라이언스에 사용됩니다
 
 다음 BMC 절차는 지원되는 StorageGRID 어플라이언스에 사용할 수 있도록 문서화되어 있습니다.
 
 * link:../installconfig/accessing-bmc-interface.html["BMC 대시보드에 액세스합니다"]
+* https://docs.netapp.com/us-en/storagegrid/harden/hardening-guidelines-for-storagegrid-nodes.html#change-appliance-bmc-password["Grid Manager에서 어플라이언스 BMC 암호 변경"^]
+* https://docs.netapp.com/us-en/storagegrid/maintain/changing-nodes-network-configuration.html#change-appliance-node-bmc-lan-ip-settings["BMC LAN IP 설정 구성"^]
 * link:../installconfig/configuring-snmp-settings-for-bmc.html["BMC SNMP 설정을 구성합니다"]
 * link:../installconfig/setting-up-email-notifications-for-alerts.html["이메일 경고 알림을 설정합니다"]
 * 하드웨어 설치 문제 해결:
@@ -77,6 +80,7 @@ BMC 인터페이스는 다음 StorageGRID 어플라이언스 모델에서 지원
 
 
 
+[[bmc-features-not-supported-for-storagegrid-appliances]]
 == BMC 기능은 StorageGRID 어플라이언스에서 지원되지 않습니다
 
 다음 BMC 기능은 StorageGRID 관련 구성과 충돌하므로 사용해서는 안 됩니다.

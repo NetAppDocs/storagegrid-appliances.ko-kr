@@ -15,10 +15,12 @@ summary: 어플라이언스에 전원을 적용한 후 StorageGRID에서 사용�
 
 
 
+[[required-hardware-configurations]]
 == 필수 하드웨어 구성
 
 
 
+[[network-connections]]
 === 네트워크 연결
 
 모든 어플라이언스에 필요한 네트워크 연결을 구성하고 확인해야 합니다.
@@ -30,6 +32,7 @@ summary: 어플라이언스에 전원을 적용한 후 StorageGRID에서 사용�
 
 
 
+[[bmc-interface]]
 === BMC 인터페이스
 
 다음 어플라이언스 중 하나를 설치하는 경우 link:../installconfig/configuring-bmc-interface.html["베이스보드 관리 컨트롤러(BMC) 인터페이스를 구성합니다"]해야 합니다.
@@ -54,10 +57,12 @@ BMC에서 사용할 수 있는 기능에 대한 자세한 내용은 link:../comm
 
 
 
+[[optional-hardware-configurations]]
 == 선택적 하드웨어 구성
 
 
 
+[[santricity-system-manager]]
 === SANtricity 시스템 관리자
 
 다음 어플라이언스 중 하나가 있는 경우 link:../installconfig/accessing-and-configuring-santricity-system-manager.html["SANtricity System Manager 구성"]할 수 있습니다.
@@ -81,12 +86,14 @@ SANtricity System Manager 소프트웨어를 사용하면 다음을 수행할 �
 
 
 
+[[enable-node-or-drive-encryption]]
 === 노드 또는 드라이브 암호화를 사용합니다
 
 link:../installconfig/optional-enabling-node-encryption.html["노드 또는 드라이브 암호화 활성화"]를 사용하여 어플라이언스의 드라이브와 디스크를 보호할 수 있습니다.
 
 
 
+[[change-raid-mode]]
 === RAID 모드 변경
 
 link:../installconfig/optional-changing-raid-mode.html["스토리지 어플라이언스의 RAID 모드 변경"] 스토리지 및 복구 요구 사항을 수용할 수 있습니다.
@@ -103,6 +110,7 @@ link:../installconfig/optional-changing-raid-mode.html["스토리지 어플라�
 
 
 
+[[remap-network-ports]]
 === 네트워크 포트를 다시 매핑합니다
 
 link:../installconfig/optional-remapping-network-ports-for-appliance.html["어플라이언스의 네트워크 포트를 다시 매핑합니다"]를 사용하여 네트워크 연결을 최적화할 수 있습니다.

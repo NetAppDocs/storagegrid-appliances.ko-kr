@@ -1,7 +1,7 @@
 ---
 permalink: installconfig/gathering-installation-information-sg5800.html 
 sidebar: sidebar 
-keywords: storagegrid, sg5800, storage node, storage appliance, install, information, site, pre-install, preparing, prepare, preinstall, info, preparation, port bond, port bonding, port bond mode, port-bond mode, Network bond, Network bonding, Network bond mode, Network-bond mode, fixed, Aggregate, 10/25-gbe, 10/25 gbe, SG5800, independent, active-backup, active backup, 1-gbe, 1 gbe 
+keywords: storagegrid, sg5800, storage node, storage appliance, install, information, site, pre-install, preparing, prepare, preinstall, info, preparation, port bond, port bonding, port bond mode, port-bond mode, Network bond, Network bonding, Network bond mode, Network-bond mode, fixed, Aggregate, 10-gbe, 10 gbe, 25-gbe, 25 gbe, SG5800, independent, active-backup, active backup, 1-gbe, 1 gbe 
 summary: 표를 사용하여 어플라이언스에 연결하는 각 네트워크에 필요한 정보를 기록합니다. 이러한 값은 하드웨어를 설치하고 구성하는 데 필요합니다. 
 ---
 = SG5800의 네트워크 정보를 수집합니다
@@ -18,6 +18,7 @@ TIP: 표를 사용하는 대신 ConfigBuilder와 함께 제공된 통합 문서�
 
 
 
+[[information-needed-to-connect-to-santricity-system-manager-on-e4000-controller]]
 == E4000 컨트롤러에서 SANtricity 시스템 관리자에 연결하는 데 필요한 정보
 
 SANtricity 시스템 관리자를 사용하여 E4000 시리즈 컨트롤러를 관리 네트워크에 연결합니다.
@@ -90,6 +91,7 @@ IPv6의 경우:
 |===
 
 
+[[information-needed-to-connect-sg5800-controller-to-admin-network]]
 == SG5800 컨트롤러를 관리 네트워크에 연결하는 데 필요한 정보입니다
 
 StorageGRID용 관리 네트워크는 시스템 관리 및 유지 보수에 사용되는 선택적 네트워크입니다. 어플라이언스는 SG5800 컨트롤러의 1GbE 관리 포트를 사용하여 관리 네트워크에 연결됩니다.
@@ -145,6 +147,7 @@ StorageGRID용 관리 네트워크는 시스템 관리 및 유지 보수에 사�
 |===
 
 
+[[information-needed-to-connect-and-configure-1025-gbe-ports-on-sg5800-controller]]
 == SG5800 컨트롤러에서 10/25-GbE 포트를 연결하고 구성하는 데 필요한 정보
 
 SG5800 컨트롤러의 10/25GbE 포트 4개는 StorageGRID 그리드 네트워크 및 클라이언트 네트워크에 연결됩니다.
@@ -205,6 +208,7 @@ NOTE: 을 참조하십시오 link:gathering-installation-information-sg5800.html
 |===
 
 
+[[information-needed-to-connect-sg5800-controller-to-grid-network]]
 == SG5800 컨트롤러를 그리드 네트워크에 연결하는 데 필요한 정보입니다
 
 StorageGRID용 그리드 네트워크는 모든 내부 StorageGRID 트래픽에 사용되는 필수 네트워크입니다. 어플라이언스는 SG5800 컨트롤러의 10/25GbE 포트를 사용하여 그리드 네트워크에 연결됩니다.
@@ -275,6 +279,7 @@ VLAN 태그(VLAN 태그 지정이 활성화된 경우)
 |===
 
 
+[[information-needed-to-connect-sg5800-controller-to-client-network]]
 == SG5800 컨트롤러를 클라이언트 네트워크에 연결하는 데 필요한 정보입니다
 
 StorageGRID용 클라이언트 네트워크는 일반적으로 그리드에 대한 클라이언트 프로토콜 액세스를 제공하는 데 사용되는 선택적 네트워크입니다. 어플라이언스는 SG5800 컨트롤러의 10/25GbE 포트를 사용하여 클라이언트 네트워크에 연결합니다.
@@ -350,12 +355,14 @@ VLAN 태그
 |===
 
 
+[[port-bond-modes]]
 == 포트 본드 모드
 
 시기 link:configuring-network-links.html["네트워크 링크 구성"] SG5800 컨트롤러의 경우 그리드 네트워크 및 옵션 클라이언트 네트워크에 연결되는 10/25GbE 포트에 포트 본딩을 사용할 수 있습니다. 포트 본딩을 사용하면 StorageGRID 네트워크와 어플라이언스 간에 중복 경로를 제공하여 데이터를 보호할 수 있습니다. SG5800 컨트롤러의 10/25GbE 네트워킹 포트는 그리드 네트워크 및 클라이언트 네트워크 연결에 대해 고정 포트 본드 모드 또는 집계 포트 본드 모드를 지원합니다.
 
 
 
+[[fixed-port-bond-mode]]
 === 고정 포트 결합 모드
 
 고정 모드는 10/25-GbE 네트워킹 포트의 기본 구성입니다.
@@ -391,6 +398,7 @@ NOTE: 중복 연결이 필요하지 않은 경우 각 네트워크에 대해 하
 
 
 
+[[aggregate-port-bond-mode]]
 === 애그리게이트 포트 결합 모드
 
 애그리게이트 포트 결합 모드는 각 StorageGRID 네트워크의 성능을 크게 높이고 추가 페일오버 경로를 제공합니다.
