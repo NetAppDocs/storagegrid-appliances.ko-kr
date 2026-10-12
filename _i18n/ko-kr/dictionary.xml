@@ -3460,7 +3460,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="ac4aec48ca363c61bde0b90a6357d2e0" category="list-text">새 컨트롤러의 포장을 풀고 정전기가 없는 평평한 표면에 놓습니다.</block>
   <block id="71e69069470b78afcfd4256b5538ddde" category="paragraph">오류가 발생한 컨트롤러를 배송할 때 사용할 포장재를 보관합니다.</block>
   <block id="e5a03effd8c40e9251d96a430d99a606" category="list-text">교체 컨트롤러 뒷면에서 MAC 주소 및 FRU 부품 번호 레이블을 찾습니다.</block>
-  <block id="e8eb7bc58567e1c605a82158f0f62428" category="list-text">컨트롤러 제거를 준비합니다. SANtricity 시스템 관리자를 사용하여 다음 단계를 수행합니다.</block>
   <block id="270d6e2086af600326a1899c14eefca1" category="list-text">장애가 발생한 컨트롤러의 교체 부품 번호가 교체 컨트롤러의 FRU 부품 번호와 같은지 확인합니다.</block>
   <block id="3a3cd7aeaa367cf5f0aa0b6e9c59f5d6" category="paragraph">컨트롤러에 장애가 발생하여 교체해야 하는 경우 Recovery Guru의 세부 정보 영역에 교체 부품 번호가 표시됩니다. 이 번호를 수동으로 찾아야 하는 경우 컨트롤러의 * Base * 탭을 보면 됩니다.</block>
   <block id="96f2b7281e6f62383360de5bc3626f95" category="admonition">* 데이터 액세스 및 # 8212; * 두 부품 번호가 동일하지 않은 경우 이 절차를 시도하지 마십시오.</block>
@@ -3734,7 +3733,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="b2f9b08b9c77fd0d4c43b02ecac55483" category="paragraph">교체용 컨트롤러를 설치하고 그리드에 다시 연결했는지 확인합니다.</block>
   <block id="2afc7927e5f45cc2a3ef83b60ea186cd" category="list-text">컨트롤러 쉘프 전원을 켭니다.</block>
   <block id="944f002f126d9f60a7abfb7abb8b19a6" category="section-title">1단계: 교체용 컨트롤러를 준비합니다</block>
-  <block id="7dc8820948fbd0653bf70cd43dd02d4c" category="paragraph">장애가 발생한 컨트롤러를 제거하고 오프라인 상태로 전환할 준비가 되어 있습니다.</block>
   <block id="eb10eb07d3a38a1d82d1975eb3a3c409" category="list-text">교체된 어플라이언스에 SED 드라이브에 대해 하드웨어 드라이브 암호화가 활성화된 경우 다음을 수행해야 합니다 <block ref="f97e47907b7e5dda63e0ea22475313d7" category="inline-link-macro-rx"></block> 교체용 어플라이언스를 처음 시작할 때 암호화된 드라이브에 액세스합니다.</block>
   <block id="b01853030b7f0a28704ab7f8c1c35ee8" category="list-text">교체한 어플라이언스에 SED 드라이브에 대해 드라이브 암호화가 활성화된 경우 다음을 수행해야 합니다 <block ref="f97e47907b7e5dda63e0ea22475313d7" category="inline-link-macro-rx"></block> 교체용 어플라이언스를 처음 시작할 때 암호화된 드라이브에 액세스합니다.</block>
   <block id="f98925abc6cb4377ae64ff1ac4820659" category="paragraph">장애 컨트롤러에 HIC(호스트 인터페이스 카드)가 포함된 경우 장애가 발생한 컨트롤러에서 교체 컨트롤러로 HIC를 이동합니다.</block>
@@ -4792,7 +4790,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="4172e18c4b5f5ded61ea837b6d174a70" category="paragraph">E4000 컨트롤러가 최적으로 작동하지 않거나 고장난 경우 교체해야 할 수 있습니다.</block>
   <block id="58bdf6822075a4522e563db052cfb6b5" category="list-text">그리드 관리자 경고는 스토리지 컨트롤러 장애 상태를 나타내며 SANtricity System Manager의 그리드 관리자 또는 Recovery Guru에서 컨트롤러를 교체하도록 안내합니다.</block>
   <block id="6699424a5a659b766310c519be0f253d" category="paragraph">교체용 E4000 컨트롤러를 준비합니다.</block>
-  <block id="360f56d807bee32cc6fcc9d9bfb9b6f5" category="paragraph">장애가 발생한 컨트롤러를 제거하고 오프라인 상태로 전환할 준비가 되어 있습니다. SANtricity System Manager를 사용하여 다음 단계를 수행할 수 있습니다.</block>
   <block id="fe4869120ffec76b394daa282d99bd5b" category="paragraph">컨트롤러 캐니스터를 제거합니다.</block>
   <block id="1a2315b8628ae30414325b0eac31bb35" category="paragraph">손상된 컨트롤러에서 배터리를 분리하고 필요한 경우 교체용 컨트롤러에 설치합니다.</block>
   <block id="29f964bec5ac520e4a2bd92eb3884f71" category="list-text">배터리를 교체용 컨트롤러 캐니스터로 이동하고 장착합니다.</block>
@@ -5568,7 +5565,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="9cb2effa5447f497640162f9043211b9" category="section-title">IP 주소 없이도 클라이언트 네트워크를 구성할 수 있습니다.</block>
   <block id="9b21fb91c113bca08c0dafc981fbde3c" category="paragraph">이제 IP 주소를 지정하지 않고도 클라이언트 네트워크를 활성화할 수 있습니다.  이를 통해 클라이언트 네트워크는 인터페이스 자체에 대한 추가 IP 주소가 필요 없이 StorageGRID 에 VLAN 인터페이스를 구성할 수 있습니다. <block ref="eed0824756b778339518fbc737f79ca8" category="inline-link-macro-rx"></block> .</block>
   <block id="35fbd63802091eabd711a8d6c290ea7e" category="section-title">StorageGRID 소프트웨어 및 Appliance Installer의 버전 번호가 정렬되었습니다.</block>
-  <block id="07df4015289344b98ba5f422f4375357" category="paragraph">StorgeGRID 버전 12.0의 경우 StorageGRID Appliance Installer의 버전 번호는 StorageGRID 소프트웨어 버전과 일치합니다.  사용자는 더 이상 어떤 버전이 서로 어울리는지 알아낼 필요가 없습니다. <block ref="d2475d6316f915c8f13cbc6042a2740a" category="inline-link-macro-rx"></block> .</block>
   <block id="cc40ed7be5c299ae5a8b275911b0f977" category="paragraph">StorageGRID 어플라이언스 BMC 인터페이스 사용에 대한 자세한 정보를 이제 사용할 수 있습니다. <block ref="df528c7928eba5c1226970c2705dfb3a" category="inline-link-macro-rx"></block> .</block>
   <block id="7fb4dbe99c9c5f63516376b6bf611317" category="sidebar">StorageGRID 12.0 설명서</block>
   <block id="ca92eb1bedb20765e52302f985f5f837" category="sidebar">드라이브 펌웨어 업그레이드(자동 재부팅 방법)</block>
@@ -6599,4 +6595,8 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="04d321322c8bed5ea3ecf52d0cc925ff" category="paragraph"><block ref="96bdbd25d3882b5d0b14b10ec28bb02d" category="inline-link-rx"></block>로 이동하여 StorageGRID 12.1 시스템을 구성하고 사용하는 방법을 알아보십시오.</block>
   <block id="db37c78d5faa7061d7b5039209b440c1" category="list-text"><block ref="db37c78d5faa7061d7b5039209b440c1" category="inline-link-rx"></block></block>
   <block id="d70a1ab70742f2af598f9acb795fc0f2" category="sidebar">StorageGRID 12.1 설명서</block>
+  <block id="773b50832a8313c20ea7f7ec3cb3c5e4" category="paragraph">고장난 컨트롤러를 제거하고 오프라인으로 전환할 준비를 하십시오. SANtricity System Manager를 사용하여 이러한 단계를 수행합니다.</block>
+  <block id="5e4e9f34966ee54cc6cc4af50cd4835c" category="paragraph">E4000 컨트롤러가 최적의 상태로 작동하지 않거나 고장난 경우 교체해야 할 수 있습니다.</block>
+  <block id="d23e59635824c5cc5d1b8b63a31f939f" category="paragraph">오류가 발생한 컨트롤러를 제거하고 오프라인으로 전환할 준비를 하십시오. SANtricity System Manager를 사용하여 이러한 단계를 수행할 수 있습니다.</block>
+  <block id="46d7056058f07da95a8d94d297493eb9" category="paragraph">StorageGRID 버전 12.0에서는 StorageGRID Appliance Installer의 버전 번호가 StorageGRID 소프트웨어의 버전과 일치합니다. 사용자는 더 이상 어떤 버전이 함께 작동하는지 알아낼 필요가 없습니다. <block ref="d2475d6316f915c8f13cbc6042a2740a" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
 </blocks>
