@@ -3124,13 +3124,10 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="e5d08baeafbbe2f9e8bdd3ff230e6324" category="image-alt">전원 공급 장치를 밀어 넣습니다</block>
   <block id="d90ea8bad7ee11e7e7e7882bac927a7d" category="list-text">손잡이를 PSU 본체에 대고 뒤로 밉니다.</block>
   <block id="bcdacc9c697aa590d49c2ccd50117ec0" category="summary">SGF6112 스토리지 어플라이언스에는 SSD 드라이브 12개가 포함되어 있습니다. 드라이브의 데이터는 다른 노드의 데이터를 복사하지 않고도 어플라이언스가 단일 드라이브 장애를 복구할 수 있도록 하는 RAID 스키마에 의해 보호됩니다. </block>
-  <block id="c1832b9873fb3999a76485f6d3a49386" category="paragraph">SGF6112 스토리지 어플라이언스에는 SSD 드라이브 12개가 포함되어 있습니다. 드라이브의 데이터는 다른 노드의 데이터를 복사하지 않고도 어플라이언스가 단일 드라이브 장애를 복구할 수 있도록 하는 RAID 스키마에 의해 보호됩니다.</block>
-  <block id="dfde96a3e4b0a76db6bccbc851c15767" category="paragraph">초기 드라이브 장애가 수정되기 전에 두 번째 드라이브에 장애가 발생하면 다른 노드에서 데이터를 복사하여 이중화를 복원해야 할 수 있습니다. 이러한 이중화 복원은 단일 복사본 ILM 규칙을 사용 중이거나 과거에 사용한 경우 또는 데이터 중복성이 다른 노드의 장애에 의해 영향을 받은 경우 더 오래 걸릴 수 있으며 불가능할 수 있습니다. 따라서 SGF6112 드라이브 중 하나에 장애가 발생할 경우 이중화를 보장하기 위해 가능한 한 빨리 교체해야 합니다.</block>
   <block id="95852c03bb82f44a0187a86edb20286d" category="inline-link-macro">오류가 발생한 드라이브로 인해 발생한 경고를 봅니다</block>
   <block id="5e4370db5b95d48d61cd9b57a7d77dcf" category="list-text">드라이브의 왼쪽 LED가 주황색으로 고정되어 있거나 Grid Manager를 사용하여 장애가 발생한 드라이브를 확인했습니다 <block ref="b649a3c42eab8e9b9acbcac003c8de8f" category="inline-link-macro-rx"></block>.</block>
   <block id="858c9d82872f5f916706145193da9b68" category="admonition">상태 표시등을 보는 방법에 대한 정보를 참조하여 오류를 확인하십시오.</block>
   <block id="6d1de5929b6d457ecc26e0c26c95146a" category="list-text">드라이브의 왼쪽 오류 LED가 주황색인지 확인하거나 경고의 드라이브 슬롯 ID를 사용하여 드라이브를 찾습니다.</block>
-  <block id="52f5e0bc3859bc5f5e25130b6c7e8881" category="cell">위치</block>
   <block id="6ae50e1c81741ace11991b103b556c0e" category="paragraph">교체된 드라이브는 작동 중인 드라이브에서 미러링된 데이터로 자동으로 재구축됩니다. 드라이브 LED가 처음에는 깜박인 다음 시스템이 드라이브의 용량이 충분하고 작동 가능한 것으로 판단하면 즉시 깜박임을 멈춥니다.</block>
   <block id="cfd238f31c00876df93805add562cd91" category="paragraph">그리드 관리자를 사용하여 재생성 상태를 확인할 수 있습니다.</block>
   <block id="09ac38e9a484d4831d14a05ed89222c0" category="list-text">올바른 교체용 팬이 있습니다.</block>
@@ -6442,10 +6439,6 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="485a9519c242ba7156f63392f9cb522b" category="doc">스토리지 컨트롤러 쉘프(SG6260)의 전원 공급 장치 교체</block>
   <block id="ca678b87bc51d24ebc1a17d0cecfc5c7" category="summary">SGF6212 스토리지 어플라이언스에는 12개의 SSD 드라이브가 포함되어 있습니다. 드라이브의 데이터는 RAID 구성으로 보호되므로 단일 드라이브 장애가 발생하더라도 다른 노드에서 데이터를 복사할 필요 없이 복구할 수 있습니다.</block>
   <block id="3fd9ec77dafd6c3c3c35db186ef571ad" category="doc">SGF6212의 드라이브 교체</block>
-  <block id="b396d1482631569b687796a84a10474b" category="paragraph">SGF6212 스토리지 어플라이언스에는 12개의 SSD 드라이브가 포함되어 있습니다. 스토리지 노드로 작동하는 SGF6212의 경우, 드라이브의 데이터는 RAID 구성으로 보호되므로 단일 드라이브 장애가 발생하더라도 다른 노드에서 데이터를 복사하지 않고 복구할 수 있습니다. 게이트웨이 노드로 작동하는 SGF6212의 경우, 단일 드라이브 장애가 발생하면 캐시 용량이 감소합니다.</block>
-  <block id="c53c1eb6323f9412b9dcc001ec21911b" category="paragraph">SGF6212가 스토리지 노드로 작동하는 경우, 초기 드라이브 장애가 수정되기 전에 두 번째 드라이브에 장애가 발생하면 이중화를 복원하기 위해 다른 노드에서 데이터를 복사해야 할 수 있습니다. 이러한 이중화 복원은 시간이 더 오래 걸릴 수 있으며, 단일 복사 ILM 규칙을 사용 중이거나 과거에 사용한 적이 있는 경우 또는 다른 노드의 장애로 인해 데이터 이중화가 영향을 받은 경우에는 불가능할 수도 있습니다. 따라서 SGF6212 드라이브 중 하나에 장애가 발생하면 이중화를 보장하기 위해 가능한 한 빨리 교체해야 합니다.</block>
-  <block id="82e7ef2fd4f2b6036a591f92c4ee7cd5" category="paragraph">SGF6212가 게이트웨이 노드로 작동하는 경우 SGF6212의 각 드라이브 장애로 인해 캐시 용량이 추가로 감소합니다. 또한 장애가 발생한 드라이브에 캐시된 데이터는 더 이상 캐시되지 않습니다. 추가 드라이브 장애로 인해 운영 체제 장애가 발생할 수 있으므로 가용성을 보장하려면 장애가 발생한 드라이브를 가능한 한 빨리 교체해야 합니다.</block>
-  <block id="b3e2748ac154dc7d7a05575a2d6142ac" category="admonition">드라이브 3개 이상에 오류가 발생하면 노드에서 StorageGRID를 실행하지 못할 수 있습니다. 이 경우 노드는 그리드에서 제외되고 재부팅된 후 StorageGRID 어플라이언스 설치 프로그램이 실행되어 스토리지 문제를 진단하고 복구할 수 있도록 지원합니다.</block>
   <block id="aecd6bd645cbbea5e7756d38c00ea3ab" category="list-text">SGF6212가 스토리지 노드로 작동 중이고 두 개 이상의 드라이브에 오류가 발생하여 교체된 경우, 일부 볼륨의 데이터를 복원해야 한다는 경고가 표시될 수 있습니다. 이러한 경고가 표시되면 볼륨 복구를 시도하기 전에 *노드* &gt;<block ref="21f42a4f88dddd2b0d2ffb02368a6a92" prefix=" " category="inline-code"></block> &gt; *하드웨어*를 선택하십시오. 해당 페이지의 StorageGRID 어플라이언스 섹션에서 스토리지 RAID 모드가 정상 또는 재구축 중인지 확인하십시오. 상태에 하나 이상의 드라이브 오류가 표시되면 볼륨 복원을 시도하기 전에 해당 문제를 해결해야 합니다.</block>
   <block id="0e2fc9a2e913da6dbef26b517723d235" category="summary">SGF6212 어플라이언스와 SG6200-CN 컨트롤러에는 7개의 냉각 팬이 있습니다. 팬 중 하나라도 고장 나면 어플라이언스의 적절한 냉각을 위해 가능한 한 빨리 교체해야 합니다.</block>
   <block id="71a16b600f24b043c081ccf11439f8cd" category="doc">SGF6212 또는 SG6200-CN(SG6260)의 팬 교체</block>
@@ -6599,4 +6592,11 @@ Grid Manager에서 * configuration * &gt; * Security * &gt; * Security settings 
   <block id="5e4e9f34966ee54cc6cc4af50cd4835c" category="paragraph">E4000 컨트롤러가 최적의 상태로 작동하지 않거나 고장난 경우 교체해야 할 수 있습니다.</block>
   <block id="d23e59635824c5cc5d1b8b63a31f939f" category="paragraph">오류가 발생한 컨트롤러를 제거하고 오프라인으로 전환할 준비를 하십시오. SANtricity System Manager를 사용하여 이러한 단계를 수행할 수 있습니다.</block>
   <block id="46d7056058f07da95a8d94d297493eb9" category="paragraph">StorageGRID 버전 12.0에서는 StorageGRID Appliance Installer의 버전 번호가 StorageGRID 소프트웨어의 버전과 일치합니다. 사용자는 더 이상 어떤 버전이 함께 작동하는지 알아낼 필요가 없습니다. <block ref="d2475d6316f915c8f13cbc6042a2740a" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="aca744a367076d9b31f81ea97068fc3f" category="paragraph">SGF6112 스토리지 어플라이언스에는 12개의 SSD 드라이브가 포함되어 있습니다. 스토리지 노드로 작동하는 SGF6112의 경우, 드라이브의 데이터는 RAID 구성으로 보호되므로 단일 드라이브 오류가 발생하더라도 다른 노드에서 데이터를 복사하지 않고 복구할 수 있습니다. 게이트웨이 노드로 작동하는 SGF6112의 경우, 단일 드라이브 오류가 발생하면 캐시 용량이 감소합니다.</block>
+  <block id="b2a68aee5b97494b0388f0a7caba5a6f" category="paragraph">SGF6112가 스토리지 노드로 작동하는 경우, 첫 번째 드라이브 오류가 복구되기 전에 두 번째 드라이브 오류가 발생하면 데이터 이중화를 복원하기 위해 다른 노드에서 데이터를 복사해야 할 수 있습니다. 이러한 이중화 복원은 시간이 더 오래 걸릴 수 있으며, 단일 복사 ILM 규칙을 사용 중이거나 과거에 사용한 적이 있는 경우, 또는 다른 노드의 오류로 인해 데이터 이중화가 영향을 받은 경우에는 불가능할 수도 있습니다. 따라서 SGF6112 드라이브 중 하나에 오류가 발생하면 이중화를 확보하기 위해 가능한 한 빨리 교체해야 합니다.</block>
+  <block id="25b6e15fae32b0afb4262d2f685237f0" category="paragraph">SGF6112가 게이트웨이 노드로 작동하는 경우, SGF6112의 드라이브에 오류가 발생할 때마다 캐시 용량이 추가로 감소합니다. 또한, 오류가 발생한 드라이브에 캐시된 데이터는 더 이상 캐시되지 않습니다. 드라이브 오류가 계속 발생하면 운영 체제에 오류가 발생할 수 있으므로, 가용성을 보장하기 위해 오류가 발생한 드라이브는 가능한 한 빨리 교체해야 합니다.</block>
+  <block id="d2a294cf0bf13676d675fa9017a80888" category="paragraph">SGF6212 스토리지 어플라이언스에는 12개의 SSD 드라이브가 포함되어 있습니다. 스토리지 노드로 작동하는 SGF6212의 경우, 드라이브의 데이터는 RAID 구성으로 보호되므로 단일 드라이브 오류가 발생하더라도 다른 노드에서 데이터를 복사하지 않고 복구할 수 있습니다. 게이트웨이 노드로 작동하는 SGF6212의 경우, 단일 드라이브 오류가 발생하면 캐시 용량이 감소합니다.</block>
+  <block id="6b1e2a4b5410878c5559dbdf01cdb2d3" category="paragraph">SGF6212가 스토리지 노드로 작동하는 경우, 첫 번째 드라이브 오류가 복구되기 전에 두 번째 드라이브 오류가 발생하면 데이터 이중화를 복원하기 위해 다른 노드에서 데이터를 복사해야 할 수 있습니다. 이러한 이중화 복원은 시간이 더 오래 걸릴 수 있으며, 단일 복사 ILM 규칙을 사용 중이거나 과거에 사용한 적이 있는 경우, 또는 다른 노드의 오류로 인해 데이터 이중화가 영향을 받은 경우에는 불가능할 수도 있습니다. 따라서 SGF6212 드라이브 중 하나에 오류가 발생하면 이중화를 확보하기 위해 가능한 한 빨리 교체해야 합니다.</block>
+  <block id="314d628424e8ca3aaabe9681c6fd352f" category="paragraph">SGF6212가 게이트웨이 노드로 작동하는 경우, SGF6212의 드라이브에 오류가 발생할 때마다 캐시 용량이 추가로 감소합니다. 또한, 오류가 발생한 드라이브에 캐시된 데이터는 더 이상 캐시되지 않습니다. 추가적인 드라이브 오류로 인해 운영 체제에 오류가 발생할 수 있으므로 가용성을 보장하기 위해 오류가 발생한 드라이브는 가능한 한 빨리 교체해야 합니다.</block>
+  <block id="0776109bdd233074dc9d43104bb9404d" category="admonition">드라이브 3개 이상에 오류가 발생하면 노드에서 StorageGRID를 실행하지 못할 수 있습니다. 노드는 그리드에서 분리되고 재부팅되며, 스토리지 문제의 진단 및 복구를 돕기 위해 StorageGRID Appliance Installer를 실행합니다.</block>
 </blocks>
